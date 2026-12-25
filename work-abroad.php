@@ -1,0 +1,53 @@
+<?php
+require_once __DIR__ . '/includes/config.php';
+require_once __DIR__ . '/includes/functions.php';
+require_once __DIR__ . '/includes/data.php';
+
+$pageTitle = 'Work Abroad | Global Era';
+$metaDescription = 'Explore international work visa documentation and skilled worker pathways for Canada, Australia, Germany, UK, Europe, and UAE.';
+$metaKeywords = 'Work Abroad, Work Visa, EU Blue Card, Skilled Worker Visa, Global Era';
+$activePage = 'work-abroad';
+
+$breadcrumbTitle = 'Work Abroad';
+$breadcrumbCurrent = 'Work Abroad';
+$breadcrumbSubtitle = 'Clear, compliant work-permit documentation and skilled worker visa guidance across global economies.';
+$breadcrumbBanner = ge_image('assets/images/banners/work-banner.webp', 'https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=1920&q=80');
+
+ob_start();
+require 'includes/breadcrumb.php';
+?>
+
+<section class="ge-section">
+    <div class="container">
+        <div class="text-center mx-auto mb-5" style="max-width: 700px;">
+            <span class="ge-eyebrow">Global Careers</span>
+            <h2 class="ge-section-title">International Work Visa Pathways</h2>
+            <p class="ge-section-subtitle mx-auto">Understand employer-sponsored permits, job-seeker routes, and credential recognition rules before applying.</p>
+        </div>
+
+        <div class="row g-4">
+            <?php foreach ($geData['work_abroad'] as $i => $item): ?>
+                <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="<?= ($i % 3) * 70; ?>">
+                    <article class="ge-service-card">
+                        <div class="ge-service-img-wrap">
+                            <img src="<?= e($item['image']); ?>" alt="<?= e($item['title']); ?>" loading="lazy">
+                            <span class="ge-service-icon-badge"><i class="bi <?= e($item['icon']); ?>"></i></span>
+                        </div>
+                        <div class="ge-service-body">
+                            <h3 class="h5 fw-bold mb-2"><?= e($item['title']); ?></h3>
+                            <p class="small text-muted mb-3"><?= e($item['short_description']); ?></p>
+                            <a href="work-details.php?slug=<?= e($item['slug']); ?>" class="ge-read-more">
+                                View Details <i class="bi bi-arrow-right"></i>
+                            </a>
+                        </div>
+                    </article>
+                </div>
+            <?php endforeach; ?>
+        </div>
+    </div>
+</section>
+
+<?php
+$content = ob_get_clean();
+require 'layout.php';
+?>

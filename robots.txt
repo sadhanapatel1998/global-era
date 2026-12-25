@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+Disallow: /ajax/
+Disallow: /includes/
+
+Sitemap: sitemap.xml
