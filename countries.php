@@ -26,7 +26,7 @@ require 'includes/breadcrumb.php';
                         <img src="<?= e($country['image']); ?>" alt="<?= e($country['name']); ?>" loading="lazy">
                         <div class="ge-country-overlay">
                             <div class="d-flex align-items-center gap-2 mb-2">
-                                <span class="ge-country-flag" aria-hidden="true"><?= $country['flag']; ?></span>
+                                <img src="https://flagcdn.com/w80/<?= e($country['flag_code']); ?>.png" alt="<?= e($country['name']); ?> flag" class="ge-flag-circle ge-flag-circle-lg" loading="lazy">
                                 <h2 class="h4 text-white fw-bold mb-0"><?= e($country['name']); ?></h2>
                             </div>
                             <p class="small text-white-50 mb-3"><?= e($country['short_description']); ?></p>

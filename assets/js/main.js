@@ -46,6 +46,46 @@ document.addEventListener('DOMContentLoaded', () => {
         }, 3200);
     }
 
+    // 1.6 Hero Title Typewriter (Type & Erase Loop)
+    const heroTypeEl = document.getElementById('geHeroTypewriter');
+    if (heroTypeEl && !prefersReducedMotion) {
+        let words = ['No Borders.', 'Global Horizons.', 'Endless Opportunities.'];
+        try {
+            const parsed = JSON.parse(heroTypeEl.getAttribute('data-words') || '[]');
+            if (Array.isArray(parsed) && parsed.length) words = parsed;
+        } catch (err) { /* fallback to default */ }
+
+        let wordIndex = 0;
+        let charIndex = words[0].length;
+        let isDeleting = true;
+
+        const runTypewriter = () => {
+            const currentWord = words[wordIndex];
+            if (isDeleting) {
+                charIndex--;
+                heroTypeEl.textContent = currentWord.slice(0, charIndex);
+                if (charIndex === 0) {
+                    isDeleting = false;
+                    wordIndex = (wordIndex + 1) % words.length;
+                    setTimeout(runTypewriter, 350);
+                    return;
+                }
+                setTimeout(runTypewriter, 50);
+            } else {
+                charIndex++;
+                heroTypeEl.textContent = currentWord.slice(0, charIndex);
+                if (charIndex === currentWord.length) {
+                    isDeleting = true;
+                    setTimeout(runTypewriter, 2000);
+                    return;
+                }
+                setTimeout(runTypewriter, 85);
+            }
+        };
+
+        setTimeout(runTypewriter, 1600);
+    }
+
     // 2. Bootstrap Tooltips
     if (typeof bootstrap !== 'undefined') {
         document.querySelectorAll('[data-bs-toggle="tooltip"]').forEach((el) => {

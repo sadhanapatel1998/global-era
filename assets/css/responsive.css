@@ -16,6 +16,10 @@
         padding-block: 2.5rem 3rem;
     }
 
+    .ge-hero-form-card {
+        max-width: 100%;
+    }
+
     .ge-hero-pillars {
         gap: 1rem;
         margin-top: 1.5rem;
@@ -113,7 +117,7 @@
     }
 
     .ge-logo-img {
-        max-height: 40px;
+                max-height: 46px;
     }
 
     .ge-hero-title {

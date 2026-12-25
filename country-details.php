@@ -33,7 +33,7 @@ require 'includes/breadcrumb.php';
         <div class="row g-5">
             <div class="col-lg-8">
                 <div class="d-flex align-items-center gap-3 mb-3">
-                    <span class="fs-1"><?= $country['flag']; ?></span>
+                    <img src="https://flagcdn.com/w80/<?= e($country['flag_code']); ?>.png" alt="<?= e($country['name']); ?> flag" class="ge-flag-circle ge-flag-circle-xl">
                     <div>
                         <h2 class="h3 fw-bold mb-0">Explore <?= e($country['name']); ?></h2>
                         <span class="small text-muted">Study, Work &amp; Mobility Overview</span>
@@ -119,7 +119,7 @@ require 'includes/breadcrumb.php';
                         <nav class="ge-sidebar-nav d-flex flex-column gap-1" aria-label="Countries">
                             <?php foreach ($geData['countries'] as $c): ?>
                                 <a href="country-details.php?slug=<?= e($c['slug']); ?>" class="<?= $c['slug'] === $country['slug'] ? 'active' : ''; ?>">
-                                    <span><?= $c['flag']; ?> <?= e($c['name']); ?></span>
+                                    <span class="d-inline-flex align-items-center gap-2"><img src="https://flagcdn.com/w80/<?= e($c['flag_code']); ?>.png" alt="<?= e($c['name']); ?> flag" class="ge-flag-circle"> <?= e($c['name']); ?></span>
                                     <i class="bi bi-chevron-right small"></i>
                                 </a>
                             <?php endforeach; ?>

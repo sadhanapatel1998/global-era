@@ -41,158 +41,223 @@ ob_start();
 ?>
 
 <!-- =======================================================================
-     SECTION 01: BESPOKE EDITORIAL SPLIT HERO
+     SECTION 01: UNIQUE DARK NAVY ARCHITECTURAL HERO WITH BG IMAGE
 ======================================================================= -->
-<section class="ge-hero-section">
-    <div class="container">
+<?php
+$heroBgImage = ge_image(
+    'assets/images/banners/hero-bg.webp',
+    'https://images.unsplash.com/photo-1541339907198-e08756dedf3f?auto=format&fit=crop&w=1920&q=80'
+);
+?>
+<section class="ge-hero-section" style="background-image: url('<?= e($heroBgImage); ?>');">
+    <div class="ge-hero-bg-glow" aria-hidden="true"></div>
+    <div class="container position-relative z-2">
         <div class="row align-items-center g-4 g-lg-5">
-            <div class="col-lg-6">
-                <span class="ge-hero-kicker">Immigration &amp; Overseas Education</span>
-                <h1 class="ge-hero-title">Your Future Has No Borders.</h1>
+            <!-- Left: Editorial Headline, CTAs & Destination Pills -->
+            <div class="col-lg-7">
+                <div class="ge-hero-badge">
+                    <span class="ge-hero-badge-dot"></span>
+                    Immigration &amp; Overseas Education
+                </div>
+                <h1 class="ge-hero-title">
+                    <span class="ge-hero-line-1">Your Future Has</span>
+                    <span class="ge-hero-line-2" aria-live="polite">
+                        <span id="geHeroTypewriter" class="ge-hero-typewriter" data-words='["No Borders", "Global Horizons", "Endless Opportunities"]'>No Borders</span><span class="ge-type-cursor" aria-hidden="true"></span>
+                    </span>
+                </h1>
                 <p class="ge-hero-text">
                     Explore global opportunities to study, work, and settle abroad with transparent, personalized guidance from Global Era.
                 </p>
-                <div class="d-flex flex-wrap gap-3">
+
+                <div class="d-flex flex-wrap gap-3 mb-4 pb-2">
                     <a href="study-abroad.php" class="ge-btn-primary">
-                        Explore Opportunities <i class="bi bi-arrow-right ms-1"></i>
+                        Explore Opportunities <i class="bi bi-arrow-right"></i>
                     </a>
                     <button type="button"
-                            class="ge-btn-outline"
+                            class="ge-btn-outline ge-btn-outline-white"
                             data-bs-toggle="modal"
                             data-bs-target="#globalEraEnquiryModal"
                             data-service="General Consultation">
-                        Free Consultation
+                        Book Free Consultation
                     </button>
                 </div>
 
-                <div class="ge-hero-pillars">
-                    <div class="ge-hero-pillar-item"><i class="bi bi-mortarboard"></i> University Admissions</div>
-                    <div class="ge-hero-pillar-item"><i class="bi bi-briefcase"></i> Work &amp; Skilled Visas</div>
-                    <div class="ge-hero-pillar-item"><i class="bi bi-patch-check"></i> PR &amp; Family Migration</div>
+                <!-- Destination Quick Links -->
+                <div class="ge-hero-dest-wrap">
+                    <div class="small text-white-50 fw-semibold text-uppercase mb-2" style="letter-spacing: 0.08em; font-size: 0.72rem;">
+                        Popular Destinations
+                    </div>
+                    <div class="d-flex flex-wrap gap-3">
+                        <a href="country-details.php?slug=canada" class="ge-hero-flag-btn" title="Canada" aria-label="Canada"><img src="https://flagcdn.com/w80/ca.png" alt="Canada"></a>
+                        <a href="country-details.php?slug=australia" class="ge-hero-flag-btn" title="Australia" aria-label="Australia"><img src="https://flagcdn.com/w80/au.png" alt="Australia"></a>
+                        <a href="country-details.php?slug=united-kingdom" class="ge-hero-flag-btn" title="United Kingdom" aria-label="United Kingdom"><img src="https://flagcdn.com/w80/gb.png" alt="United Kingdom"></a>
+                        <a href="country-details.php?slug=united-states" class="ge-hero-flag-btn" title="United States" aria-label="United States"><img src="https://flagcdn.com/w80/us.png" alt="United States"></a>
+                        <a href="country-details.php?slug=germany" class="ge-hero-flag-btn" title="Germany" aria-label="Germany"><img src="https://flagcdn.com/w80/de.png" alt="Germany"></a>
+                        <a href="country-details.php?slug=new-zealand" class="ge-hero-flag-btn" title="New Zealand" aria-label="New Zealand"><img src="https://flagcdn.com/w80/nz.png" alt="New Zealand"></a>
+                    </div>
                 </div>
             </div>
 
-            <div class="col-lg-6">
-                <div class="ge-hero-visual-frame">
-                    <div class="swiper ge-hero-swiper">
-                        <div class="swiper-wrapper">
-                            <?php foreach ($heroSlides as $slide): ?>
-                                <div class="swiper-slide ge-hero-visual-slide">
-                                    <img src="<?= e($slide['image']); ?>"
-                                         alt="<?= e($slide['title']); ?>"
-                                         onerror="this.style.opacity='0';">
-                                    <div class="ge-hero-caption-bar">
-                                        <div>
-                                            <span class="small text-uppercase fw-bold text-warning d-block"><?= e($slide['kicker']); ?></span>
-                                            <span class="h6 text-white fw-bold mb-0"><?= e($slide['title']); ?></span>
-                                        </div>
-                                        <a href="<?= e($slide['cta_link']); ?>" class="btn btn-sm btn-light fw-semibold">
-                                            Explore <i class="bi bi-arrow-right ms-1"></i>
-                                        </a>
-                                    </div>
+            <!-- Right: Generous Consultation Card -->
+            <div class="col-lg-5">
+                <div class="ge-hero-form-card ms-lg-auto">
+                    <div class="ge-hero-form-head d-flex align-items-center justify-content-between mb-3 pb-3 border-bottom">
+                        <div>
+                            <span class="d-block text-uppercase fw-bold text-secondary-ge" style="font-size: 0.7rem; letter-spacing: 0.1em;">Free Profile Review</span>
+                            <h2 class="h4 fw-bold text-primary-ge mb-0">Get a Free Consultation</h2>
+                        </div>
+                        <span class="ge-hero-form-icon"><i class="bi bi-compass"></i></span>
+                    </div>
+
+                    <form class="ge-ajax-form needs-validation" action="ajax/submit-enquiry.php" method="POST" novalidate>
+                        <input type="hidden" name="csrf_token" value="<?= e($csrfToken); ?>">
+                        <input type="hidden" name="form_source" value="Hero Consultation Card">
+                        <div class="d-none" aria-hidden="true"><input type="text" name="website" tabindex="-1" autocomplete="off"></div>
+
+                        <div class="row g-2 g-sm-3">
+                            <div class="col-12">
+                                <div class="ge-input-icon-wrap">
+                                    <i class="bi bi-person"></i>
+                                    <input type="text" class="form-control ge-form-control" name="full_name" placeholder="Full Name *" required minlength="2">
                                 </div>
-                            <?php endforeach; ?>
+                            </div>
+                            <div class="col-sm-6">
+                                <div class="ge-input-icon-wrap">
+                                    <i class="bi bi-envelope"></i>
+                                    <input type="email" class="form-control ge-form-control" name="email" placeholder="Email Address *" required>
+                                </div>
+                            </div>
+                            <div class="col-sm-6">
+                                <div class="ge-input-icon-wrap">
+                                    <i class="bi bi-telephone"></i>
+                                    <input type="tel" class="form-control ge-form-control" name="phone" placeholder="Phone Number *" required pattern="^[0-9+\-\s()]{7,20}$">
+                                </div>
+                            </div>
+                            <div class="col-sm-6">
+                                <div class="ge-input-icon-wrap">
+                                    <i class="bi bi-briefcase"></i>
+                                    <select class="form-select ge-form-control" name="interested_service" required>
+                                        <option value="">Interested Service *</option>
+                                        <option value="Study Abroad">Study Abroad</option>
+                                        <option value="Work Abroad">Work Abroad</option>
+                                        <option value="Immigration / PR">Immigration / PR</option>
+                                        <option value="Visitor Visa">Visitor Visa</option>
+                                        <option value="Language Coaching">Language Coaching</option>
+                                    </select>
+                                </div>
+                            </div>
+                            <div class="col-sm-6">
+                                <div class="ge-input-icon-wrap">
+                                    <i class="bi bi-globe2"></i>
+                                    <select class="form-select ge-form-control" name="preferred_country" required>
+                                        <option value="">Preferred Country *</option>
+                                        <option value="Canada">Canada</option>
+                                        <option value="Australia">Australia</option>
+                                        <option value="United Kingdom">United Kingdom</option>
+                                        <option value="United States">United States</option>
+                                        <option value="Germany">Germany</option>
+                                        <option value="New Zealand">New Zealand</option>
+                                        <option value="Europe">Europe</option>
+                                    </select>
+                                </div>
+                            </div>
+                            <div class="col-12">
+                                <div class="form-check mb-1">
+                                    <input class="form-check-input" type="checkbox" name="consent" value="1" id="heroConsentInline" required>
+                                    <label class="form-check-label" for="heroConsentInline">
+                                        I accept the <a href="privacy-policy.php" class="text-decoration-underline">Privacy Policy</a> and request a callback.
+                                    </label>
+                                </div>
+                            </div>
+                            <div class="col-12">
+                                <button type="submit" class="ge-btn-primary w-100 justify-content-center py-2">
+                                    <span class="ge-btn-text">Submit Enquiry</span>
+                                    <i class="bi bi-arrow-right"></i>
+                                    <span class="spinner-border spinner-border-sm ms-1 d-none ge-btn-spinner" role="status" aria-hidden="true"></span>
+                                </button>
+                            </div>
                         </div>
-                        <div class="swiper-pagination"></div>
+                    </form>
+
+                    <div class="ge-hero-form-trust d-flex justify-content-between pt-3 mt-3 border-top">
+                        <span><i class="bi bi-shield-check text-secondary-ge me-1"></i>Transparent Advice</span>
+                        <span><i class="bi bi-person-check text-secondary-ge me-1"></i>1-on-1 Guidance</span>
                     </div>
                 </div>
             </div>
-        </div>
-
-        <!-- Full-Width Compact Quick Enquiry Bar (Desktop) -->
-        <div class="ge-hero-form-card d-none d-lg-block mt-4">
-            <form class="ge-ajax-form needs-validation" action="ajax/submit-enquiry.php" method="POST" novalidate>
-                <input type="hidden" name="csrf_token" value="<?= e($csrfToken); ?>">
-                <input type="hidden" name="form_source" value="Hero Quick Form">
-                <div class="d-none" aria-hidden="true"><input type="text" name="website" tabindex="-1" autocomplete="off"></div>
-                <div class="row g-2 align-items-center">
-                    <div class="col-lg-2">
-                        <input type="text" class="form-control ge-form-control form-control-sm" name="full_name" placeholder="Full Name *" required minlength="2">
-                    </div>
-                    <div class="col-lg-2">
-                        <input type="email" class="form-control ge-form-control form-control-sm" name="email" placeholder="Email *" required>
-                    </div>
-                    <div class="col-lg-2">
-                        <input type="tel" class="form-control ge-form-control form-control-sm" name="phone" placeholder="Phone *" required pattern="^[0-9+\-\s()]{7,20}$">
-                    </div>
-                    <div class="col-lg-2">
-                        <select class="form-select ge-form-control form-select-sm" name="preferred_country" required>
-                            <option value="">Country *</option>
-                            <option value="Canada">Canada</option>
-                            <option value="Australia">Australia</option>
-                            <option value="United Kingdom">United Kingdom</option>
-                            <option value="United States">United States</option>
-                            <option value="Germany">Germany</option>
-                            <option value="New Zealand">New Zealand</option>
-                        </select>
-                    </div>
-                    <div class="col-lg-2">
-                        <select class="form-select ge-form-control form-select-sm" name="interested_service" required>
-                            <option value="">Service *</option>
-                            <option value="Study Abroad">Study Abroad</option>
-                            <option value="Work Abroad">Work Abroad</option>
-                            <option value="Immigration / PR">Immigration / PR</option>
-                            <option value="Visitor Visa">Visitor Visa</option>
-                            <option value="Language Coaching">Language Coaching</option>
-                        </select>
-                    </div>
-                    <div class="col-lg-2">
-                        <button type="submit" class="ge-btn-primary ge-btn-sm w-100 justify-content-center">
-                            <span class="ge-btn-text">Get Callback</span>
-                            <span class="spinner-border spinner-border-sm ms-1 d-none ge-btn-spinner" role="status" aria-hidden="true"></span>
-                        </button>
-                    </div>
-                    <div class="col-12">
-                        <div class="form-check mb-0">
-                            <input class="form-check-input" type="checkbox" name="consent" value="1" id="heroConsentInline" required>
-                            <label class="form-check-label small text-muted" for="heroConsentInline">
-                                I accept the <a href="privacy-policy.php" class="text-decoration-underline">Privacy Policy</a>.
-                            </label>
-                        </div>
-                    </div>
-                </div>
-            </form>
         </div>
     </div>
 </section>
 
 <!-- =======================================================================
-     SECTION 02: QUICK SERVICE CATEGORIES (ARCHITECTURAL STRIP)
+     SECTION 02: QUICK SERVICE CATEGORIES (FEATURE CARDS WITH WAVE & CIRCLE CTA)
 ======================================================================= -->
 <section class="ge-quick-categories">
     <div class="container">
-        <div class="row g-0">
+        <div class="row g-3 g-lg-4">
             <div class="col-lg-3 col-sm-6">
-                <div class="ge-quick-strip-item">
-                    <span class="ge-quick-index">01 / STUDY</span>
+                <a href="study-abroad.php" class="ge-quick-strip-item ge-strip-red">
+                    <div class="d-flex align-items-center justify-content-between mb-3">
+                        <span class="ge-strip-icon"><i class="bi bi-mortarboard"></i></span>
+                        <span class="ge-quick-index">01 / STUDY</span>
+                    </div>
                     <h2 class="h5 fw-bold mb-2">Study Abroad</h2>
-                    <p class="small text-muted mb-3">University admissions, course selection, SOP guidance, and student visa filing.</p>
-                    <a href="study-abroad.php" class="ge-quick-link">Explore Study Abroad <i class="bi bi-arrow-right"></i></a>
-                </div>
+                    <p class="small">University admissions, course selection, SOP guidance, and student visa filing.</p>
+                    <div class="mt-auto d-flex justify-content-end position-relative z-2">
+                        <span class="ge-circle-arrow ge-arrow-red"><i class="bi bi-arrow-right"></i></span>
+                    </div>
+                    <svg class="ge-card-wave" viewBox="0 0 300 44" preserveAspectRatio="none" aria-hidden="true">
+                        <path d="M0,18 C65,0 115,38 220,44 L0,44 Z" fill="currentColor"/>
+                    </svg>
+                </a>
             </div>
             <div class="col-lg-3 col-sm-6">
-                <div class="ge-quick-strip-item">
-                    <span class="ge-quick-index">02 / WORK</span>
+                <a href="work-abroad.php" class="ge-quick-strip-item ge-strip-blue">
+                    <div class="d-flex align-items-center justify-content-between mb-3">
+                        <span class="ge-strip-icon"><i class="bi bi-briefcase"></i></span>
+                        <span class="ge-quick-index">02 / WORK</span>
+                    </div>
                     <h2 class="h5 fw-bold mb-2">Work Abroad</h2>
-                    <p class="small text-muted mb-3">Skilled worker permits, EU Blue Card, and employer-sponsored visa guidance.</p>
-                    <a href="work-abroad.php" class="ge-quick-link">Explore Work Visas <i class="bi bi-arrow-right"></i></a>
-                </div>
+                    <p class="small">Skilled worker permits, EU Blue Card, and employer-sponsored visa guidance.</p>
+                    <div class="mt-auto d-flex justify-content-end position-relative z-2">
+                        <span class="ge-circle-arrow ge-arrow-navy"><i class="bi bi-arrow-right"></i></span>
+                    </div>
+                    <svg class="ge-card-wave" viewBox="0 0 300 44" preserveAspectRatio="none" aria-hidden="true">
+                        <path d="M0,18 C65,0 115,38 220,44 L0,44 Z" fill="currentColor"/>
+                    </svg>
+                </a>
             </div>
             <div class="col-lg-3 col-sm-6">
-                <div class="ge-quick-strip-item">
-                    <span class="ge-quick-index">03 / MIGRATE</span>
+                <a href="immigration.php" class="ge-quick-strip-item ge-strip-gold">
+                    <div class="d-flex align-items-center justify-content-between mb-3">
+                        <span class="ge-strip-icon"><i class="bi bi-globe2"></i></span>
+                        <span class="ge-quick-index">03 / MIGRATE</span>
+                    </div>
                     <h2 class="h5 fw-bold mb-2">Migrate Abroad</h2>
-                    <p class="small text-muted mb-3">Permanent residency pathways including Express Entry, PNP, and SkillSelect.</p>
-                    <a href="immigration.php" class="ge-quick-link">Explore Migration <i class="bi bi-arrow-right"></i></a>
-                </div>
+                    <p class="small">Permanent residency pathways including Express Entry, PNP, and SkillSelect.</p>
+                    <div class="mt-auto d-flex justify-content-end position-relative z-2">
+                        <span class="ge-circle-arrow ge-arrow-red"><i class="bi bi-arrow-right"></i></span>
+                    </div>
+                    <svg class="ge-card-wave" viewBox="0 0 300 44" preserveAspectRatio="none" aria-hidden="true">
+                        <path d="M0,18 C65,0 115,38 220,44 L0,44 Z" fill="currentColor"/>
+                    </svg>
+                </a>
             </div>
             <div class="col-lg-3 col-sm-6">
-                <div class="ge-quick-strip-item">
-                    <span class="ge-quick-index">04 / VISIT</span>
+                <a href="visa-services.php" class="ge-quick-strip-item ge-strip-indigo">
+                    <div class="d-flex align-items-center justify-content-between mb-3">
+                        <span class="ge-strip-icon"><i class="bi bi-airplane"></i></span>
+                        <span class="ge-quick-index">04 / VISIT</span>
+                    </div>
                     <h2 class="h5 fw-bold mb-2">Visit Abroad</h2>
-                    <p class="small text-muted mb-3">Tourist, family visit, business, and parent Super Visa documentation support.</p>
-                    <a href="visa-services.php" class="ge-quick-link">Explore Visitor Visas <i class="bi bi-arrow-right"></i></a>
-                </div>
+                    <p class="small">Tourist, family visit, business, and parent Super Visa documentation support.</p>
+                    <div class="mt-auto d-flex justify-content-end position-relative z-2">
+                        <span class="ge-circle-arrow ge-arrow-navy"><i class="bi bi-arrow-right"></i></span>
+                    </div>
+                    <svg class="ge-card-wave" viewBox="0 0 300 44" preserveAspectRatio="none" aria-hidden="true">
+                        <path d="M0,18 C65,0 115,38 220,44 L0,44 Z" fill="currentColor"/>
+                    </svg>
+                </a>
             </div>
         </div>
     </div>
@@ -207,11 +272,11 @@ ob_start();
             <div class="col-lg-6" data-aos="fade-right">
                 <div class="ge-about-media">
                     <div class="ge-about-dot-shape"></div>
-                    <img src="<?= e(ge_image('assets/images/about/about-consultant.webp', 'https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=800&q=80')); ?>"
+                    <img src="<?= e(ge_image('assets/images/about/about-consultant.webp', 'assets/images/about/about-main.jpg')); ?>"
                          alt="Global Era education consultant guiding students"
                          class="ge-about-main-img"
                          loading="lazy">
-                    <img src="<?= e(ge_image('assets/images/about/about-students.webp', 'https://images.unsplash.com/photo-1523240795612-9a054b0db644?auto=format&fit=crop&w=800&q=80')); ?>"
+                    <img src="<?= e(ge_image('assets/images/about/about-students.webp', 'assets/images/about/about-small.jpg')); ?>"
                          alt="International university students collaborating"
                          class="ge-about-sub-img"
                          loading="lazy">
@@ -227,37 +292,25 @@ ob_start();
                     <div class="col-sm-6">
                         <div class="ge-feature-pill">
                             <i class="bi bi-person-check-fill"></i>
-                            <div>
-                                <h3 class="h6 fw-bold mb-1">Personalized Guidance</h3>
-                                <p class="small text-muted mb-0">Tailored roadmaps aligned with your academic and career goals.</p>
-                            </div>
+                            <h3 class="h6 fw-bold mb-0">Personalized Guidance</h3>
                         </div>
                     </div>
                     <div class="col-sm-6">
                         <div class="ge-feature-pill">
                             <i class="bi bi-file-earmark-check-fill"></i>
-                            <div>
-                                <h3 class="h6 fw-bold mb-1">Application Assistance</h3>
-                                <p class="small text-muted mb-0">Careful review of forms, SOPs, and financial documents.</p>
-                            </div>
+                            <h3 class="h6 fw-bold mb-0">Application Assistance</h3>
                         </div>
                     </div>
                     <div class="col-sm-6">
                         <div class="ge-feature-pill">
                             <i class="bi bi-compass-fill"></i>
-                            <div>
-                                <h3 class="h6 fw-bold mb-1">Country &amp; Course Selection</h3>
-                                <p class="small text-muted mb-0">Objective comparisons across leading global destinations.</p>
-                            </div>
+                            <h3 class="h6 fw-bold mb-0">Country &amp; Course Selection</h3>
                         </div>
                     </div>
                     <div class="col-sm-6">
                         <div class="ge-feature-pill">
                             <i class="bi bi-shield-check"></i>
-                            <div>
-                                <h3 class="h6 fw-bold mb-1">Transparent Process</h3>
-                                <p class="small text-muted mb-0">Clear checklists, realistic timelines, and no false promises.</p>
-                            </div>
+                            <h3 class="h6 fw-bold mb-0">Transparent Process</h3>
                         </div>
                     </div>
                 </div>
@@ -295,11 +348,11 @@ ob_start();
                         <div class="ge-country-card">
                             <img src="<?= e($country['image']); ?>" alt="Study in <?= e($country['name']); ?>" loading="lazy">
                             <div class="ge-country-overlay">
-                                <div class="d-flex align-items-center gap-2 mb-2">
-                                    <span class="ge-country-flag" aria-hidden="true"><?= $country['flag']; ?></span>
-                                    <h3 class="h4 text-white fw-bold mb-0"><?= e($country['name']); ?></h3>
+                                <div class="d-flex align-items-center gap-2 mb-3">
+                                    <img src="https://flagcdn.com/w80/<?= e($country['flag_code']); ?>.png" alt="<?= e($country['name']); ?> flag" class="ge-flag-circle ge-flag-circle-lg" loading="lazy">
+                                    <h5 class="text-white fw-bold mb-0"><?= e($country['name']); ?></h3>
                                 </div>
-                                <p class="small text-white-50 mb-3"><?= e($country['short_description']); ?></p>
+                                <p class="small text-white-50 mb-4"><?= e($country['short_description']); ?></p>
                                 <a href="country-details.php?slug=<?= e($country['slug']); ?>" class="ge-country-link">
                                     Explore Country <i class="bi bi-arrow-right"></i>
                                 </a>

@@ -117,7 +117,7 @@ $canonicalUrl = ge_canonical_url();
                     </a>
 
                     <!-- Mobile Controls -->
-                    <div class="d-flex align-items-center px-2 d-xl-none">
+                    <div class="d-flex align-items-center d-xl-none">
                         <button class="navbar-toggler ge-toggler border-0" type="button" data-bs-toggle="offcanvas" data-bs-target="#geMobileMenu" aria-controls="geMobileMenu" aria-label="Toggle navigation">
                             <i class="bi bi-list fs-2"></i>
                         </button>

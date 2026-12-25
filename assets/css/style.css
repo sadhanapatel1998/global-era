@@ -15,9 +15,9 @@
     --ge-light-blue: #EAF0F9;
     --ge-light-red: #FFF1F3;
 
-    --ge-heading: #06183F;
-    --ge-text: #475569;
-    --ge-muted: #64748B;
+    --ge-heading: #020D27;
+    --ge-text: #1E293B;
+    --ge-muted: #222;
     --ge-border: #E2E8F0;
 
     --ge-heading-font: 'Sora', sans-serif;
@@ -41,7 +41,7 @@ html, body {
 
 body {
     font-family: muli, 'Mulish', sans-serif !important;
-    font-size: clamp(1rem, 0.96rem + 0.22vw, 1.1rem);
+    font-size: clamp(1rem, 0.96rem + 0.22vw, 1.05rem);
     line-height: 1.7;
     color: var(--ge-text);
     background-color: var(--ge-white);
@@ -49,12 +49,22 @@ body {
 }
 
 h1, h2, h3, h4, h5, h6,
+.h1, .h2, .h3, .h4, .h5, .h6,
 .ge-heading {
     font-family: var(--ge-heading-font);
     color: var(--ge-heading);
     font-weight: 700;
     line-height: 1.2;
     letter-spacing: -0.025em;
+}
+
+.text-muted {
+    color: var(--ge-muted) !important;
+}
+
+h1.text-muted, h2.text-muted, h3.text-muted,
+h4.text-muted, h5.text-muted, h6.text-muted {
+    color: var(--ge-heading) !important;
 }
 
 a {
@@ -86,7 +96,7 @@ img {
 
 /* Section Spacing & Titles */
 .ge-section {
-    padding-block: clamp(3.5rem, 6vw, 5.75rem);
+    padding-block: clamp(2.5rem, 6vw, 3.75rem);
 }
 
 .ge-eyebrow {
@@ -112,12 +122,12 @@ img {
 
 .ge-section-title {
     font-size: clamp(1.75rem, 1.35rem + 1.8vw, 2.65rem);
-    font-weight: 800;
+    font-weight: 700;
     margin-bottom: 0.85rem;
 }
 
 .ge-section-subtitle {
-    color: var(--ge-muted);
+    color: var(--ge-text);
     font-size: clamp(0.98rem, 0.94rem + 0.2vw, 1.08rem);
     max-width: 660px;
 }
@@ -584,201 +594,458 @@ img {
 }
 
 /* ==========================================================================
-   Hero Section (Bespoke Editorial Split Canvas)
+   Hero Section (Unique Dark Navy Architectural Split)
    ========================================================================== */
 .ge-hero-section {
     position: relative;
-    background-color: var(--ge-light);
-    border-bottom: 1px solid var(--ge-border);
-    padding-block: clamp(2.5rem, 4.5vw, 4.25rem);
+    background-color: var(--ge-primary-dark);
+    background-size: cover;
+    background-position: center;
+    color: var(--ge-white);
+    padding-block: clamp(3.25rem, 5.5vw, 5rem);
+    overflow: hidden;
 }
 
-.ge-hero-kicker {
+.ge-hero-bg-glow {
+    position: absolute;
+    inset: 0;
+    background:
+        linear-gradient(125deg, rgba(2, 13, 39, 0.90) 0%, rgba(6, 24, 63, 0.80) 55%, rgba(15, 41, 92, 0.72) 100%),
+        radial-gradient(circle at 12% 18%, rgba(230, 0, 35, 0.16) 0%, transparent 40%),
+        radial-gradient(circle at 85% 80%, rgba(255, 182, 0, 0.12) 0%, transparent 45%);
+    pointer-events: none;
+}
+
+.ge-hero-badge {
     display: inline-flex;
     align-items: center;
-    gap: 10px;
-    color: var(--ge-secondary);
+    gap: 8px;
+    padding: 0.42rem 0.95rem;
+    border-radius: 999px;
+    background: rgba(255, 255, 255, 0.08);
+    border: 1px solid rgba(255, 182, 0, 0.35);
+    color: var(--ge-accent);
     font-family: var(--ge-heading-font);
-    font-size: 0.78rem;
+    font-size: 0.76rem;
     font-weight: 700;
-    letter-spacing: 0.14em;
+    letter-spacing: 0.1em;
     text-transform: uppercase;
-    margin-bottom: 1rem;
+    margin-bottom: 1.25rem;
 }
 
-.ge-hero-kicker::before {
-    content: "";
-    width: 28px;
-    height: 2px;
+.ge-hero-badge-dot {
+    width: 7px;
+    height: 7px;
+    border-radius: 50%;
     background-color: var(--ge-secondary);
+    box-shadow: 0 0 0 4px rgba(230, 0, 35, 0.25);
 }
 
 .ge-hero-title {
-    font-size: clamp(2.2rem, 1.5rem + 2.8vw, 3.6rem);
-    font-weight: 800;
-    color: var(--ge-primary);
-    margin-bottom: 1.1rem;
-    line-height: 1.1;
+    font-size: clamp(2.25rem, 1.55rem + 2.8vw, 3.65rem);
+    font-weight: 700;
+    color: var(--ge-white);
+    margin-bottom: 1.15rem;
+    line-height: 1.14;
+    text-shadow: 0 4px 20px rgba(0, 0, 0, 0.48), 0 1px 3px rgba(2, 13, 39, 0.85);
+}
+
+.ge-hero-line-1 {
+    display: block;
+    animation: geTitleReveal 0.75s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+.ge-hero-line-2 {
+    display: flex;
+    align-items: center;
+    min-height: 1.22em;
+    margin-top: 0.1rem;
+}
+
+/* .ge-hero-typewriter {
+    color: var(--ge-accent);
+    text-shadow: 0 4px 22px rgba(255, 182, 0, 0.28), 0 2px 6px rgba(0, 0, 0, 0.55);
+} */
+
+.ge-type-cursor {
+    display: inline-block;
+    width: 3px;
+    height: 0.92em;
+    margin-left: 5px;
+    background-color: var(--ge-secondary);
+    animation: geCursorBlink 0.85s step-end infinite;
+}
+
+@keyframes geCursorBlink {
+    0%, 100% { opacity: 1; }
+    50% { opacity: 0; }
+}
+
+@keyframes geTitleReveal {
+    from {
+        opacity: 0;
+        transform: translateY(16px);
+        filter: blur(4px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+        filter: blur(0);
+    }
 }
 
 .ge-hero-text {
-    font-size: clamp(1rem, 0.96rem + 0.25vw, 1.12rem);
-    color: var(--ge-text);
+    font-size: clamp(1rem, 0.95rem + 0.24vw, 1.12rem);
+    color: rgba(255, 255, 255, 0.82);
     max-width: 540px;
     margin-bottom: 1.75rem;
 }
 
-.ge-hero-pillars {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 1.5rem;
-    padding-top: 1.5rem;
-    margin-top: 2rem;
-    border-top: 1px solid var(--ge-border);
+.ge-hero-dest-wrap {
+    padding-top: 1.25rem;
+    border-top: 1px solid rgba(255, 255, 255, 0.12);
 }
 
-.ge-hero-pillar-item {
-    display: flex;
-    align-items: center;
-    gap: 8px;
-    font-family: var(--ge-heading-font);
-    font-size: 0.84rem;
-    font-weight: 600;
-    color: var(--ge-primary);
-}
-
-.ge-hero-pillar-item i {
-    color: var(--ge-secondary);
-}
-
-.ge-hero-visual-frame {
-    position: relative;
-    border-radius: var(--ge-radius-lg);
+.ge-hero-flag-btn {
+    width: 52px;
+    height: 52px;
+    border-radius: 50%;
     overflow: hidden;
-    border: 1px solid var(--ge-border);
-    box-shadow: var(--ge-shadow-md);
-    background: var(--ge-white);
-}
-
-.ge-hero-visual-slide {
-    aspect-ratio: 4 / 3;
+    display: inline-flex;
     position: relative;
-    background: linear-gradient(135deg, var(--ge-primary) 0%, var(--ge-primary-light) 100%);
+    border: 2px solid rgba(255, 255, 255, 0.38);
+    box-shadow: 0 4px 14px rgba(0, 0, 0, 0.28);
+    transition: transform 0.28s cubic-bezier(0.22, 1, 0.36, 1), border-color 0.28s ease, box-shadow 0.28s ease;
+    animation: geFlagCoinIn 0.65s cubic-bezier(0.22, 1, 0.36, 1) both, geFlagHalo 4.2s ease-in-out infinite;
 }
 
-.ge-hero-visual-slide img {
+.ge-hero-flag-btn::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(120deg, transparent 25%, rgba(255, 255, 255, 0.45) 50%, transparent 75%);
+    transform: translateX(-130%);
+    transition: transform 0.55s ease;
+    pointer-events: none;
+}
+
+.ge-hero-flag-btn:nth-child(1) { animation-delay: 0.06s, 0s; }
+.ge-hero-flag-btn:nth-child(2) { animation-delay: 0.14s, 0.7s; }
+.ge-hero-flag-btn:nth-child(3) { animation-delay: 0.22s, 1.4s; }
+.ge-hero-flag-btn:nth-child(4) { animation-delay: 0.30s, 2.1s; }
+.ge-hero-flag-btn:nth-child(5) { animation-delay: 0.38s, 2.8s; }
+.ge-hero-flag-btn:nth-child(6) { animation-delay: 0.46s, 3.5s; }
+
+.ge-hero-flag-btn img {
     width: 100%;
     height: 100%;
     object-fit: cover;
 }
 
-.ge-hero-caption-bar {
-    position: absolute;
-    left: 0;
-    right: 0;
-    bottom: 0;
-    background: linear-gradient(180deg, transparent 0%, rgba(2, 13, 39, 0.88) 100%);
-    color: var(--ge-white);
-    padding: 2rem 1.5rem 1.25rem;
-    display: flex;
-    justify-content: space-between;
-    align-items: flex-end;
+.ge-hero-flag-btn:hover {
+    animation-play-state: paused;
+    transform: scale(1.12);
+    border-color: var(--ge-accent);
+    box-shadow: 0 0 0 5px rgba(255, 182, 0, 0.24), 0 10px 20px rgba(0, 0, 0, 0.35);
 }
 
+.ge-hero-flag-btn:hover::after {
+    transform: translateX(130%);
+}
+
+@keyframes geFlagCoinIn {
+    from {
+        opacity: 0;
+        transform: perspective(300px) rotateY(-65deg) scale(0.8);
+    }
+    to {
+        opacity: 1;
+        transform: perspective(300px) rotateY(0deg) scale(1);
+    }
+}
+
+@keyframes geFlagHalo {
+    0%, 70%, 100% {
+        box-shadow: 0 4px 14px rgba(0, 0, 0, 0.28), 0 0 0 0 rgba(255, 182, 0, 0);
+    }
+    35% {
+        box-shadow: 0 4px 14px rgba(0, 0, 0, 0.28), 0 0 0 6px rgba(255, 182, 0, 0.26);
+    }
+}
+
+.ge-flag-circle {
+    width: 22px;
+    height: 22px;
+    border-radius: 4px;
+    object-fit: cover;
+    border: 1px solid rgba(255, 255, 255, 0.45);
+    flex-shrink: 0;
+}
+
+.ge-flag-circle-lg {
+    width: 28px;
+    height: 28px;
+}
+
+.ge-flag-circle-xl {
+    width: 44px;
+    height: 44px;
+    border-color: var(--ge-border);
+}
+
+/* Generous Consultation Card */
 .ge-hero-form-card {
     background: var(--ge-white);
-    border: 1px solid var(--ge-border);
-    border-top: 3px solid var(--ge-secondary);
-    border-radius: var(--ge-radius-md);
-    padding: 1.5rem;
-    box-shadow: var(--ge-shadow-md);
+    color: var(--ge-text);
+    border-radius: 10px;
+    padding: 1.75rem;
+    max-width: 500px;
+    box-shadow: 0 24px 54px rgba(0, 0, 0, 0.34);
+}
+
+.ge-hero-form-icon {
+    width: 42px;
+    height: 42px;
+    border-radius: 8px;
+    background: var(--ge-light-blue);
+    color: var(--ge-primary);
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.25rem;
+}
+
+.ge-hero-form-trust {
+    font-size: 0.86rem;
+    font-weight: 600;
+    color: var(--ge-primary);
+}
+
+.ge-hero-form-card .form-check-label {
+    font-size: 0.88rem;
+    color: #334155;
+    font-weight: 500;
+}
+
+.ge-hero-form-card .ge-btn-primary {
+    font-size: 0.96rem;
+    padding: 0.72rem 1.35rem;
+}
+
+.ge-input-icon-wrap {
+    position: relative;
+}
+
+.ge-input-icon-wrap > i {
+    position: absolute;
+    left: 12px;
+    top: 50%;
+    transform: translateY(-50%);
+    color: var(--ge-primary);
+    opacity: 0.72;
+    font-size: 0.96rem;
+    pointer-events: none;
+    z-index: 2;
+}
+
+.ge-input-icon-wrap .ge-form-control {
+    padding-left: 2.35rem;
+    font-size: 0.95rem;
+    font-weight: 500;
+    color: var(--ge-primary);
+    border-color: #CBD5E1;
+}
+
+.ge-input-icon-wrap .ge-form-control::placeholder {
+    color: #475569;
+    opacity: 1;
 }
 
 /* ==========================================================================
    Quick Service Categories (Architectural 4-Column Strip)
    ========================================================================== */
 .ge-quick-categories {
-    background-color: var(--ge-white);
+    background-color: var(--ge-light);
     border-bottom: 1px solid var(--ge-border);
-    padding-block: 0;
+    padding-block: 2.5rem;
 }
 
 .ge-quick-strip-item {
-    padding: 2rem 1.5rem;
-    border-right: 1px solid var(--ge-border);
+    background: var(--ge-white);
+    border: 1px solid rgba(6, 24, 63, 0.07);
+    border-radius: 14px;
+    padding: 1.5rem 1.4rem 1.35rem;
     height: 100%;
     display: flex;
     flex-direction: column;
-    transition: var(--ge-transition);
+    box-shadow: 0 10px 28px rgba(6, 24, 63, 0.06);
+    transition: transform 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease;
     position: relative;
+    overflow: hidden;
 }
 
-.ge-quick-strip-item:last-child {
-    border-right: 0;
+.ge-quick-strip-item h2,
+.ge-quick-strip-item h5 {
+    color: var(--ge-primary-dark);
+    font-weight: 800;
 }
 
-.ge-quick-strip-item::before {
-    content: "";
-    position: absolute;
-    top: 0;
-    left: 0;
-    right: 0;
-    height: 3px;
-    background-color: var(--ge-secondary);
-    transform: scaleX(0);
-    transform-origin: left;
+.ge-quick-strip-item p {
+    color: #334155;
+    line-height: 1.55;
+    position: relative;
+    z-index: 2;
+    margin-bottom: 0;
+}
+
+.ge-strip-icon {
+    width: 52px;
+    height: 52px;
+    border-radius: 12px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.5rem;
     transition: transform 0.25s ease;
 }
 
+.ge-strip-red .ge-strip-icon { background: #FFD0D9; color: #B8001C; }
+.ge-strip-blue .ge-strip-icon { background: #CFE2FF; color: #1E40AF; }
+.ge-strip-gold .ge-strip-icon { background: #FDE68A; color: #B45309; }
+.ge-strip-indigo .ge-strip-icon { background: #CEE7FF; color: #024B87; }
+
 .ge-quick-strip-item:hover {
-    background-color: var(--ge-light);
+    transform: translateY(-5px);
+    box-shadow: 0 16px 36px rgba(6, 24, 63, 0.12);
 }
 
-.ge-quick-strip-item:hover::before {
-    transform: scaleX(1);
+.ge-quick-strip-item:hover .ge-strip-icon {
+    transform: scale(1.06);
 }
 
 .ge-quick-index {
     font-family: var(--ge-heading-font);
-    font-size: 0.78rem;
+    font-size: 0.74rem;
     font-weight: 800;
-    color: var(--ge-secondary);
-    letter-spacing: 0.08em;
-    margin-bottom: 0.65rem;
+    color: #9F0018;
+    background: #FFD6DD;
+    padding: 0.3rem 0.65rem;
+    border-radius: 6px;
+    letter-spacing: 0.06em;
 }
 
-.ge-quick-link {
-    font-family: var(--ge-heading-font);
-    font-weight: 700;
-    font-size: 0.85rem;
-    color: var(--ge-primary);
-    margin-top: auto;
+.ge-circle-arrow {
+    width: 36px;
+    height: 36px;
+    border-radius: 50%;
     display: inline-flex;
     align-items: center;
-    gap: 6px;
+    justify-content: center;
+    color: var(--ge-white);
+    font-size: 0.95rem;
+    transition: transform 0.25s ease;
 }
 
-.ge-quick-strip-item:hover .ge-quick-link {
-    color: var(--ge-secondary);
+.ge-arrow-red { background-color: var(--ge-secondary); }
+.ge-arrow-navy { background-color: var(--ge-primary); }
+
+.ge-quick-strip-item:hover .ge-circle-arrow {
+    transform: translateX(3px) scale(1.08);
 }
+
+.ge-card-wave {
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    width: 100%;
+    height: 44px;
+    pointer-events: none;
+    z-index: 1;
+}
+
+.ge-strip-red .ge-card-wave { color: rgba(184, 0, 28, 0.22); }
+.ge-strip-blue .ge-card-wave { color: rgba(30, 64, 175, 0.22); }
+.ge-strip-gold .ge-card-wave { color: rgba(180, 83, 9, 0.24); }
+.ge-strip-indigo .ge-card-wave { color: rgba(2, 75, 135, 0.22); }
 
 /* ==========================================================================
    Editorial Service List Cards & Ledger Rows
    ========================================================================== */
+.ge-service-featured {
+    border-left: 4px solid var(--ge-secondary);
+}
+
+.ge-visa-pill {
+    font-family: var(--ge-heading-font);
+    font-size: 0.72rem;
+    font-weight: 800;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: #9F0018;
+    background: #FFD6DD;
+    padding: 0.25rem 0.6rem;
+    border-radius: 5px;
+}
+
+.ge-visa-svg-box {
+    width: 46px;
+    height: 46px;
+    border-radius: 10px;
+    background: #E6F0FF;
+    color: var(--ge-primary);
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    transition: background-color 0.25s ease, color 0.25s ease, transform 0.25s ease;
+}
+
+.ge-visa-svg-sm {
+    width: 38px;
+    height: 38px;
+    border-radius: 8px;
+}
+
+.ge-visa-svg-sm svg {
+    width: 20px;
+    height: 20px;
+}
+
+.ge-visa-num {
+    font-family: var(--ge-heading-font);
+    font-size: 0.78rem;
+    font-weight: 800;
+    color: var(--ge-primary);
+    background: var(--ge-light);
+    border: 1px solid var(--ge-border);
+    padding: 0.22rem 0.55rem;
+    border-radius: 6px;
+}
+
 .ge-service-row-card {
     background: var(--ge-white);
     border: 1px solid var(--ge-border);
-    border-radius: var(--ge-radius-md);
+    border-top: 3px solid transparent;
+    border-radius: 10px;
     padding: 1.5rem;
     height: 100%;
     display: flex;
     flex-direction: column;
-    transition: var(--ge-transition);
+    box-shadow: 0 4px 16px rgba(6, 24, 63, 0.04);
+    transition: transform 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease;
 }
 
 .ge-service-row-card:hover {
-    border-color: var(--ge-primary);
-    background-color: var(--ge-light);
+    transform: translateY(-4px);
+    border-color: rgba(6, 24, 63, 0.16);
+    border-top-color: var(--ge-secondary);
+    box-shadow: 0 14px 30px rgba(6, 24, 63, 0.09);
+}
+
+.ge-service-row-card:hover .ge-visa-svg-box,
+.ge-service-featured:hover .ge-visa-svg-box {
+    background: var(--ge-secondary);
+    color: var(--ge-white);
+    transform: scale(1.06);
 }
 
 .ge-ledger-item {
@@ -799,14 +1066,15 @@ img {
    ========================================================================== */
 .ge-about-media {
     position: relative;
-    padding-bottom: 2.5rem;
+    padding-bottom: 2.25rem;
 }
 
 .ge-about-main-img {
     border-radius: var(--ge-radius-lg);
     box-shadow: var(--ge-shadow-md);
     width: 88%;
-    aspect-ratio: 1 / 1;
+    aspect-ratio: 10 / 9;
+    max-height: 460px;
     object-fit: cover;
 }
 
@@ -814,11 +1082,11 @@ img {
     position: absolute;
     right: 0;
     bottom: 0;
-    width: 48%;
+    width: 44%;
     aspect-ratio: 4 / 3;
     object-fit: cover;
     border-radius: var(--ge-radius-md);
-    border: 6px solid var(--ge-white);
+    border: 5px solid var(--ge-white);
     box-shadow: var(--ge-shadow-lg);
 }
 
@@ -835,18 +1103,49 @@ img {
 
 .ge-feature-pill {
     display: flex;
-    align-items: flex-start;
-    gap: 12px;
-    padding: 0.9rem 1rem;
-    background: var(--ge-light);
-    border-radius: var(--ge-radius-sm);
-    border-left: 3px solid var(--ge-secondary);
+    align-items: center;
+    gap: 14px;
+    padding: 0.95rem 1.1rem;
+    height: 100%;
+    background: var(--ge-white);
+    border: 1px solid var(--ge-border);
+    border-radius: 10px;
+    box-shadow: 0 6px 18px rgba(6, 24, 63, 0.05);
+    transition: transform 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease;
+}
+
+.ge-feature-pill:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 12px 26px rgba(6, 24, 63, 0.09);
+    border-color: rgba(184, 0, 28, 0.35);
 }
 
 .ge-feature-pill i {
-    color: var(--ge-secondary);
-    font-size: 1.25rem;
+    width: 40px;
+    height: 40px;
+    border-radius: 8px;
+    background: #FFD4DC;
+    color: #B8001C;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.15rem;
     flex-shrink: 0;
+    transition: background-color 0.25s ease, color 0.25s ease;
+}
+
+.ge-feature-pill:hover i {
+    background: var(--ge-secondary);
+    color: var(--ge-white);
+}
+
+.ge-feature-pill h3 {
+    color: var(--ge-primary-dark);
+    font-weight: 700;
+}
+
+.ge-feature-pill p {
+    color: var(--ge-text) !important;
 }
 
 /* ==========================================================================
@@ -854,28 +1153,34 @@ img {
    ========================================================================== */
 .ge-country-card {
     position: relative;
-    border-radius: var(--ge-radius-lg);
+    border-radius: 12px;
     overflow: hidden;
     aspect-ratio: 3 / 4;
-    box-shadow: var(--ge-shadow-md);
+    box-shadow: 0 10px 28px rgba(6, 24, 63, 0.12);
     background-color: var(--ge-primary);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
 }
 
-.ge-country-card img {
+.ge-country-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 18px 40px rgba(6, 24, 63, 0.2);
+}
+
+.ge-country-card > img {
     width: 100%;
     height: 100%;
     object-fit: cover;
     transition: transform 0.6s ease;
 }
 
-.ge-country-card:hover img {
+.ge-country-card:hover > img {
     transform: scale(1.07);
 }
 
 .ge-country-overlay {
     position: absolute;
     inset: 0;
-    background: linear-gradient(180deg, rgba(2, 13, 39, 0.05) 35%, rgba(2, 13, 39, 0.92) 100%);
+    background: linear-gradient(180deg, rgba(2, 13, 39, 0.08) 28%, rgba(2, 13, 39, 0.94) 100%);
     padding: 1.5rem;
     display: flex;
     flex-direction: column;
@@ -883,23 +1188,40 @@ img {
     color: var(--ge-white);
 }
 
-.ge-country-flag {
-    font-size: 1.45rem;
-    line-height: 1;
+.ge-country-overlay .ge-flag-circle-lg {
+    width: 60px;
+    height: 30px;
+    min-width: 30px;
+    border: 2px solid rgba(255, 255, 255, 0.7);
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.35);
+}
+
+.ge-country-overlay p {
+    display: none;
+    color: rgba(255, 255, 255, 0.88) !important;
+    line-height: 1.5;
 }
 
 .ge-country-link {
     color: var(--ge-accent);
     font-family: var(--ge-heading-font);
     font-weight: 700;
-    font-size: 0.88rem;
+    font-size: 0.9rem;
     display: inline-flex;
     align-items: center;
     gap: 6px;
 }
 
-.ge-country-link:hover {
+.ge-country-link i {
+    transition: transform 0.2s ease;
+}
+
+.ge-country-card:hover .ge-country-link {
     color: var(--ge-white);
+}
+
+.ge-country-card:hover .ge-country-link i {
+    transform: translateX(4px);
 }
 
 /* ==========================================================================
