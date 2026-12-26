@@ -10,7 +10,7 @@
  */
 $bcTitle = $breadcrumbTitle ?? 'Job Recruiters Pvt. Ltd.';
 $bcCurrent = $breadcrumbCurrent ?? $bcTitle;
-$bcBanner = ge_image('assets/images/banners/breadcrumb-bg.webp', 'https://images.unsplash.com/photo-1523240795612-9a054b0db644?auto=format&fit=crop&w=1920&q=80');
+$bcBanner = ge_image('assets/images/banners/breadcrumb-bg.webp');
 ?>
 <section class="ge-breadcrumb-section" style="background-image: url('<?= e($bcBanner); ?>');">
     <div class="ge-breadcrumb-overlay"></div>

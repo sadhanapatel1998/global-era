@@ -14,8 +14,8 @@ $heroSlides = [
     [
         'kicker' => 'Overseas Education & Immigration',
         'title' => 'Your Future Has No Borders.',
-        'text' => 'Explore global opportunities to study, work, and settle abroad with transparent, personalized guidance from Global Era.',
-        'image' => ge_image('assets/images/banners/hero-1.webp', 'https://images.unsplash.com/photo-1523050854058-8df90110c9f1?auto=format&fit=crop&w=1920&q=80'),
+        'text' => 'Explore global opportunities to study, work, and settle abroad with transparent, personalized guidance from Job Recruiters Pvt. Ltd..',
+        'image' => ge_image('assets/images/banners/hero-bg.webp'),
         'cta_link' => 'study-abroad.php',
         'cta_label' => 'Explore Opportunities'
     ],
@@ -23,7 +23,7 @@ $heroSlides = [
         'kicker' => 'Global Study Destinations',
         'title' => 'World-Class Campuses Await You.',
         'text' => 'Get structured support for university shortlisting, SOP preparation, scholarships, and student visa documentation.',
-        'image' => ge_image('assets/images/banners/hero-2.webp', 'https://images.unsplash.com/photo-1541339907198-e08756dedf3f?auto=format&fit=crop&w=1920&q=80'),
+        'image' => ge_image('assets/images/banners/breadcrumb-bg.webp'),
         'cta_link' => 'countries.php',
         'cta_label' => 'Explore Destinations'
     ],
@@ -31,7 +31,7 @@ $heroSlides = [
         'kicker' => 'Skilled Migration & Work Visas',
         'title' => 'Take Your Career Beyond Borders.',
         'text' => 'Navigate Canada Express Entry, Australia SkillSelect, Germany Opportunity Card, and global work visa routes clearly.',
-        'image' => ge_image('assets/images/banners/hero-3.webp', 'https://images.unsplash.com/photo-1436491865332-7a61a109cc05?auto=format&fit=crop&w=1920&q=80'),
+        'image' => ge_image('assets/images/immigration/pr-visa.webp'),
         'cta_link' => 'immigration.php',
         'cta_label' => 'View Immigration Pathways'
     ]
@@ -44,10 +44,7 @@ ob_start();
      SECTION 01: UNIQUE DARK NAVY ARCHITECTURAL HERO WITH BG IMAGE
 ======================================================================= -->
 <?php
-$heroBgImage = ge_image(
-    'assets/images/banners/hero-bg.webp',
-    'https://images.unsplash.com/photo-1541339907198-e08756dedf3f?auto=format&fit=crop&w=1920&q=80'
-);
+$heroBgImage = ge_image('assets/images/banners/hero-bg.webp');
 ?>
 <section class="ge-hero-section" style="background-image: url('<?= e($heroBgImage); ?>');">
     <div class="ge-hero-bg-glow" aria-hidden="true"></div>
@@ -90,19 +87,19 @@ $heroBgImage = ge_image(
                     </div>
                     <div class="d-flex flex-wrap gap-3">
                         <a href="country-details.php?slug=canada" class="ge-hero-flag-btn" title="Canada"
-                            aria-label="Canada"><img src="https://flagcdn.com/w80/ca.png" alt="Canada"></a>
+                            aria-label="Canada"><img src="<?= e(ge_flag_src('ca')); ?>" alt="Canada"></a>
                         <a href="country-details.php?slug=australia" class="ge-hero-flag-btn" title="Australia"
-                            aria-label="Australia"><img src="https://flagcdn.com/w80/au.png" alt="Australia"></a>
+                            aria-label="Australia"><img src="<?= e(ge_flag_src('au')); ?>" alt="Australia"></a>
                         <a href="country-details.php?slug=united-kingdom" class="ge-hero-flag-btn"
-                            title="United Kingdom" aria-label="United Kingdom"><img src="https://flagcdn.com/w80/gb.png"
+                            title="United Kingdom" aria-label="United Kingdom"><img src="<?= e(ge_flag_src('gb')); ?>"
                                 alt="United Kingdom"></a>
                         <a href="country-details.php?slug=united-states" class="ge-hero-flag-btn" title="United States"
-                            aria-label="United States"><img src="https://flagcdn.com/w80/us.png"
+                            aria-label="United States"><img src="<?= e(ge_flag_src('us')); ?>"
                                 alt="United States"></a>
                         <a href="country-details.php?slug=germany" class="ge-hero-flag-btn" title="Germany"
-                            aria-label="Germany"><img src="https://flagcdn.com/w80/de.png" alt="Germany"></a>
+                            aria-label="Germany"><img src="<?= e(ge_flag_src('de')); ?>" alt="Germany"></a>
                         <a href="country-details.php?slug=new-zealand" class="ge-hero-flag-btn" title="New Zealand"
-                            aria-label="New Zealand"><img src="https://flagcdn.com/w80/nz.png" alt="New Zealand"></a>
+                            aria-label="New Zealand"><img src="<?= e(ge_flag_src('nz')); ?>" alt="New Zealand"></a>
                     </div>
                 </div>
             </div>
@@ -373,7 +370,7 @@ $heroBgImage = ge_image(
                                 loading="lazy">
                             <div class="ge-country-overlay">
                                 <div class="d-block d-md-flex align-items-center gap-2 mb-3">
-                                    <img src="https://flagcdn.com/w80/<?= e($country['flag_code']); ?>.png"
+                                    <img src="<?= e(ge_flag_src($country['flag_code'])); ?>"
                                         alt="<?= e($country['name']); ?> flag"
                                         class="ge-flag-circle ge-flag-circle-lg mb-2 mb-md-0" loading="lazy">
 

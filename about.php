@@ -11,7 +11,7 @@ $activePage = 'about';
 $breadcrumbTitle = 'About Job Recruiters Pvt. Ltd.';
 $breadcrumbCurrent = 'About Us';
 $breadcrumbSubtitle = 'Transparent, student-first, and detail-driven guidance for international education and global mobility.';
-$breadcrumbBanner = ge_image('assets/images/banners/about-banner.webp', 'https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=1920&q=80');
+$breadcrumbBanner = ge_image('assets/images/banners/breadcrumb-bg.webp');
 
 ob_start();
 require 'includes/breadcrumb.php';

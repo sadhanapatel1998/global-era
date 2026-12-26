@@ -11,7 +11,7 @@ $activePage = 'eligibility';
 $breadcrumbTitle = 'Free Eligibility Assessment';
 $breadcrumbCurrent = 'Eligibility Assessment';
 $breadcrumbSubtitle = 'Get a preliminary evaluation of your profile for overseas education, work, or skilled migration.';
-$breadcrumbBanner = ge_image('assets/images/banners/eligibility-banner.webp', 'https://images.unsplash.com/photo-1517486808906-6ca8b3f04846?auto=format&fit=crop&w=1920&q=80');
+$breadcrumbBanner = ge_image('assets/images/banners/breadcrumb-bg.webp');
 
 $csrfToken = ge_csrf_token();
 

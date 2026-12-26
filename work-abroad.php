@@ -11,7 +11,7 @@ $activePage = 'work-abroad';
 $breadcrumbTitle = 'Work Abroad';
 $breadcrumbCurrent = 'Work Abroad';
 $breadcrumbSubtitle = 'Clear, compliant work-permit documentation and skilled worker visa guidance across global economies.';
-$breadcrumbBanner = ge_image('assets/images/banners/work-banner.webp', 'https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=1920&q=80');
+$breadcrumbBanner = ge_image('assets/images/banners/breadcrumb-bg.webp');
 
 ob_start();
 require 'includes/breadcrumb.php';

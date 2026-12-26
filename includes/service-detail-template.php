@@ -127,7 +127,7 @@ $csrfToken = ge_csrf_token();
             <div class="col-lg-4">
                 <aside class="ge-detail-sidebar">
                     <!-- Quick Enquiry Form -->
-                    <div class="ge-sidebar-card border-top border-4 border-danger">
+                    <div class="ge-sidebar-card border-top border-2 border-danger">
                         <h3 class="h5 fw-bold mb-1">Quick Enquiry</h3>
                         <p class="small text-muted mb-3">Ask about <?= e($detailItem['title']); ?> requirements.</p>
                         <form class="ge-ajax-form needs-validation" action="ajax/submit-enquiry.php" method="POST" novalidate>

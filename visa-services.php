@@ -11,7 +11,7 @@ $activePage = 'visa-services';
 $breadcrumbTitle = 'Visa Services';
 $breadcrumbCurrent = 'Visa Services';
 $breadcrumbSubtitle = 'End-to-end documentation checklists, form review, and filing guidance across major visa categories.';
-$breadcrumbBanner = ge_image('assets/images/banners/visa-banner.webp', 'https://images.unsplash.com/photo-1488085061387-422e29b40080?auto=format&fit=crop&w=1920&q=80');
+$breadcrumbBanner = ge_image('assets/images/banners/breadcrumb-bg.webp');
 
 ob_start();
 require 'includes/breadcrumb.php';

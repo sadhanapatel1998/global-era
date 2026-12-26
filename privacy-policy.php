@@ -10,7 +10,7 @@ $activePage = 'privacy';
 
 $breadcrumbTitle = 'Privacy Policy';
 $breadcrumbCurrent = 'Privacy Policy';
-$breadcrumbBanner = ge_image('assets/images/banners/default-banner.webp', 'https://images.unsplash.com/photo-1450101499163-c8848c66ca85?auto=format&fit=crop&w=1920&q=80');
+$breadcrumbBanner = ge_image('assets/images/banners/breadcrumb-bg.webp');
 
 ob_start();
 require 'includes/breadcrumb.php';

@@ -309,6 +309,29 @@ img {
     background: rgba(255, 255, 255, 0.2);
 }
 
+.ge-topbar-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+    background-color: var(--ge-accent);
+    color: var(--ge-primary-dark) !important;
+    font-family: var(--ge-heading-font);
+    font-size: 0.78rem;
+    /* font-weight: 700; */
+    padding: 0.28rem 0.9rem;
+    border-radius: 999px;
+    border: 0;
+    line-height: 20px;
+    letter-spacing: 0.02em;
+    transition: background-color 0.2s ease, transform 0.2s ease;
+}
+
+.ge-topbar-badge:hover {
+    background-color: #E5A400;
+    color: var(--ge-primary-dark) !important;
+    transform: translateY(-1px);
+}
+
 .ge-header {
     background-color: var(--ge-white);
     border-bottom: 1px solid var(--ge-border);
@@ -642,8 +665,8 @@ img {
 }
 
 .ge-hero-title {
-     font-size: clamp(2.25rem, 1.55rem + 2.8vw, 3rem);
-    font-weight: 600;
+    font-size: clamp(2.25rem, 1.55rem + 2.8vw, 3.3rem);
+    font-weight: 800;
     color: var(--ge-white);
     margin-bottom: 1.15rem;
     line-height: 1.14;

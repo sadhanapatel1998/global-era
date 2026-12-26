@@ -11,7 +11,7 @@ $activePage = 'immigration';
 $breadcrumbTitle = 'Immigration Pathways';
 $breadcrumbCurrent = 'Immigration';
 $breadcrumbSubtitle = 'Structured guidance for permanent residency, Express Entry, provincial nominations, and skilled migration.';
-$breadcrumbBanner = ge_image('assets/images/banners/immigration-banner.webp', 'https://images.unsplash.com/photo-1503614472-8c93d56e92ce?auto=format&fit=crop&w=1920&q=80');
+$breadcrumbBanner = ge_image('assets/images/banners/breadcrumb-bg.webp');
 
 ob_start();
 require 'includes/breadcrumb.php';

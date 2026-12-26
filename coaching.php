@@ -11,7 +11,7 @@ $activePage = 'coaching';
 $breadcrumbTitle = 'Language Test Coaching';
 $breadcrumbCurrent = 'Coaching';
 $breadcrumbSubtitle = 'Focused preparation, mock tests, and personalized feedback for IELTS, PTE, TOEFL, and DET.';
-$breadcrumbBanner = ge_image('assets/images/banners/coaching-banner.webp', 'https://images.unsplash.com/photo-1434030216411-0b793f4b4173?auto=format&fit=crop&w=1920&q=80');
+$breadcrumbBanner = ge_image('assets/images/banners/breadcrumb-bg.webp');
 
 ob_start();
 require 'includes/breadcrumb.php';

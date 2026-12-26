@@ -11,7 +11,7 @@ $activePage = 'countries';
 $breadcrumbTitle = 'Study & Migration Destinations';
 $breadcrumbCurrent = 'Countries';
 $breadcrumbSubtitle = 'Discover academic intakes, key highlights, and visa pathways across our featured global destinations.';
-$breadcrumbBanner = ge_image('assets/images/banners/countries-banner.webp', 'https://images.unsplash.com/photo-1476514525535-07fb3b4ae5f1?auto=format&fit=crop&w=1920&q=80');
+$breadcrumbBanner = ge_image('assets/images/banners/breadcrumb-bg.webp');
 
 ob_start();
 require 'includes/breadcrumb.php';
@@ -26,7 +26,7 @@ require 'includes/breadcrumb.php';
                         <img src="<?= e($country['image']); ?>" alt="<?= e($country['name']); ?>" loading="lazy">
                         <div class="ge-country-overlay">
                             <div class="d-flex align-items-center gap-2 mb-2">
-                                <img src="https://flagcdn.com/w80/<?= e($country['flag_code']); ?>.png" alt="<?= e($country['name']); ?> flag" class="ge-flag-circle ge-flag-circle-lg" loading="lazy">
+                                <img src="<?= e(ge_flag_src($country['flag_code'])); ?>" alt="<?= e($country['name']); ?> flag" class="ge-flag-circle ge-flag-circle-lg" loading="lazy">
                                 <h2 class="h4 text-white fw-bold mb-0"><?= e($country['name']); ?></h2>
                             </div>
                             <p class="small text-white-50 mb-3"><?= e($country['short_description']); ?></p>

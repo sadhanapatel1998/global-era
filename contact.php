@@ -11,7 +11,7 @@ $activePage = 'contact';
 $breadcrumbTitle = 'Contact Us';
 $breadcrumbCurrent = 'Contact Us';
 $breadcrumbSubtitle = 'Reach out to our counselling team by phone, email, or the enquiry form below.';
-$breadcrumbBanner = ge_image('assets/images/banners/contact-banner.webp', 'https://images.unsplash.com/photo-1521737711867-e3b97375f902?auto=format&fit=crop&w=1920&q=80');
+$breadcrumbBanner = ge_image('assets/images/banners/breadcrumb-bg.webp');
 
 $csrfToken = ge_csrf_token();
 

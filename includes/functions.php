@@ -34,60 +34,47 @@ function ge_verify_csrf(?string $token): bool
 }
 
 /**
- * Resolve local WebP/PNG image if present; otherwise return curated placeholder URL.
+ * Resolve local image path; falls back to verified local placeholder if missing.
  */
-function ge_image(string $relativePath, string $fallbackUrl): string
+function ge_image(string $relativePath, string $fallbackLocal = 'assets/images/banners/breadcrumb-bg.webp'): string
 {
     $cleanPath = ltrim($relativePath, '/');
     $fullPath = __DIR__ . '/../' . $cleanPath;
     if (file_exists($fullPath) && is_file($fullPath)) {
         return $cleanPath;
     }
-    return $fallbackUrl;
+    return ltrim($fallbackLocal, '/');
 }
 
 /**
- * Resolve the Global Era logo from assets/images/logo/ across common formats.
+ * Resolve the Global Era / Job Recruiters logo from assets/images/ across common formats.
  *
  * @param string $variant 'light' (header) or 'dark' (footer)
  */
 function ge_logo_src(string $variant = 'light'): string
 {
-    $searchDirs = [
-        __DIR__ . '/../assets/images/' => 'assets/images/',
-        __DIR__ . '/../assets/images/logo/' => 'assets/images/logo/',
-    ];
-
-    $candidates = $variant === 'dark'
-        ? ['logo-white.png', 'logo-white.webp', 'logo-white.svg', 'logo-white.jpg', 'logo-white.jpeg', 'logo-dark.png', 'logo-dark.webp', 'logo.png', 'logo.webp', 'logo.svg', 'logo.jpg', 'logo.jpeg']
-        : ['logo.png', 'logo.webp', 'logo.svg', 'logo.jpg', 'logo.jpeg', 'logo-light.png', 'logo-light.webp'];
-
-    foreach ($searchDirs as $absDir => $relDir) {
-        foreach ($candidates as $file) {
-            if (file_exists($absDir . $file)) {
-                return $relDir . $file;
-            }
-        }
+    if ($variant === 'dark' && file_exists(__DIR__ . '/../assets/images/jr-light-logo.png')) {
+        return 'assets/images/jr-light-logo.png';
     }
-
-    // Fallback: pick any image file placed in assets/images/logo/ regardless of filename
-    $logoDir = __DIR__ . '/../assets/images/logo/';
-    $allLogos = glob($logoDir . '*.{png,webp,svg,jpg,jpeg,PNG,WEBP,SVG,JPG,JPEG}', GLOB_BRACE) ?: [];
-    if (!empty($allLogos)) {
-        if ($variant === 'dark') {
-            foreach ($allLogos as $path) {
-                $name = strtolower(basename($path));
-                if (strpos($name, 'white') !== false || strpos($name, 'dark') !== false) {
-                    return 'assets/images/logo/' . basename($path);
-                }
-            }
-        }
-        return 'assets/images/logo/' . basename($allLogos[0]);
+    if ($variant === 'light' && file_exists(__DIR__ . '/../assets/images/jr-logo.png')) {
+        return 'assets/images/jr-logo.png';
     }
-
     return $variant === 'dark'
         ? 'assets/images/logo-white.png'
         : 'assets/images/logo.png';
+}
+
+/**
+ * Resolve local circular country flag SVG.
+ */
+function ge_flag_src(string $code): string
+{
+    $cleanCode = strtolower(preg_replace('/[^a-z]/i', '', $code));
+    $svgPath = 'assets/images/flags/' . $cleanCode . '.svg';
+    if (file_exists(__DIR__ . '/../' . $svgPath)) {
+        return $svgPath;
+    }
+    return 'assets/images/flags/ca.svg';
 }
 
 /**

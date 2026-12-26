@@ -11,7 +11,7 @@ $activePage = 'study-abroad';
 $breadcrumbTitle = 'Study Abroad';
 $breadcrumbCurrent = 'Study Abroad';
 $breadcrumbSubtitle = 'Personalized university shortlisting, admissions guidance, SOP support, and student visa assistance.';
-$breadcrumbBanner = ge_image('assets/images/banners/study-abroad-banner.webp', 'https://images.unsplash.com/photo-1541339907198-e08756dedf3f?auto=format&fit=crop&w=1920&q=80');
+$breadcrumbBanner = ge_image('assets/images/banners/breadcrumb-bg.webp');
 
 ob_start();
 require 'includes/breadcrumb.php';
