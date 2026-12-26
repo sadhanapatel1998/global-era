@@ -10,8 +10,7 @@
  */
 $bcTitle = $breadcrumbTitle ?? 'Job Recruiters Pvt. Ltd.';
 $bcCurrent = $breadcrumbCurrent ?? $bcTitle;
-$bcBanner = $breadcrumbBanner ?? ge_image('assets/images/banners/default-banner.webp', 'https://images.unsplash.com/photo-1523050854058-8df90110c9f1?auto=format&fit=crop&w=1920&q=80');
-$bcSubtitle = $breadcrumbSubtitle ?? '';
+$bcBanner = ge_image('assets/images/banners/breadcrumb-bg.webp', 'https://images.unsplash.com/photo-1523240795612-9a054b0db644?auto=format&fit=crop&w=1920&q=80');
 ?>
 <section class="ge-breadcrumb-section" style="background-image: url('<?= e($bcBanner); ?>');">
     <div class="ge-breadcrumb-overlay"></div>
@@ -26,10 +25,7 @@ $bcSubtitle = $breadcrumbSubtitle ?? '';
                     <li class="breadcrumb-item active" aria-current="page"><?= e($bcCurrent); ?></li>
                 </ol>
             </nav>
-            <h1 class="ge-breadcrumb-title"><?= e($bcTitle); ?></h1>
-            <?php if ($bcSubtitle !== ''): ?>
-                <p class="ge-breadcrumb-subtitle mb-0"><?= e($bcSubtitle); ?></p>
-            <?php endif; ?>
+            <h1 class="ge-breadcrumb-title mb-0"><?= e($bcTitle); ?></h1>
         </div>
     </div>
 </section>

@@ -62,38 +62,47 @@ $heroBgImage = ge_image(
                 <h1 class="ge-hero-title">
                     <span class="ge-hero-line-1">Your Future Has</span>
                     <span class="ge-hero-line-2" aria-live="polite">
-                        <span id="geHeroTypewriter" class="ge-hero-typewriter" data-words='["No Borders", "Global Horizons", "Endless Opportunities"]'>No Borders</span><span class="ge-type-cursor" aria-hidden="true"></span>
+                        <span id="geHeroTypewriter" class="ge-hero-typewriter"
+                            data-words='["No Borders", "Global Horizons", "Endless Opportunities"]'>No
+                            Borders</span><span class="ge-type-cursor" aria-hidden="true"></span>
                     </span>
                 </h1>
                 <p class="ge-hero-text">
-                    Explore global opportunities to study, work, and settle abroad with transparent, personalized guidance from Job Recruiters Pvt. Ltd..
+                    Explore global opportunities to study, work, and settle abroad with transparent, personalized
+                    guidance from Job Recruiters Pvt. Ltd..
                 </p>
 
                 <div class="d-flex flex-wrap gap-3 mb-4 pb-2">
                     <a href="study-abroad.php" class="ge-btn-primary">
                         Explore Opportunities <i class="bi bi-arrow-right"></i>
                     </a>
-                    <button type="button"
-                            class="ge-btn-outline ge-btn-outline-white"
-                            data-bs-toggle="modal"
-                            data-bs-target="#globalEraEnquiryModal"
-                            data-service="General Consultation">
+                    <button type="button" class="ge-btn-outline ge-btn-outline-white" data-bs-toggle="modal"
+                        data-bs-target="#globalEraEnquiryModal" data-service="General Consultation">
                         Book Free Consultation
                     </button>
                 </div>
 
                 <!-- Destination Quick Links -->
                 <div class="ge-hero-dest-wrap">
-                    <div class="small text-white-50 fw-semibold text-uppercase mb-2" style="letter-spacing: 0.08em; font-size: 0.72rem;">
+                    <div class="small text-white-50 fw-semibold text-uppercase mb-2"
+                        style="letter-spacing: 0.08em; font-size: 0.72rem;">
                         Popular Destinations
                     </div>
                     <div class="d-flex flex-wrap gap-3">
-                        <a href="country-details.php?slug=canada" class="ge-hero-flag-btn" title="Canada" aria-label="Canada"><img src="https://flagcdn.com/w80/ca.png" alt="Canada"></a>
-                        <a href="country-details.php?slug=australia" class="ge-hero-flag-btn" title="Australia" aria-label="Australia"><img src="https://flagcdn.com/w80/au.png" alt="Australia"></a>
-                        <a href="country-details.php?slug=united-kingdom" class="ge-hero-flag-btn" title="United Kingdom" aria-label="United Kingdom"><img src="https://flagcdn.com/w80/gb.png" alt="United Kingdom"></a>
-                        <a href="country-details.php?slug=united-states" class="ge-hero-flag-btn" title="United States" aria-label="United States"><img src="https://flagcdn.com/w80/us.png" alt="United States"></a>
-                        <a href="country-details.php?slug=germany" class="ge-hero-flag-btn" title="Germany" aria-label="Germany"><img src="https://flagcdn.com/w80/de.png" alt="Germany"></a>
-                        <a href="country-details.php?slug=new-zealand" class="ge-hero-flag-btn" title="New Zealand" aria-label="New Zealand"><img src="https://flagcdn.com/w80/nz.png" alt="New Zealand"></a>
+                        <a href="country-details.php?slug=canada" class="ge-hero-flag-btn" title="Canada"
+                            aria-label="Canada"><img src="https://flagcdn.com/w80/ca.png" alt="Canada"></a>
+                        <a href="country-details.php?slug=australia" class="ge-hero-flag-btn" title="Australia"
+                            aria-label="Australia"><img src="https://flagcdn.com/w80/au.png" alt="Australia"></a>
+                        <a href="country-details.php?slug=united-kingdom" class="ge-hero-flag-btn"
+                            title="United Kingdom" aria-label="United Kingdom"><img src="https://flagcdn.com/w80/gb.png"
+                                alt="United Kingdom"></a>
+                        <a href="country-details.php?slug=united-states" class="ge-hero-flag-btn" title="United States"
+                            aria-label="United States"><img src="https://flagcdn.com/w80/us.png"
+                                alt="United States"></a>
+                        <a href="country-details.php?slug=germany" class="ge-hero-flag-btn" title="Germany"
+                            aria-label="Germany"><img src="https://flagcdn.com/w80/de.png" alt="Germany"></a>
+                        <a href="country-details.php?slug=new-zealand" class="ge-hero-flag-btn" title="New Zealand"
+                            aria-label="New Zealand"><img src="https://flagcdn.com/w80/nz.png" alt="New Zealand"></a>
                     </div>
                 </div>
             </div>
@@ -101,36 +110,43 @@ $heroBgImage = ge_image(
             <!-- Right: Generous Consultation Card -->
             <div class="col-lg-5">
                 <div class="ge-hero-form-card ms-lg-auto">
-                    <div class="ge-hero-form-head d-flex align-items-center justify-content-between mb-3 pb-3 border-bottom">
+                    <div
+                        class="ge-hero-form-head d-flex align-items-center justify-content-between mb-3 pb-3 border-bottom">
                         <div>
-                            <span class="d-block text-uppercase fw-bold text-secondary-ge" style="font-size: 0.7rem; letter-spacing: 0.1em;">Free Profile Review</span>
+                            <span class="d-block text-uppercase fw-bold text-secondary-ge"
+                                style="font-size: 0.7rem; letter-spacing: 0.1em;">Free Profile Review</span>
                             <h2 class="h4 fw-bold text-primary-ge mb-0">Get a Free Consultation</h2>
                         </div>
                         <span class="ge-hero-form-icon"><i class="bi bi-compass"></i></span>
                     </div>
 
-                    <form class="ge-ajax-form needs-validation" action="ajax/submit-enquiry.php" method="POST" novalidate>
+                    <form class="ge-ajax-form needs-validation" action="ajax/submit-enquiry.php" method="POST"
+                        novalidate>
                         <input type="hidden" name="csrf_token" value="<?= e($csrfToken); ?>">
                         <input type="hidden" name="form_source" value="Hero Consultation Card">
-                        <div class="d-none" aria-hidden="true"><input type="text" name="website" tabindex="-1" autocomplete="off"></div>
+                        <div class="d-none" aria-hidden="true"><input type="text" name="website" tabindex="-1"
+                                autocomplete="off"></div>
 
                         <div class="row g-2 g-sm-3">
                             <div class="col-12">
                                 <div class="ge-input-icon-wrap">
                                     <i class="bi bi-person"></i>
-                                    <input type="text" class="form-control ge-form-control" name="full_name" placeholder="Full Name *" required minlength="2">
+                                    <input type="text" class="form-control ge-form-control" name="full_name"
+                                        placeholder="Full Name *" required minlength="2">
                                 </div>
                             </div>
                             <div class="col-sm-6">
                                 <div class="ge-input-icon-wrap">
                                     <i class="bi bi-envelope"></i>
-                                    <input type="email" class="form-control ge-form-control" name="email" placeholder="Email Address *" required>
+                                    <input type="email" class="form-control ge-form-control" name="email"
+                                        placeholder="Email Address *" required>
                                 </div>
                             </div>
                             <div class="col-sm-6">
                                 <div class="ge-input-icon-wrap">
                                     <i class="bi bi-telephone"></i>
-                                    <input type="tel" class="form-control ge-form-control" name="phone" placeholder="Phone Number *" required pattern="^[0-9+\-\s()]{7,20}$">
+                                    <input type="tel" class="form-control ge-form-control" name="phone"
+                                        placeholder="Phone Number *" required pattern="^[0-9+\-\s()]{7,20}$">
                                 </div>
                             </div>
                             <div class="col-sm-6">
@@ -163,9 +179,11 @@ $heroBgImage = ge_image(
                             </div>
                             <div class="col-12">
                                 <div class="form-check mb-1">
-                                    <input class="form-check-input" type="checkbox" name="consent" value="1" id="heroConsentInline" required>
+                                    <input class="form-check-input" type="checkbox" name="consent" value="1"
+                                        id="heroConsentInline" required>
                                     <label class="form-check-label" for="heroConsentInline">
-                                        I accept the <a href="privacy-policy.php" class="text-decoration-underline">Privacy Policy</a> and request a callback.
+                                        I accept the <a href="privacy-policy.php"
+                                            class="text-decoration-underline">Privacy Policy</a> and request a callback.
                                     </label>
                                 </div>
                             </div>
@@ -173,7 +191,8 @@ $heroBgImage = ge_image(
                                 <button type="submit" class="ge-btn-primary w-100 justify-content-center py-2">
                                     <span class="ge-btn-text">Submit Enquiry</span>
                                     <i class="bi bi-arrow-right"></i>
-                                    <span class="spinner-border spinner-border-sm ms-1 d-none ge-btn-spinner" role="status" aria-hidden="true"></span>
+                                    <span class="spinner-border spinner-border-sm ms-1 d-none ge-btn-spinner"
+                                        role="status" aria-hidden="true"></span>
                                 </button>
                             </div>
                         </div>
@@ -207,7 +226,7 @@ $heroBgImage = ge_image(
                         <span class="ge-circle-arrow ge-arrow-red"><i class="bi bi-arrow-right"></i></span>
                     </div>
                     <svg class="ge-card-wave" viewBox="0 0 300 44" preserveAspectRatio="none" aria-hidden="true">
-                        <path d="M0,18 C65,0 115,38 220,44 L0,44 Z" fill="currentColor"/>
+                        <path d="M0,18 C65,0 115,38 220,44 L0,44 Z" fill="currentColor" />
                     </svg>
                 </a>
             </div>
@@ -223,7 +242,7 @@ $heroBgImage = ge_image(
                         <span class="ge-circle-arrow ge-arrow-navy"><i class="bi bi-arrow-right"></i></span>
                     </div>
                     <svg class="ge-card-wave" viewBox="0 0 300 44" preserveAspectRatio="none" aria-hidden="true">
-                        <path d="M0,18 C65,0 115,38 220,44 L0,44 Z" fill="currentColor"/>
+                        <path d="M0,18 C65,0 115,38 220,44 L0,44 Z" fill="currentColor" />
                     </svg>
                 </a>
             </div>
@@ -239,7 +258,7 @@ $heroBgImage = ge_image(
                         <span class="ge-circle-arrow ge-arrow-red"><i class="bi bi-arrow-right"></i></span>
                     </div>
                     <svg class="ge-card-wave" viewBox="0 0 300 44" preserveAspectRatio="none" aria-hidden="true">
-                        <path d="M0,18 C65,0 115,38 220,44 L0,44 Z" fill="currentColor"/>
+                        <path d="M0,18 C65,0 115,38 220,44 L0,44 Z" fill="currentColor" />
                     </svg>
                 </a>
             </div>
@@ -255,7 +274,7 @@ $heroBgImage = ge_image(
                         <span class="ge-circle-arrow ge-arrow-navy"><i class="bi bi-arrow-right"></i></span>
                     </div>
                     <svg class="ge-card-wave" viewBox="0 0 300 44" preserveAspectRatio="none" aria-hidden="true">
-                        <path d="M0,18 C65,0 115,38 220,44 L0,44 Z" fill="currentColor"/>
+                        <path d="M0,18 C65,0 115,38 220,44 L0,44 Z" fill="currentColor" />
                     </svg>
                 </a>
             </div>
@@ -272,21 +291,21 @@ $heroBgImage = ge_image(
             <div class="col-lg-6" data-aos="fade-right">
                 <div class="ge-about-media">
                     <div class="ge-about-dot-shape"></div>
-                    <img src="<?= e(ge_image('assets/images/about/about-consultant.webp', 'assets/images/about/about-main.jpg')); ?>"
-                         alt="Job Recruiters Pvt. Ltd. education consultant guiding students"
-                         class="ge-about-main-img"
-                         loading="lazy">
-                    <img src="<?= e(ge_image('assets/images/about/about-students.webp', 'assets/images/about/about-small.jpg')); ?>"
-                         alt="International university students collaborating"
-                         class="ge-about-sub-img"
-                         loading="lazy">
+                    <img src="assets/images/about/about-main.jpg"
+                        alt="Job Recruiters Pvt. Ltd. education consultant guiding students" class="ge-about-main-img"
+                        loading="lazy">
+                    <img src="assets/images/about/about-small.jpg"
+                        alt="International university students collaborating" class="ge-about-sub-img" loading="lazy">
                 </div>
             </div>
             <div class="col-lg-6" data-aos="fade-left">
                 <span class="ge-eyebrow">About Job Recruiters Pvt. Ltd.</span>
                 <h2 class="ge-section-title">Your Trusted Partner for Global Opportunities</h2>
                 <p class="mb-4">
-                    At Job Recruiters Pvt. Ltd., we believe international education and global mobility begin with honest advice, thorough preparation, and clear communication. We support students, professionals, and families at every stage—from choosing the right destination to organizing complete, compliant visa files.
+                    At Job Recruiters Pvt. Ltd., we believe international education and global mobility begin with
+                    honest advice, thorough preparation, and clear communication. We support students, professionals,
+                    and families at every stage—from choosing the right destination to organizing complete, compliant
+                    visa files.
                 </p>
                 <div class="row g-3 mb-4">
                     <div class="col-sm-6">
@@ -315,8 +334,10 @@ $heroBgImage = ge_image(
                     </div>
                 </div>
                 <div class="d-flex flex-wrap gap-3">
-                    <a href="about.php" class="ge-btn-navy">Learn More About Us <i class="bi bi-arrow-right ms-1"></i></a>
-                    <button type="button" class="ge-btn-outline" data-bs-toggle="modal" data-bs-target="#globalEraEnquiryModal" data-service="General Consultation">
+                    <a href="about.php" class="ge-btn-navy">Learn More About Us <i
+                            class="bi bi-arrow-right ms-1"></i></a>
+                    <button type="button" class="ge-btn-outline" data-bs-toggle="modal"
+                        data-bs-target="#globalEraEnquiryModal" data-service="General Consultation">
                         Speak to a Counsellor
                     </button>
                 </div>
@@ -334,10 +355,12 @@ $heroBgImage = ge_image(
             <div class="col-lg-8" data-aos="fade-up">
                 <span class="ge-eyebrow">Explore The World</span>
                 <h2 class="ge-section-title mb-2">Find Your Dream Study Destination</h2>
-                <p class="ge-section-subtitle mb-0">Compare academic ecosystems, post-study work pathways, and intake timelines across top international destinations.</p>
+                <p class="ge-section-subtitle mb-0">Compare academic ecosystems, post-study work pathways, and intake
+                    timelines across top international destinations.</p>
             </div>
             <div class="col-lg-4 text-lg-end">
-                <a href="countries.php" class="ge-btn-outline">View All Countries <i class="bi bi-arrow-right ms-1"></i></a>
+                <a href="countries.php" class="ge-btn-outline">View All Countries <i
+                        class="bi bi-arrow-right ms-1"></i></a>
             </div>
         </div>
 
@@ -346,11 +369,17 @@ $heroBgImage = ge_image(
                 <?php foreach ($geData['countries'] as $country): ?>
                     <div class="swiper-slide">
                         <div class="ge-country-card">
-                            <img src="<?= e($country['image']); ?>" alt="Study in <?= e($country['name']); ?>" loading="lazy">
+                            <img src="<?= e($country['image']); ?>" alt="Study in <?= e($country['name']); ?>"
+                                loading="lazy">
                             <div class="ge-country-overlay">
-                                <div class="d-flex align-items-center gap-2 mb-3">
-                                    <img src="https://flagcdn.com/w80/<?= e($country['flag_code']); ?>.png" alt="<?= e($country['name']); ?> flag" class="ge-flag-circle ge-flag-circle-lg" loading="lazy">
-                                    <h5 class="text-white fw-bold mb-0"><?= e($country['name']); ?></h3>
+                                <div class="d-block d-md-flex align-items-center gap-2 mb-3">
+                                    <img src="https://flagcdn.com/w80/<?= e($country['flag_code']); ?>.png"
+                                        alt="<?= e($country['name']); ?> flag"
+                                        class="ge-flag-circle ge-flag-circle-lg mb-2 mb-md-0" loading="lazy">
+
+                                    <h5 class="text-white mb-0">
+                                        <?= e($country['name']); ?>
+                                    </h5>
                                 </div>
                                 <p class="small text-white-50 mb-4"><?= e($country['short_description']); ?></p>
                                 <a href="country-details.php?slug=<?= e($country['slug']); ?>" class="ge-country-link">
@@ -375,10 +404,12 @@ $heroBgImage = ge_image(
             <div class="col-lg-8" data-aos="fade-up">
                 <span class="ge-eyebrow">Our Expertise</span>
                 <h2 class="ge-section-title mb-2">Comprehensive Solutions for Your Global Journey</h2>
-                <p class="ge-section-subtitle mb-0">Structured documentation and advisory services tailored to students, skilled workers, business travellers, and families.</p>
+                <p class="ge-section-subtitle mb-0">Structured documentation and advisory services tailored to students,
+                    skilled workers, business travellers, and families.</p>
             </div>
             <div class="col-lg-4 text-lg-end">
-                <a href="visa-services.php" class="ge-btn-outline">All Visa Services <i class="bi bi-arrow-right ms-1"></i></a>
+                <a href="visa-services.php" class="ge-btn-outline">All Visa Services <i
+                        class="bi bi-arrow-right ms-1"></i></a>
             </div>
         </div>
 
@@ -387,40 +418,40 @@ $heroBgImage = ge_image(
             $homeVisas = array_slice($geData['visa_services'], 0, 6);
             foreach ($homeVisas as $index => $visa):
                 if ($index < 2):
-            ?>
-                <div class="col-lg-6" data-aos="fade-up" data-aos-delay="<?= $index * 80; ?>">
-                    <article class="ge-service-card ge-service-featured flex-md-row">
-                        <div class="ge-service-img-wrap" style="min-width: 220px;">
-                            <img src="<?= e($visa['image']); ?>" alt="<?= e($visa['title']); ?>" loading="lazy">
-                        </div>
-                        <div class="ge-service-body">
-                            <div class="d-flex align-items-center justify-content-between mb-2">
-                                <span class="ge-visa-pill">Featured Pathway</span>
-                                <span class="ge-visa-svg-box ge-visa-svg-sm"><?= ge_visa_svg($visa['slug']); ?></span>
+                    ?>
+                    <div class="col-lg-6" data-aos="fade-up" data-aos-delay="<?= $index * 80; ?>">
+                        <article class="ge-service-card ge-service-featured flex-md-row">
+                            <div class="ge-service-img-wrap" style="min-width: 220px;">
+                                <img src="<?= e($visa['image']); ?>" alt="<?= e($visa['title']); ?>" loading="lazy">
+                            </div>
+                            <div class="ge-service-body">
+                                <div class="d-flex align-items-center justify-content-between mb-2">
+                                    <span class="ge-visa-pill">Featured Pathway</span>
+                                    <span class="ge-visa-svg-box ge-visa-svg-sm"><?= ge_visa_svg($visa['slug']); ?></span>
+                                </div>
+                                <h3 class="h5 fw-bold mb-2"><?= e($visa['title']); ?></h3>
+                                <p class="small mb-3"><?= e($visa['short_description']); ?></p>
+                                <a href="visa-details.php?slug=<?= e($visa['slug']); ?>" class="ge-read-more">
+                                    Explore Details <i class="bi bi-arrow-right"></i>
+                                </a>
+                            </div>
+                        </article>
+                    </div>
+                <?php else: ?>
+                    <div class="col-lg-3 col-md-6" data-aos="fade-up" data-aos-delay="<?= ($index % 4) * 60; ?>">
+                        <article class="ge-service-row-card">
+                            <div class="d-flex align-items-center justify-content-between mb-3">
+                                <span class="ge-visa-svg-box"><?= ge_visa_svg($visa['slug']); ?></span>
+                                <span class="ge-visa-num">0<?= $index + 1; ?></span>
                             </div>
                             <h3 class="h5 fw-bold mb-2"><?= e($visa['title']); ?></h3>
                             <p class="small mb-3"><?= e($visa['short_description']); ?></p>
                             <a href="visa-details.php?slug=<?= e($visa['slug']); ?>" class="ge-read-more">
-                                Explore Details <i class="bi bi-arrow-right"></i>
+                                Read More <i class="bi bi-arrow-right"></i>
                             </a>
-                        </div>
-                    </article>
-                </div>
-            <?php else: ?>
-                <div class="col-lg-3 col-md-6" data-aos="fade-up" data-aos-delay="<?= ($index % 4) * 60; ?>">
-                    <article class="ge-service-row-card">
-                        <div class="d-flex align-items-center justify-content-between mb-3">
-                            <span class="ge-visa-svg-box"><?= ge_visa_svg($visa['slug']); ?></span>
-                            <span class="ge-visa-num">0<?= $index + 1; ?></span>
-                        </div>
-                        <h3 class="h5 fw-bold mb-2"><?= e($visa['title']); ?></h3>
-                        <p class="small mb-3"><?= e($visa['short_description']); ?></p>
-                        <a href="visa-details.php?slug=<?= e($visa['slug']); ?>" class="ge-read-more">
-                            Read More <i class="bi bi-arrow-right"></i>
-                        </a>
-                    </article>
-                </div>
-            <?php
+                        </article>
+                    </div>
+                    <?php
                 endif;
             endforeach;
             ?>
@@ -437,7 +468,9 @@ $heroBgImage = ge_image(
             <div class="col-lg-6" data-aos="fade-right">
                 <span class="ge-eyebrow">Overseas Education</span>
                 <h2 class="ge-section-title">Take the First Step Towards World-Class Education</h2>
-                <p class="mb-4">From selecting the right academic program to settling into your new campus, Job Recruiters Pvt. Ltd. provides step-by-step guidance designed around your academic profile and career aspirations.</p>
+                <p class="mb-4">From selecting the right academic program to settling into your new campus, Job
+                    Recruiters Pvt. Ltd. provides step-by-step guidance designed around your academic profile and career
+                    aspirations.</p>
                 <div class="row g-2 mb-4">
                     <?php
                     $studyFeatures = [
@@ -449,7 +482,7 @@ $heroBgImage = ge_image(
                         ['bi-luggage', 'Pre-Departure Guidance']
                     ];
                     foreach ($studyFeatures as $feat):
-                    ?>
+                        ?>
                         <div class="col-sm-6">
                             <div class="d-flex align-items-center gap-2 bg-white px-3 py-2 rounded-3 border">
                                 <span class="text-secondary-ge fs-5"><i class="bi <?= e($feat[0]); ?>"></i></span>
@@ -459,17 +492,17 @@ $heroBgImage = ge_image(
                     <?php endforeach; ?>
                 </div>
                 <div class="d-flex flex-wrap gap-3">
-                    <a href="study-abroad.php" class="ge-btn-primary">Explore Study Programs <i class="bi bi-arrow-right ms-1"></i></a>
-                    <button type="button" class="ge-btn-outline" data-bs-toggle="modal" data-bs-target="#globalEraEnquiryModal" data-service="Study Abroad">
+                    <a href="study-abroad.php" class="ge-btn-primary">Explore Study Programs <i
+                            class="bi bi-arrow-right ms-1"></i></a>
+                    <button type="button" class="ge-btn-outline" data-bs-toggle="modal"
+                        data-bs-target="#globalEraEnquiryModal" data-service="Study Abroad">
                         Book Study Consultation
                     </button>
                 </div>
             </div>
             <div class="col-lg-6" data-aos="fade-left">
-                <img src="assets/images/about/study-split.jpg"
-                     alt="International university students studying together"
-                     class="ge-study-split-img"
-                     loading="lazy">
+                <img src="assets/images/about/study-split.jpg" alt="International university students studying together"
+                    class="ge-study-split-img" loading="lazy">
             </div>
         </div>
     </div>
@@ -484,8 +517,10 @@ $heroBgImage = ge_image(
             <div class="col-lg-4" data-aos="fade-right">
                 <span class="ge-eyebrow">Our Commitment</span>
                 <h2 class="ge-section-title">Guidance That Goes Beyond Borders</h2>
-                <p class="text-muted mb-4">We prioritize accuracy, transparency, and dedicated one-on-one support throughout your application journey.</p>
-                <button type="button" class="ge-btn-navy" data-bs-toggle="modal" data-bs-target="#globalEraEnquiryModal" data-service="General Consultation">
+                <p class="text-muted mb-4">We prioritize accuracy, transparency, and dedicated one-on-one support
+                    throughout your application journey.</p>
+                <button type="button" class="ge-btn-navy" data-bs-toggle="modal" data-bs-target="#globalEraEnquiryModal"
+                    data-service="General Consultation">
                     Speak With an Advisor <i class="bi bi-arrow-right ms-1"></i>
                 </button>
             </div>
@@ -501,7 +536,7 @@ $heroBgImage = ge_image(
                         ['06', 'End-to-End Support', 'Continuous assistance from initial profile evaluation through visa filing and pre-departure readiness.']
                     ];
                     foreach ($whyItems as $item):
-                    ?>
+                        ?>
                         <div class="col-md-6">
                             <div class="ge-ledger-item d-flex gap-3">
                                 <span class="ge-ledger-num"><?= e($item[0]); ?></span>
@@ -530,24 +565,25 @@ $heroBgImage = ge_image(
                         <span class="ge-badge-accent mb-3 d-inline-block">Preliminary Profile Check</span>
                         <h2 class="h2 text-white fw-bold mb-3">Free Eligibility Assessment</h2>
                         <p class="text-white-50 mb-4">
-                            Share your academic background and destination preferences to receive a structured preliminary review from our advisory team.
+                            Share your academic background and destination preferences to receive a structured
+                            preliminary review from our advisory team.
                         </p>
-                        <img src="assets/images/about/form-img.jpg"
-                             alt="Student planning international education"
-                             class="rounded-3 mb-4 w-100"
-                             style="max-height: 220px; object-fit: cover;"
-                             loading="lazy">
+                        <img src="assets/images/about/form-img.jpg" alt="Student planning international education"
+                            class="rounded-3 mb-4 w-100" style="max-height: 220px; object-fit: cover;" loading="lazy">
                     </div>
                     <div class="p-3 rounded-3 bg-white bg-opacity-10 small text-white-50">
                         <i class="bi bi-info-circle text-warning me-1"></i>
-                        <strong>Disclaimer:</strong> This is a preliminary eligibility assessment only and does not constitute a guarantee of visa or admission approval.
+                        <strong>Disclaimer:</strong> This is a preliminary eligibility assessment only and does not
+                        constitute a guarantee of visa or admission approval.
                     </div>
                 </div>
 
                 <div class="col-lg-7 ge-eligibility-right">
                     <h3 class="h4 fw-bold text-primary-ge mb-1">Check Your Profile Today</h3>
-                    <p class="small text-muted mb-4">Complete all required fields for an accurate preliminary review.</p>
-                    <form class="ge-ajax-form needs-validation" action="ajax/submit-enquiry.php" method="POST" novalidate>
+                    <p class="small text-muted mb-4">Complete all required fields for an accurate preliminary review.
+                    </p>
+                    <form class="ge-ajax-form needs-validation" action="ajax/submit-enquiry.php" method="POST"
+                        novalidate>
                         <input type="hidden" name="csrf_token" value="<?= e($csrfToken); ?>">
                         <input type="hidden" name="form_source" value="Homepage Eligibility Assessment">
                         <div class="d-none" aria-hidden="true">
@@ -556,20 +592,28 @@ $heroBgImage = ge_image(
 
                         <div class="row g-3">
                             <div class="col-md-6">
-                                <label for="elig_name" class="form-label ge-form-label">Full Name <span class="text-danger">*</span></label>
-                                <input type="text" class="form-control ge-form-control" id="elig_name" name="full_name" placeholder="Your full name" required minlength="2">
+                                <label for="elig_name" class="form-label ge-form-label">Full Name <span
+                                        class="text-danger">*</span></label>
+                                <input type="text" class="form-control ge-form-control" id="elig_name" name="full_name"
+                                    placeholder="Your full name" required minlength="2">
                             </div>
                             <div class="col-md-6">
-                                <label for="elig_email" class="form-label ge-form-label">Email Address <span class="text-danger">*</span></label>
-                                <input type="email" class="form-control ge-form-control" id="elig_email" name="email" placeholder="you@example.com" required>
+                                <label for="elig_email" class="form-label ge-form-label">Email Address <span
+                                        class="text-danger">*</span></label>
+                                <input type="email" class="form-control ge-form-control" id="elig_email" name="email"
+                                    placeholder="you@example.com" required>
                             </div>
                             <div class="col-md-6">
-                                <label for="elig_phone" class="form-label ge-form-label">Phone Number <span class="text-danger">*</span></label>
-                                <input type="tel" class="form-control ge-form-control" id="elig_phone" name="phone" placeholder="+91 98765 43210" required pattern="^[0-9+\-\s()]{7,20}$">
+                                <label for="elig_phone" class="form-label ge-form-label">Phone Number <span
+                                        class="text-danger">*</span></label>
+                                <input type="tel" class="form-control ge-form-control" id="elig_phone" name="phone"
+                                    placeholder="+91 98765 43210" required pattern="^[0-9+\-\s()]{7,20}$">
                             </div>
                             <div class="col-md-6">
-                                <label for="elig_country" class="form-label ge-form-label">Preferred Country <span class="text-danger">*</span></label>
-                                <select class="form-select ge-form-control" id="elig_country" name="preferred_country" required>
+                                <label for="elig_country" class="form-label ge-form-label">Preferred Country <span
+                                        class="text-danger">*</span></label>
+                                <select class="form-select ge-form-control" id="elig_country" name="preferred_country"
+                                    required>
                                     <option value="">Select Country</option>
                                     <option value="Canada">Canada</option>
                                     <option value="Australia">Australia</option>
@@ -582,8 +626,10 @@ $heroBgImage = ge_image(
                                 </select>
                             </div>
                             <div class="col-md-6">
-                                <label for="elig_service" class="form-label ge-form-label">Interested Service <span class="text-danger">*</span></label>
-                                <select class="form-select ge-form-control" id="elig_service" name="interested_service" required>
+                                <label for="elig_service" class="form-label ge-form-label">Interested Service <span
+                                        class="text-danger">*</span></label>
+                                <select class="form-select ge-form-control" id="elig_service" name="interested_service"
+                                    required>
                                     <option value="">Select Service</option>
                                     <option value="Study Abroad">Study Abroad</option>
                                     <option value="Work Abroad">Work Abroad</option>
@@ -593,8 +639,10 @@ $heroBgImage = ge_image(
                                 </select>
                             </div>
                             <div class="col-md-6">
-                                <label for="elig_qual" class="form-label ge-form-label">Highest Qualification <span class="text-danger">*</span></label>
-                                <select class="form-select ge-form-control" id="elig_qual" name="qualification" required>
+                                <label for="elig_qual" class="form-label ge-form-label">Highest Qualification <span
+                                        class="text-danger">*</span></label>
+                                <select class="form-select ge-form-control" id="elig_qual" name="qualification"
+                                    required>
                                     <option value="">Select Qualification</option>
                                     <option value="High School (12th)">High School (12th)</option>
                                     <option value="Diploma">Diploma</option>
@@ -614,16 +662,19 @@ $heroBgImage = ge_image(
                             </div>
                             <div class="col-12">
                                 <div class="form-check">
-                                    <input class="form-check-input" type="checkbox" id="elig_consent" name="consent" value="1" required>
+                                    <input class="form-check-input" type="checkbox" id="elig_consent" name="consent"
+                                        value="1" required>
                                     <label class="form-check-label small text-muted" for="elig_consent">
-                                        I understand this is a preliminary assessment and consent to Job Recruiters Pvt. Ltd. contacting me.
+                                        I understand this is a preliminary assessment and consent to Job Recruiters Pvt.
+                                        Ltd. contacting me.
                                     </label>
                                 </div>
                             </div>
                             <div class="col-12 mt-2">
                                 <button type="submit" class="ge-btn-primary w-100 justify-content-center">
                                     <span class="ge-btn-text">Check My Eligibility</span>
-                                    <span class="spinner-border spinner-border-sm ms-2 d-none ge-btn-spinner" role="status" aria-hidden="true"></span>
+                                    <span class="spinner-border spinner-border-sm ms-2 d-none ge-btn-spinner"
+                                        role="status" aria-hidden="true"></span>
                                 </button>
                             </div>
                         </div>
@@ -642,7 +693,8 @@ $heroBgImage = ge_image(
         <div class="text-center mx-auto mb-5" style="max-width: 680px;" data-aos="fade-up">
             <span class="ge-eyebrow">How We Work</span>
             <h2 class="ge-section-title">Your Global Journey in Simple Steps</h2>
-            <p class="ge-section-subtitle mx-auto">A structured, five-stage workflow designed to keep your application organized from day one.</p>
+            <p class="ge-section-subtitle mx-auto">A structured, five-stage workflow designed to keep your application
+                organized from day one.</p>
         </div>
 
         <div class="row ge-process-track g-2" data-aos="fade-up">
@@ -655,7 +707,7 @@ $heroBgImage = ge_image(
                 ['05', 'Decision & Travel Preparation', 'Post-decision briefing, accommodation tips, and pre-departure checklist.']
             ];
             foreach ($steps as $step):
-            ?>
+                ?>
                 <div class="col-lg ge-process-step">
                     <div class="ge-process-num"><?= e($step[0]); ?></div>
                     <div>
@@ -677,10 +729,12 @@ $heroBgImage = ge_image(
             <div class="col-lg-8" data-aos="fade-up">
                 <span class="ge-eyebrow">Test Preparation</span>
                 <h2 class="ge-section-title mb-2">Prepare Today for a Global Tomorrow</h2>
-                <p class="ge-section-subtitle mb-0">Build exam confidence with structured modules, mock assessments, and rubric-aligned feedback.</p>
+                <p class="ge-section-subtitle mb-0">Build exam confidence with structured modules, mock assessments, and
+                    rubric-aligned feedback.</p>
             </div>
             <div class="col-lg-4 text-lg-end">
-                <a href="coaching.php" class="ge-btn-outline">View All Coaching <i class="bi bi-arrow-right ms-1"></i></a>
+                <a href="coaching.php" class="ge-btn-outline">View All Coaching <i
+                        class="bi bi-arrow-right ms-1"></i></a>
             </div>
         </div>
 
@@ -712,7 +766,8 @@ $heroBgImage = ge_image(
         <div class="text-center mx-auto mb-5" style="max-width: 720px;" data-aos="fade-up">
             <span class="ge-eyebrow">Academic Pathways</span>
             <h2 class="ge-section-title">Explore Global Education Opportunities</h2>
-            <p class="ge-section-subtitle mx-auto">We provide independent admissions guidance for leading public and private universities worldwide.</p>
+            <p class="ge-section-subtitle mx-auto">We provide independent admissions guidance for leading public and
+                private universities worldwide.</p>
         </div>
 
         <div class="swiper ge-uni-swiper" data-aos="fade-up">
@@ -730,7 +785,8 @@ $heroBgImage = ge_image(
             </div>
         </div>
         <p class="text-center small text-muted mt-3 mb-0">
-            Note: Institutions listed above represent verified global academic destinations for which Job Recruiters Pvt. Ltd. offers independent admissions guidance, without implying official institutional partnerships.
+            Note: Institutions listed above represent verified global academic destinations for which Job Recruiters
+            Pvt. Ltd. offers independent admissions guidance, without implying official institutional partnerships.
         </p>
     </div>
 </section>
@@ -743,7 +799,8 @@ $heroBgImage = ge_image(
         <div class="text-center mx-auto mb-5" style="max-width: 680px;" data-aos="fade-up">
             <span class="ge-eyebrow">Student &amp; Client Stories</span>
             <h2 class="ge-section-title">Real Journeys, Inspiring Stories</h2>
-            <p class="ge-section-subtitle mx-auto">Illustrative sample profiles demonstrating our advisory approach (placeholder content during site launch).</p>
+            <p class="ge-section-subtitle mx-auto">Illustrative sample profiles demonstrating our advisory approach
+                (placeholder content during site launch).</p>
         </div>
 
         <div class="swiper ge-testimonial-swiper pb-5" data-aos="fade-up">
@@ -752,18 +809,20 @@ $heroBgImage = ge_image(
                     <div class="swiper-slide">
                         <div class="ge-testimonial-card d-flex flex-column justify-content-between">
                             <div>
-                                <div class="text-warning mb-3" aria-label="<?= (int)$testi['rating']; ?> out of 5 stars">
-                                    <?php for ($s = 0; $s < (int)$testi['rating']; $s++): ?>
+                                <div class="text-warning mb-3" aria-label="<?= (int) $testi['rating']; ?> out of 5 stars">
+                                    <?php for ($s = 0; $s < (int) $testi['rating']; $s++): ?>
                                         <i class="bi bi-star-fill"></i>
                                     <?php endfor; ?>
                                 </div>
                                 <p class="mb-4 fst-italic">"<?= e($testi['quote']); ?>"</p>
                             </div>
                             <div class="d-flex align-items-center gap-3 pt-3 border-top">
-                                <img src="<?= e($testi['image']); ?>" alt="<?= e($testi['name']); ?>" class="ge-testimonial-avatar" loading="lazy">
+                                <img src="<?= e($testi['image']); ?>" alt="<?= e($testi['name']); ?>"
+                                    class="ge-testimonial-avatar" loading="lazy">
                                 <div>
                                     <h3 class="h6 fw-bold mb-0"><?= e($testi['name']); ?></h3>
-                                    <span class="small text-secondary-ge fw-semibold"><?= e($testi['destination']); ?></span>
+                                    <span
+                                        class="small text-secondary-ge fw-semibold"><?= e($testi['destination']); ?></span>
                                 </div>
                             </div>
                         </div>
@@ -787,22 +846,22 @@ $heroBgImage = ge_image(
                     <span class="ge-badge-accent mb-3 d-inline-block">Common Questions &amp; Support</span>
                     <h2 class="ge-section-title text-white mb-3">Ready to Begin Your Global Journey?</h2>
                     <p class="mb-4" style="color: rgba(255, 255, 255, 0.85);">
-                        Take the next step towards your international education, career, or immigration goals with transparent guidance from Job Recruiters Pvt. Ltd..
+                        Take the next step towards your international education, career, or immigration goals with
+                        transparent guidance from Job Recruiters Pvt. Ltd..
                     </p>
                     <div class="d-flex flex-wrap gap-3 mb-4">
-                        <button type="button"
-                                class="ge-btn-primary"
-                                data-bs-toggle="modal"
-                                data-bs-target="#globalEraEnquiryModal"
-                                data-service="General Consultation">
+                        <button type="button" class="ge-btn-primary" data-bs-toggle="modal"
+                            data-bs-target="#globalEraEnquiryModal" data-service="General Consultation">
                             Book Free Consultation <i class="bi bi-arrow-right"></i>
                         </button>
                         <a href="contact.php" class="ge-btn-outline ge-btn-outline-white">
                             Contact Us
                         </a>
                     </div>
-                    <div class="pt-3 border-top border-white border-opacity-15 small" style="color: rgba(255, 255, 255, 0.85);">
-                        <div class="mb-1"><i class="bi bi-telephone-fill text-warning me-2"></i><?= e(GE_PHONE_DISPLAY); ?></div>
+                    <div class="pt-3 border-top border-white border-opacity-15 small"
+                        style="color: rgba(255, 255, 255, 0.85);">
+                        <div class="mb-1"><i
+                                class="bi bi-telephone-fill text-warning me-2"></i><?= e(GE_PHONE_DISPLAY); ?></div>
                         <div><i class="bi bi-envelope-fill text-warning me-2"></i><?= e(GE_EMAIL); ?></div>
                     </div>
                 </div>
@@ -819,19 +878,14 @@ $heroBgImage = ge_image(
                     <?php foreach ($geData['faqs'] as $idx => $faq): ?>
                         <div class="accordion-item">
                             <h3 class="accordion-header" id="faqHead<?= $idx; ?>">
-                                <button class="accordion-button collapsed"
-                                        type="button"
-                                        data-bs-toggle="collapse"
-                                        data-bs-target="#faqCol<?= $idx; ?>"
-                                        aria-expanded="false"
-                                        aria-controls="faqCol<?= $idx; ?>">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                                    data-bs-target="#faqCol<?= $idx; ?>" aria-expanded="false"
+                                    aria-controls="faqCol<?= $idx; ?>">
                                     <?= e($faq['q']); ?>
                                 </button>
                             </h3>
-                            <div id="faqCol<?= $idx; ?>"
-                                 class="accordion-collapse collapse"
-                                 aria-labelledby="faqHead<?= $idx; ?>"
-                                 data-bs-parent="#geHomeFaqAccordion">
+                            <div id="faqCol<?= $idx; ?>" class="accordion-collapse collapse"
+                                aria-labelledby="faqHead<?= $idx; ?>" data-bs-parent="#geHomeFaqAccordion">
                                 <div class="accordion-body">
                                     <?= e($faq['a']); ?>
                                 </div>

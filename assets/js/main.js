@@ -142,8 +142,8 @@ document.addEventListener('DOMContentLoaded', () => {
 
         if (document.querySelector('.ge-country-swiper')) {
             new Swiper('.ge-country-swiper', {
-                slidesPerView: 1.15,
-                spaceBetween: 18,
+                slidesPerView: 2,
+                spaceBetween: 12,
                 loop: true,
                 autoplay: prefersReducedMotion ? false : {
                     delay: 4200,

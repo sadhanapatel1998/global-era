@@ -3,173 +3,206 @@
    ========================================================================== */
 
 @media (max-width: 1366px) {
-    .ge-floating-actions {
-        right: 12px;
-        bottom: 18px;
-    }
+  .ge-floating-actions {
+    right: 12px;
+    bottom: 18px;
+  }
 
-    .ge-float-btn {
-        width: 42px;
-        height: 42px;
-        font-size: 1.1rem;
-    }
+  .ge-float-btn {
+    width: 42px;
+    height: 42px;
+    font-size: 1.1rem;
+  }
 
-    .ge-faq-cta-card .ge-btn-primary,
-    .ge-faq-cta-card .ge-btn-outline {
-        padding: 0.58rem 1.05rem;
-        font-size: 0.84rem;
-    }
+  .ge-faq-cta-card .ge-btn-primary,
+  .ge-faq-cta-card .ge-btn-outline {
+    padding: 0.58rem 1.05rem;
+    font-size: 0.84rem;
+  }
 }
 
 @media (max-width: 1199.98px) {
-    .ge-brand-cell {
-        border-right: 0;
-        padding: 0.5rem 0;
-    }
+  .ge-brand-cell {
+    border-right: 0;
+    padding: 0.5rem 0;
+  }
 
-    .ge-logo-img {
-        max-height: 46px;
-    }
+  .ge-logo-img {
+    max-height: 46px;
+  }
 
-    .ge-hero-section {
-        padding-block: 2.5rem 3rem;
-    }
+  .ge-hero-section {
+    padding-block: 2.5rem 3rem;
+  }
 
-    .ge-hero-form-card {
-        max-width: 100%;
-    }
+  .ge-hero-form-card {
+    max-width: 100%;
+  }
 
-    .ge-hero-pillars {
-        gap: 1rem;
-        margin-top: 1.5rem;
-        padding-top: 1.25rem;
-    }
+  .ge-hero-pillars {
+    gap: 1rem;
+    margin-top: 1.5rem;
+    padding-top: 1.25rem;
+  }
 
-    .ge-faq-cta-card {
-        padding: 1.65rem;
-    }
+  .ge-faq-cta-card {
+    padding: 1.65rem;
+  }
 
-    .ge-testimonial-card {
-        padding: 1.45rem;
-    }
+  .ge-testimonial-card {
+    padding: 1.45rem;
+  }
 }
 
 @media (max-width: 991.98px) {
-    .ge-quick-strip-item {
-        border-right: 0;
-        border-bottom: 1px solid var(--ge-border);
-        padding: 1.5rem 1.25rem;
-    }
+  .ge-quick-strip-item {
+    border-right: 0;
+    border-bottom: 1px solid var(--ge-border);
+    padding: 1.5rem 1.25rem;
+  }
 
-    .ge-detail-sidebar {
-        position: static;
-    }
+  .ge-detail-sidebar {
+    position: static;
+  }
 
-    .ge-about-main-img {
-        width: 100%;
-    }
+  .ge-about-main-img {
+    width: 100%;
+  }
 
-    .ge-about-sub-img {
-        position: relative;
-        width: 72%;
-        margin-top: -3rem;
-        margin-left: auto;
-        display: block;
-    }
+  .ge-about-sub-img {
+    position: relative;
+    width: 72%;
+    margin-top: -3rem;
+    margin-left: auto;
+    display: block;
+  }
 
-    .ge-process-step {
-        text-align: left;
-        display: flex;
-        align-items: flex-start;
-        gap: 1rem;
-        padding: 0.85rem 0 0.85rem 1.5rem;
-        border-left: 2px dashed var(--ge-border);
-        margin-left: 1.25rem;
-    }
+  .ge-process-step {
+    text-align: left;
+    display: flex;
+    align-items: flex-start;
+    gap: 1rem;
+    padding: 0.85rem 0 0.85rem 1.5rem;
+    border-left: 2px dashed var(--ge-border);
+    margin-left: 1.25rem;
+  }
 
-    .ge-process-num {
-        width: 46px;
-        height: 46px;
-        font-size: 0.95rem;
-        flex-shrink: 0;
-        margin-bottom: 0;
-        margin-left: -2.95rem;
-    }
+  .ge-process-num {
+    width: 46px;
+    height: 46px;
+    font-size: 0.95rem;
+    flex-shrink: 0;
+    margin-bottom: 0;
+    margin-left: -2.95rem;
+  }
 
-    .ge-eligibility-left,
-    .ge-eligibility-right {
-        padding: 1.75rem 1.35rem;
-    }
+  .ge-eligibility-left,
+  .ge-eligibility-right {
+    padding: 1.75rem 1.35rem;
+  }
 }
 
 @media (max-width: 767.98px) {
-    .ge-service-card.flex-md-row .ge-service-img-wrap {
-        min-width: 100% !important;
-        aspect-ratio: 16 / 10;
-    }
+  .ge-service-card.flex-md-row .ge-service-img-wrap {
+    min-width: 100% !important;
+    aspect-ratio: 16 / 10;
+  }
 
-    .ge-hero-visual-slide {
-        aspect-ratio: 16 / 11;
-    }
+  .ge-hero-visual-slide {
+    aspect-ratio: 16 / 11;
+  }
 
-    .ge-hero-caption-bar {
-        padding: 1.25rem 1rem 0.9rem;
-    }
+  .ge-hero-caption-bar {
+    padding: 1.25rem 1rem 0.9rem;
+  }
 
-    .ge-floating-actions {
-        right: 12px;
-        bottom: 14px;
-        gap: 8px;
-    }
+  .ge-floating-actions {
+    right: 12px;
+    bottom: 14px;
+    gap: 8px;
+  }
 
-    .ge-float-btn {
-        width: 42px;
-        height: 42px;
-        font-size: 1.05rem;
-    }
+  .ge-float-btn {
+    width: 42px;
+    height: 42px;
+    font-size: 1.05rem;
+  }
 
-    .ge-breadcrumb-section {
-        min-height: 210px;
-        padding-block: 2.5rem;
-    }
+  .ge-breadcrumb-section {
+    min-height: 210px;
+    padding-block: 2.5rem;
+  }
 
-    .ge-footer {
-        padding-top: 3rem;
-    }
+  .ge-footer {
+    padding-top: 3rem;
+  }
 }
 
 @media (max-width: 575.98px) {
-    .ge-topbar {
-        font-size: 0.76rem;
+    .ge-accordion .accordion-item h3 button{
+              font-size: .9rem;
     }
+  .ge-country-overlay .ge-flag-circle-lg {
+    width: 40px;
+    height: 20px;
+    border: 1px solid rgba(255, 255, 255, 0.7);
+  }
+  .ge-country-card h5 {
+    font-size: 1rem;
+  }
+  .ge-topbar {
+    font-size: 0.76rem;
+  }
 
-    .ge-logo-img {
-                max-height: 46px;
-    }
+  .ge-country-overlay {
+    padding: 0.95rem 0.75rem;
+  }
 
-    .ge-hero-title {
-        font-size: 1.85rem;
-    }
+  .ge-country-overlay h3,
+  .ge-country-overlay h2 {
+    font-size: 0.98rem !important;
+  }
 
-    .ge-hero-pillars {
-        flex-direction: column;
-        gap: 0.65rem;
-    }
+  .ge-country-overlay p {
+    font-size: 0.76rem;
+    margin-bottom: 0.5rem !important;
+    display: -webkit-box;
+    -webkit-line-clamp: 2;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+  }
 
-    .ge-btn-primary,
-    .ge-btn-outline,
-    .ge-btn-navy {
-        padding: 0.62rem 1.15rem;
-        font-size: 0.85rem;
-    }
+  .ge-country-link {
+    font-size: 0.78rem;
+  }
+
+  .ge-logo-img {
+    max-height: 46px;
+  }
+
+  .ge-hero-title {
+    font-size: 1.85rem;
+  }
+
+  .ge-hero-pillars {
+    flex-direction: column;
+    gap: 0.65rem;
+  }
+
+  .ge-btn-primary,
+  .ge-btn-outline,
+  .ge-btn-navy {
+    padding: 0.62rem 1.15rem;
+    font-size: 0.85rem;
+  }
 }
 
 @media (max-width: 359.98px) {
-    .ge-logo-img {
-        max-height: 35px;
-    }
+  .ge-logo-img {
+    max-height: 35px;
+  }
 
-    .ge-hero-title {
-        font-size: 1.6rem;
-    }
+  .ge-hero-title {
+    font-size: 1.6rem;
+  }
 }
