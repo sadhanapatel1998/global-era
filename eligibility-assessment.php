@@ -3,9 +3,9 @@ require_once __DIR__ . '/includes/config.php';
 require_once __DIR__ . '/includes/functions.php';
 require_once __DIR__ . '/includes/data.php';
 
-$pageTitle = 'Free Eligibility Assessment | Global Era';
-$metaDescription = 'Submit your profile for a preliminary study abroad, work visa, or permanent residency eligibility review with Global Era.';
-$metaKeywords = 'Eligibility Assessment, Study Abroad Eligibility, Immigration Assessment, Global Era';
+$pageTitle = 'Free Eligibility Assessment | Job Recruiters Pvt. Ltd.';
+$metaDescription = 'Submit your profile for a preliminary study abroad, work visa, or permanent residency eligibility review with Job Recruiters Pvt. Ltd..';
+$metaKeywords = 'Eligibility Assessment, Study Abroad Eligibility, Immigration Assessment, Job Recruiters Pvt. Ltd.';
 $activePage = 'eligibility';
 
 $breadcrumbTitle = 'Free Eligibility Assessment';
@@ -120,7 +120,7 @@ require 'includes/breadcrumb.php';
                                 <div class="form-check">
                                     <input class="form-check-input" type="checkbox" id="ea_consent" name="consent" value="1" required>
                                     <label class="form-check-label small text-muted" for="ea_consent">
-                                        I confirm this is a preliminary assessment and consent to Global Era contacting me.
+                                        I confirm this is a preliminary assessment and consent to Job Recruiters Pvt. Ltd. contacting me.
                                     </label>
                                 </div>
                             </div>

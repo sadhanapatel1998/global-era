@@ -3,7 +3,7 @@ require_once __DIR__ . '/includes/config.php';
 require_once __DIR__ . '/includes/functions.php';
 require_once __DIR__ . '/includes/data.php';
 
-$pageTitle = 'Visa Services | Global Era';
+$pageTitle = 'Visa Services | Job Recruiters Pvt. Ltd.';
 $metaDescription = 'Comprehensive visa documentation support for Student, Work, Visitor, Business, Family, Spouse, Super, and PR visas.';
 $metaKeywords = 'Visa Services, Student Visa, Work Visa, Visitor Visa, Super Visa, PR Visa';
 $activePage = 'visa-services';

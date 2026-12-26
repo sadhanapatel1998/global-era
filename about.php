@@ -3,12 +3,12 @@ require_once __DIR__ . '/includes/config.php';
 require_once __DIR__ . '/includes/functions.php';
 require_once __DIR__ . '/includes/data.php';
 
-$pageTitle = 'About Us | Global Era';
-$metaDescription = 'Learn about Global Era, our transparent approach to overseas education, visa documentation, and skilled immigration guidance.';
-$metaKeywords = 'About Global Era, overseas education consultancy, immigration advisors';
+$pageTitle = 'About Us | Job Recruiters Pvt. Ltd.';
+$metaDescription = 'Learn about Job Recruiters Pvt. Ltd., our transparent approach to overseas education, visa documentation, and skilled immigration guidance.';
+$metaKeywords = 'About Job Recruiters Pvt. Ltd., overseas education consultancy, immigration advisors';
 $activePage = 'about';
 
-$breadcrumbTitle = 'About Global Era';
+$breadcrumbTitle = 'About Job Recruiters Pvt. Ltd.';
 $breadcrumbCurrent = 'About Us';
 $breadcrumbSubtitle = 'Transparent, student-first, and detail-driven guidance for international education and global mobility.';
 $breadcrumbBanner = ge_image('assets/images/banners/about-banner.webp', 'https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=1920&q=80');
@@ -24,7 +24,7 @@ require 'includes/breadcrumb.php';
                 <div class="ge-about-media">
                     <div class="ge-about-dot-shape"></div>
                     <img src="<?= e(ge_image('assets/images/about/about-consultant.webp', 'https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=800&q=80')); ?>"
-                         alt="Global Era counselling session"
+                         alt="Job Recruiters Pvt. Ltd. counselling session"
                          class="ge-about-main-img">
                     <img src="<?= e(ge_image('assets/images/about/about-students.webp', 'https://images.unsplash.com/photo-1523240795612-9a054b0db644?auto=format&fit=crop&w=800&q=80')); ?>"
                          alt="Students preparing for study abroad"
@@ -35,7 +35,7 @@ require 'includes/breadcrumb.php';
                 <span class="ge-eyebrow">Who We Are</span>
                 <h2 class="ge-section-title">Clarity, Integrity &amp; Personalized Guidance</h2>
                 <p>
-                    Global Era is an overseas education and visa consultancy dedicated to helping students, skilled professionals, and families navigate international opportunities with confidence.
+                    Job Recruiters Pvt. Ltd. is an overseas education and visa consultancy dedicated to helping students, skilled professionals, and families navigate international opportunities with confidence.
                 </p>
                 <p class="mb-4">
                     We focus on objective profile evaluation, accurate documentation, and adherence to official university and immigration authority guidelines—ensuring every applicant understands their options, requirements, and timelines clearly.

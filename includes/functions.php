@@ -130,10 +130,10 @@ function ge_canonical_url(): string
     $uri = $_SERVER['REQUEST_URI'] ?? '/';
     $path = strtok($uri, '?');
     $query = $_GET['slug'] ?? '';
-    $base = rtrim(GE_BASE_URL, '/');
+    $base = rtrim(defined('GE_PRODUCTION_URL') ? GE_PRODUCTION_URL : GE_BASE_URL, '/');
     $file = basename($path);
     if ($file === '' || $file === 'global-era') {
-        return $base . '/index.php';
+        return $base . '/';
     }
     return $base . '/' . $file . ($query !== '' ? '?slug=' . urlencode($query) : '');
 }

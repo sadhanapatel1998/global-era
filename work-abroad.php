@@ -3,9 +3,9 @@ require_once __DIR__ . '/includes/config.php';
 require_once __DIR__ . '/includes/functions.php';
 require_once __DIR__ . '/includes/data.php';
 
-$pageTitle = 'Work Abroad | Global Era';
+$pageTitle = 'Work Abroad | Job Recruiters Pvt. Ltd.';
 $metaDescription = 'Explore international work visa documentation and skilled worker pathways for Canada, Australia, Germany, UK, Europe, and UAE.';
-$metaKeywords = 'Work Abroad, Work Visa, EU Blue Card, Skilled Worker Visa, Global Era';
+$metaKeywords = 'Work Abroad, Work Visa, EU Blue Card, Skilled Worker Visa, Job Recruiters Pvt. Ltd.';
 $activePage = 'work-abroad';
 
 $breadcrumbTitle = 'Work Abroad';

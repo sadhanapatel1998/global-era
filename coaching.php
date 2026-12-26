@@ -3,9 +3,9 @@ require_once __DIR__ . '/includes/config.php';
 require_once __DIR__ . '/includes/functions.php';
 require_once __DIR__ . '/includes/data.php';
 
-$pageTitle = 'Language Coaching (IELTS, PTE, TOEFL, Duolingo) | Global Era';
-$metaDescription = 'Structured coaching for IELTS, PTE, TOEFL iBT, and Duolingo English Test at Global Era.';
-$metaKeywords = 'IELTS coaching, PTE coaching, TOEFL coaching, Duolingo English Test, Global Era';
+$pageTitle = 'Language Coaching (IELTS, PTE, TOEFL, Duolingo) | Job Recruiters Pvt. Ltd.';
+$metaDescription = 'Structured coaching for IELTS, PTE, TOEFL iBT, and Duolingo English Test at Job Recruiters Pvt. Ltd..';
+$metaKeywords = 'IELTS coaching, PTE coaching, TOEFL coaching, Duolingo English Test, Job Recruiters Pvt. Ltd.';
 $activePage = 'coaching';
 
 $breadcrumbTitle = 'Language Test Coaching';

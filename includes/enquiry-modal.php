@@ -12,7 +12,7 @@ $csrfToken = ge_csrf_token();
                 <div class="col-lg-5 d-none d-lg-flex flex-column justify-content-between ge-modal-aside text-white p-4">
                     <div>
                         <span class="ge-badge-accent mb-3 d-inline-block">Free Consultation</span>
-                        <h3 class="h4 text-white fw-bold mb-3">Speak with a Global Era Counsellor</h3>
+                        <h3 class="h4 text-white fw-bold mb-3">Speak with a Job Recruiters Pvt. Ltd. Counsellor</h3>
                         <p class="small text-white-50 mb-4">Get transparent, personalized guidance for your study abroad, work, or immigration goals.</p>
                         <ul class="list-unstyled ge-modal-checklist small">
                             <li><i class="bi bi-check-circle-fill text-warning me-2"></i>Profile &amp; eligibility review</li>
@@ -104,7 +104,7 @@ $csrfToken = ge_csrf_token();
                                 <div class="form-check">
                                     <input class="form-check-input" type="checkbox" id="ge_modal_consent" name="consent" value="1" required>
                                     <label class="form-check-label small text-muted" for="ge_modal_consent">
-                                        I consent to Global Era contacting me regarding my enquiry and accept the <a href="privacy-policy.php" class="text-decoration-underline">Privacy Policy</a>.
+                                        I consent to Job Recruiters Pvt. Ltd. contacting me regarding my enquiry and accept the <a href="privacy-policy.php" class="text-decoration-underline">Privacy Policy</a>.
                                     </label>
                                     <div class="invalid-feedback">Please confirm your consent before submitting.</div>
                                 </div>

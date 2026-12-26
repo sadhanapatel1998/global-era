@@ -10,9 +10,9 @@ if (!$detailItem) {
     ge_abort_404();
 }
 
-$pageTitle = $detailItem['meta_title'] ?: ($detailItem['title'] . ' | Global Era');
+$pageTitle = $detailItem['meta_title'] ?: ($detailItem['title'] . ' | Job Recruiters Pvt. Ltd.');
 $metaDescription = $detailItem['meta_description'] ?: $detailItem['short_description'];
-$metaKeywords = $detailItem['title'] . ', Language Coaching, Global Era';
+$metaKeywords = $detailItem['title'] . ', Language Coaching, Job Recruiters Pvt. Ltd.';
 $activePage = 'coaching-details';
 
 $breadcrumbTitle = $detailItem['title'];

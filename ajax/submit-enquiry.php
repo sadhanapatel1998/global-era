@@ -81,7 +81,7 @@ $delivered = false;
 
 // Email Delivery
 if ($emailConfigured) {
-    $subject = '[Global Era] New Enquiry: ' . $service . ' (' . $country . ')';
+    $subject = '[Job Recruiters Pvt. Ltd.] New Enquiry: ' . $service . ' (' . $country . ')';
     $body = "New enquiry received via {$formSource}\n\n"
         . "Full Name: {$fullName}\n"
         . "Email: {$email}\n"
@@ -136,7 +136,7 @@ if ($crmConfigured && function_exists('curl_init')) {
 if ($delivered) {
     echo json_encode([
         'status' => 'success',
-        'message' => 'Thank you for contacting Global Era. Our advisory team will get back to you shortly.'
+        'message' => 'Thank you for contacting Job Recruiters Pvt. Ltd.. Our advisory team will get back to you shortly.'
     ]);
 } else {
     http_response_code(500);

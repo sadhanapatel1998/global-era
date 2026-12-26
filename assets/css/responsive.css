@@ -2,6 +2,25 @@
    Global Era - Responsive Overrides (320px to 1920px+)
    ========================================================================== */
 
+@media (max-width: 1366px) {
+    .ge-floating-actions {
+        right: 12px;
+        bottom: 18px;
+    }
+
+    .ge-float-btn {
+        width: 42px;
+        height: 42px;
+        font-size: 1.1rem;
+    }
+
+    .ge-faq-cta-card .ge-btn-primary,
+    .ge-faq-cta-card .ge-btn-outline {
+        padding: 0.58rem 1.05rem;
+        font-size: 0.84rem;
+    }
+}
+
 @media (max-width: 1199.98px) {
     .ge-brand-cell {
         border-right: 0;
@@ -24,6 +43,14 @@
         gap: 1rem;
         margin-top: 1.5rem;
         padding-top: 1.25rem;
+    }
+
+    .ge-faq-cta-card {
+        padding: 1.65rem;
+    }
+
+    .ge-testimonial-card {
+        padding: 1.45rem;
     }
 }
 

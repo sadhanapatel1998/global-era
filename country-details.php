@@ -10,9 +10,9 @@ if (!$country) {
     ge_abort_404();
 }
 
-$pageTitle = $country['meta_title'] ?: ('Study & Immigrate to ' . $country['name'] . ' | Global Era');
+$pageTitle = $country['meta_title'] ?: ('Study & Immigrate to ' . $country['name'] . ' | Job Recruiters Pvt. Ltd.');
 $metaDescription = $country['meta_description'] ?: $country['short_description'];
-$metaKeywords = $country['name'] . ', Study Abroad, Immigration, Global Era';
+$metaKeywords = $country['name'] . ', Study Abroad, Immigration, Job Recruiters Pvt. Ltd.';
 $activePage = 'country-details';
 
 $breadcrumbTitle = $country['name'];

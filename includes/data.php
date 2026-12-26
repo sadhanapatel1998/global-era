@@ -1,6 +1,6 @@
 <?php
 /**
- * Global Era - Dynamic Content Data Store
+ * Job Recruiters Pvt. Ltd. - Dynamic Content Data Store
  *
  * All services, countries, coaching programs, blogs, events,
  * testimonials, gallery items, and FAQs are managed here.
@@ -17,7 +17,7 @@ $geData['immigration_services'] = [
         'slug' => 'canada-immigration',
         'title' => 'Canada Immigration',
         'short_description' => 'Structured guidance for Canadian permanent residency pathways including Express Entry and Provincial Nominee Programs.',
-        'description' => 'Canada offers transparent, points-based and employer-supported pathways for skilled professionals, tradespeople, and families seeking permanent residency. Global Era helps you evaluate your profile against current federal and provincial criteria, organize verified credentials, and prepare complete, accurate submissions.',
+        'description' => 'Canada offers transparent, points-based and employer-supported pathways for skilled professionals, tradespeople, and families seeking permanent residency. Job Recruiters Pvt. Ltd. helps you evaluate your profile against current federal and provincial criteria, organize verified credentials, and prepare complete, accurate submissions.',
         'image' => ge_image('assets/images/immigration/canada-immigration.webp', 'https://images.unsplash.com/photo-1517935706615-2717063c2225?auto=format&fit=crop&w=800&q=80'),
         'banner' => ge_image('assets/images/banners/immigration-banner.webp', 'https://images.unsplash.com/photo-1503614472-8c93d56e92ce?auto=format&fit=crop&w=1920&q=80'),
         'icon' => 'bi-globe-americas',
@@ -53,16 +53,16 @@ $geData['immigration_services'] = [
             ['q' => 'What is the minimum CRS score for Canada Express Entry?', 'a' => 'IRCC conducts regular and category-based draws where cut-off scores fluctuate based on the candidate pool and draw type. Check the official IRCC draw history for current figures.'],
             ['q' => 'Do I need a job offer to apply for Canada PR?', 'a' => 'Not necessarily. Federal Skilled Worker and Canadian Experience Class candidates can qualify without a job offer if they meet program and CRS cut-off requirements.']
         ],
-        'meta_title' => 'Canada Immigration Services | Global Era',
-        'meta_description' => 'Explore Canada immigration pathways including Express Entry and PNP with Global Era.',
-        'meta_keywords' => 'Canada immigration, Express Entry, PNP, Canada PR, Global Era'
+        'meta_title' => 'Canada Immigration Services | Job Recruiters Pvt. Ltd.',
+        'meta_description' => 'Explore Canada immigration pathways including Express Entry and PNP with Job Recruiters Pvt. Ltd..',
+        'meta_keywords' => 'Canada immigration, Express Entry, PNP, Canada PR, Job Recruiters Pvt. Ltd.'
     ],
     [
         'id' => 2,
         'slug' => 'australia-immigration',
         'title' => 'Australia Immigration',
         'short_description' => 'Guidance for Australian skilled migration subclasses (189, 190, 491) and SkillSelect EOI preparation.',
-        'description' => 'Australia’s General Skilled Migration (GSM) program welcomes qualified professionals whose occupations appear on relevant skilled occupation lists. Global Era assists applicants with skills assessment coordination, Expression of Interest (EOI) preparation, and state nomination documentation.',
+        'description' => 'Australia’s General Skilled Migration (GSM) program welcomes qualified professionals whose occupations appear on relevant skilled occupation lists. Job Recruiters Pvt. Ltd. assists applicants with skills assessment coordination, Expression of Interest (EOI) preparation, and state nomination documentation.',
         'image' => ge_image('assets/images/immigration/australia-immigration.webp', 'https://images.unsplash.com/photo-1523482580672-f109ba8cb9be?auto=format&fit=crop&w=800&q=80'),
         'banner' => ge_image('assets/images/banners/australia-banner.webp', 'https://images.unsplash.com/photo-1506973035872-a4ec16b8e8d9?auto=format&fit=crop&w=1920&q=80'),
         'icon' => 'bi-compass',
@@ -97,16 +97,16 @@ $geData['immigration_services'] = [
         'faqs' => [
             ['q' => 'What is the difference between Subclass 189, 190, and 491?', 'a' => 'Subclass 189 is an independent permanent visa, Subclass 190 is a state-nominated permanent visa, and Subclass 491 is a 5-year regional provisional visa with a pathway to permanent residency.']
         ],
-        'meta_title' => 'Australia Immigration & Skilled Migration | Global Era',
-        'meta_description' => 'Guidance for Australian skilled migration visas (189, 190, 491) with Global Era.',
-        'meta_keywords' => 'Australia immigration, SkillSelect, Subclass 189, Subclass 190, Global Era'
+        'meta_title' => 'Australia Immigration & Skilled Migration | Job Recruiters Pvt. Ltd.',
+        'meta_description' => 'Guidance for Australian skilled migration visas (189, 190, 491) with Job Recruiters Pvt. Ltd..',
+        'meta_keywords' => 'Australia immigration, SkillSelect, Subclass 189, Subclass 190, Job Recruiters Pvt. Ltd.'
     ],
     [
         'id' => 3,
         'slug' => 'germany-immigration',
         'title' => 'Germany Immigration',
         'short_description' => 'Support for Germany’s Opportunity Card (Chancenkarte), EU Blue Card, and skilled worker residence pathways.',
-        'description' => 'Germany offers streamlined immigration pathways for skilled graduates and experienced professionals under the Skilled Immigration Act, including the Opportunity Card (Chancenkarte) and EU Blue Card. Global Era helps you verify degree recognition (Anabin/ZAB) and prepare embassy-ready documentation.',
+        'description' => 'Germany offers streamlined immigration pathways for skilled graduates and experienced professionals under the Skilled Immigration Act, including the Opportunity Card (Chancenkarte) and EU Blue Card. Job Recruiters Pvt. Ltd. helps you verify degree recognition (Anabin/ZAB) and prepare embassy-ready documentation.',
         'image' => ge_image('assets/images/immigration/germany-immigration.webp', 'https://images.unsplash.com/photo-1467269204594-9661b134dd2b?auto=format&fit=crop&w=800&q=80'),
         'banner' => ge_image('assets/images/banners/germany-banner.webp', 'https://images.unsplash.com/photo-1599946347371-68eb71b16afc?auto=format&fit=crop&w=1920&q=80'),
         'icon' => 'bi-building-check',
@@ -140,16 +140,16 @@ $geData['immigration_services'] = [
         'faqs' => [
             ['q' => 'Do I need to know German for the EU Blue Card?', 'a' => 'German language skills are not strictly mandatory for an EU Blue Card if your employer confirms English is the working language, though German proficiency accelerates settlement.']
         ],
-        'meta_title' => 'Germany Immigration & Opportunity Card | Global Era',
-        'meta_description' => 'Explore Germany Opportunity Card and EU Blue Card pathways with Global Era.',
-        'meta_keywords' => 'Germany immigration, Opportunity Card, EU Blue Card, Global Era'
+        'meta_title' => 'Germany Immigration & Opportunity Card | Job Recruiters Pvt. Ltd.',
+        'meta_description' => 'Explore Germany Opportunity Card and EU Blue Card pathways with Job Recruiters Pvt. Ltd..',
+        'meta_keywords' => 'Germany immigration, Opportunity Card, EU Blue Card, Job Recruiters Pvt. Ltd.'
     ],
     [
         'id' => 4,
         'slug' => 'permanent-residency',
         'title' => 'Permanent Residency',
         'short_description' => 'Comprehensive support for points-based and employer-sponsored permanent residency applications.',
-        'description' => 'Securing permanent residency (PR) is a major milestone that requires meticulous documentation, accurate claims, and strict adherence to immigration authority guidelines. Global Era supports skilled applicants across Canada, Australia, and European settlement tracks.',
+        'description' => 'Securing permanent residency (PR) is a major milestone that requires meticulous documentation, accurate claims, and strict adherence to immigration authority guidelines. Job Recruiters Pvt. Ltd. supports skilled applicants across Canada, Australia, and European settlement tracks.',
         'image' => ge_image('assets/images/immigration/pr-visa.webp', 'https://images.unsplash.com/photo-1436491865332-7a61a109cc05?auto=format&fit=crop&w=800&q=80'),
         'banner' => ge_image('assets/images/banners/pr-banner.webp', 'https://images.unsplash.com/photo-1488085061387-422e29b40080?auto=format&fit=crop&w=1920&q=80'),
         'icon' => 'bi-patch-check',
@@ -181,18 +181,18 @@ $geData['immigration_services'] = [
             'Decision and settlement orientation'
         ],
         'faqs' => [
-            ['q' => 'Can Global Era guarantee PR approval?', 'a' => 'No consultancy can guarantee visa or PR approval. Final decisions rest solely with the respective government immigration authorities.']
+            ['q' => 'Can Job Recruiters Pvt. Ltd. guarantee PR approval?', 'a' => 'No consultancy can guarantee visa or PR approval. Final decisions rest solely with the respective government immigration authorities.']
         ],
-        'meta_title' => 'Permanent Residency (PR) Guidance | Global Era',
+        'meta_title' => 'Permanent Residency (PR) Guidance | Job Recruiters Pvt. Ltd.',
         'meta_description' => 'Transparent guidance for Permanent Residency applications across leading destinations.',
-        'meta_keywords' => 'Permanent Residency, PR Visa, Skilled Migration, Global Era'
+        'meta_keywords' => 'Permanent Residency, PR Visa, Skilled Migration, Job Recruiters Pvt. Ltd.'
     ],
     [
         'id' => 5,
         'slug' => 'express-entry',
         'title' => 'Express Entry',
         'short_description' => 'End-to-end support for Canada’s Federal Skilled Worker, CEC, and Federal Skilled Trades streams.',
-        'description' => 'Express Entry is Canada’s online system for managing applications for permanent residence from skilled workers. Global Era helps you verify your NOC codes, calculate your Comprehensive Ranking System (CRS) score accurately, and prepare complete post-ITA documentation.',
+        'description' => 'Express Entry is Canada’s online system for managing applications for permanent residence from skilled workers. Job Recruiters Pvt. Ltd. helps you verify your NOC codes, calculate your Comprehensive Ranking System (CRS) score accurately, and prepare complete post-ITA documentation.',
         'image' => ge_image('assets/images/immigration/express-entry.webp', 'https://images.unsplash.com/photo-1519832979-6fa011b87667?auto=format&fit=crop&w=800&q=80'),
         'banner' => ge_image('assets/images/banners/canada-banner.webp', 'https://images.unsplash.com/photo-1503614472-8c93d56e92ce?auto=format&fit=crop&w=1920&q=80'),
         'icon' => 'bi-lightning-charge',
@@ -226,9 +226,9 @@ $geData['immigration_services'] = [
         'faqs' => [
             ['q' => 'How long is an Express Entry profile valid?', 'a' => 'An active Express Entry profile remains in the pool for 12 months unless you receive an Invitation to Apply earlier.']
         ],
-        'meta_title' => 'Canada Express Entry Guidance | Global Era',
-        'meta_description' => 'Prepare your Canada Express Entry profile and CRS documentation with Global Era.',
-        'meta_keywords' => 'Express Entry, CRS score, Canada PR, IRCC, Global Era'
+        'meta_title' => 'Canada Express Entry Guidance | Job Recruiters Pvt. Ltd.',
+        'meta_description' => 'Prepare your Canada Express Entry profile and CRS documentation with Job Recruiters Pvt. Ltd..',
+        'meta_keywords' => 'Express Entry, CRS score, Canada PR, IRCC, Job Recruiters Pvt. Ltd.'
     ],
     [
         'id' => 6,
@@ -266,8 +266,8 @@ $geData['immigration_services'] = [
         'faqs' => [
             ['q' => 'Can I apply to multiple PNPs at once?', 'a' => 'You can submit Expressions of Interest to provinces where you genuinely intend to settle, provided you meet each stream’s rules.']
         ],
-        'meta_title' => 'Provincial Nominee Programs (PNP) | Global Era',
-        'meta_description' => 'Explore Canadian Provincial Nominee Programs (OINP, BC PNP, SINP) with Global Era.',
+        'meta_title' => 'Provincial Nominee Programs (PNP) | Job Recruiters Pvt. Ltd.',
+        'meta_description' => 'Explore Canadian Provincial Nominee Programs (OINP, BC PNP, SINP) with Job Recruiters Pvt. Ltd..',
         'meta_keywords' => 'PNP, Provincial Nominee Program, OINP, BC PNP, Canada PR'
     ]
 ];
@@ -281,7 +281,7 @@ $geData['study_abroad'] = [
         'slug' => 'study-in-canada',
         'title' => 'Study in Canada',
         'short_description' => 'Globally recognized degrees, co-op programs, and Post-Graduation Work Permit (PGWP) opportunities.',
-        'description' => 'Canada is renowned for high academic standards, safe multicultural campuses, and practical co-op education. Global Era guides students through Designated Learning Institution (DLI) selection, Provincial Attestation Letter (PAL) requirements where applicable, and study permit documentation.',
+        'description' => 'Canada is renowned for high academic standards, safe multicultural campuses, and practical co-op education. Job Recruiters Pvt. Ltd. guides students through Designated Learning Institution (DLI) selection, Provincial Attestation Letter (PAL) requirements where applicable, and study permit documentation.',
         'image' => ge_image('assets/images/study/study-canada.webp', 'https://images.unsplash.com/photo-1523050854058-8df90110c9f1?auto=format&fit=crop&w=800&q=80'),
         'banner' => ge_image('assets/images/banners/study-canada-banner.webp', 'https://images.unsplash.com/photo-1541339907198-e08756dedf3f?auto=format&fit=crop&w=1920&q=80'),
         'icon' => 'bi-mortarboard',
@@ -316,16 +316,16 @@ $geData['study_abroad'] = [
         'faqs' => [
             ['q' => 'What is a DLI in Canada?', 'a' => 'A Designated Learning Institution (DLI) is a school approved by a provincial or territorial government to host international students.']
         ],
-        'meta_title' => 'Study in Canada | Global Era',
-        'meta_description' => 'Comprehensive guidance to study in Canada, university admissions, and study permits with Global Era.',
-        'meta_keywords' => 'Study in Canada, Canada Student Visa, DLI, PGWP, Global Era'
+        'meta_title' => 'Study in Canada | Job Recruiters Pvt. Ltd.',
+        'meta_description' => 'Comprehensive guidance to study in Canada, university admissions, and study permits with Job Recruiters Pvt. Ltd..',
+        'meta_keywords' => 'Study in Canada, Canada Student Visa, DLI, PGWP, Job Recruiters Pvt. Ltd.'
     ],
     [
         'id' => 2,
         'slug' => 'study-in-australia',
         'title' => 'Study in Australia',
         'short_description' => 'Research-driven universities, Group of Eight institutions, and post-study work rights.',
-        'description' => 'Australia hosts globally ranked universities known for research excellence, industry-connected curricula, and vibrant student cities. Global Era supports you with course selection, Genuine Student (GS) statement preparation, and Subclass 500 Student Visa filing.',
+        'description' => 'Australia hosts globally ranked universities known for research excellence, industry-connected curricula, and vibrant student cities. Job Recruiters Pvt. Ltd. supports you with course selection, Genuine Student (GS) statement preparation, and Subclass 500 Student Visa filing.',
         'image' => ge_image('assets/images/study/study-australia.webp', 'https://images.unsplash.com/photo-1523240795612-9a054b0db644?auto=format&fit=crop&w=800&q=80'),
         'banner' => ge_image('assets/images/banners/study-australia-banner.webp', 'https://images.unsplash.com/photo-1523482580672-f109ba8cb9be?auto=format&fit=crop&w=1920&q=80'),
         'icon' => 'bi-book',
@@ -359,16 +359,16 @@ $geData['study_abroad'] = [
         'faqs' => [
             ['q' => 'What is the Genuine Student (GS) requirement?', 'a' => 'It assesses whether an applicant genuinely intends to stay in Australia primarily to study, considering academic background, course relevance, and circumstances.']
         ],
-        'meta_title' => 'Study in Australia | Global Era',
-        'meta_description' => 'Explore top Australian universities, CoE process, and Subclass 500 visa support with Global Era.',
-        'meta_keywords' => 'Study in Australia, Subclass 500, Australian Universities, Global Era'
+        'meta_title' => 'Study in Australia | Job Recruiters Pvt. Ltd.',
+        'meta_description' => 'Explore top Australian universities, CoE process, and Subclass 500 visa support with Job Recruiters Pvt. Ltd..',
+        'meta_keywords' => 'Study in Australia, Subclass 500, Australian Universities, Job Recruiters Pvt. Ltd.'
     ],
     [
         'id' => 3,
         'slug' => 'study-in-usa',
         'title' => 'Study in USA',
         'short_description' => 'Access leading US universities, STEM OPT extensions, and flexible interdisciplinary curricula.',
-        'description' => 'The United States remains a premier destination for undergraduate, master’s, and doctoral studies, offering unmatched research funding, flexible majors, and Optional Practical Training (OPT). Global Era assists with university shortlisting, SOP/LOR guidance, I-20 documentation, and F-1 visa interview preparation.',
+        'description' => 'The United States remains a premier destination for undergraduate, master’s, and doctoral studies, offering unmatched research funding, flexible majors, and Optional Practical Training (OPT). Job Recruiters Pvt. Ltd. assists with university shortlisting, SOP/LOR guidance, I-20 documentation, and F-1 visa interview preparation.',
         'image' => ge_image('assets/images/study/study-usa.webp', 'https://images.unsplash.com/photo-1562774053-701939374585?auto=format&fit=crop&w=800&q=80'),
         'banner' => ge_image('assets/images/banners/study-usa-banner.webp', 'https://images.unsplash.com/photo-1498243691581-b145c3f54a5a?auto=format&fit=crop&w=1920&q=80'),
         'icon' => 'bi-award',
@@ -402,16 +402,16 @@ $geData['study_abroad'] = [
         'faqs' => [
             ['q' => 'What is STEM OPT?', 'a' => 'Eligible F-1 students graduating with designated STEM degrees may apply for a 24-month extension of post-completion Optional Practical Training.']
         ],
-        'meta_title' => 'Study in USA | Global Era',
-        'meta_description' => 'Apply to US universities and prepare for your F-1 student visa interview with Global Era.',
-        'meta_keywords' => 'Study in USA, F-1 Visa, US Universities, STEM OPT, Global Era'
+        'meta_title' => 'Study in USA | Job Recruiters Pvt. Ltd.',
+        'meta_description' => 'Apply to US universities and prepare for your F-1 student visa interview with Job Recruiters Pvt. Ltd..',
+        'meta_keywords' => 'Study in USA, F-1 Visa, US Universities, STEM OPT, Job Recruiters Pvt. Ltd.'
     ],
     [
         'id' => 4,
         'slug' => 'study-in-uk',
         'title' => 'Study in UK',
         'short_description' => 'Fast-track 1-year master’s degrees, Russell Group institutions, and the Graduate Route.',
-        'description' => 'The United Kingdom combines centuries of academic heritage with focused 3-year undergraduate and 1-year master’s programs. Global Era supports students with UCAS and direct university applications, CAS preparation, and UK Student Route visa compliance.',
+        'description' => 'The United Kingdom combines centuries of academic heritage with focused 3-year undergraduate and 1-year master’s programs. Job Recruiters Pvt. Ltd. supports students with UCAS and direct university applications, CAS preparation, and UK Student Route visa compliance.',
         'image' => ge_image('assets/images/study/study-uk.webp', 'https://images.unsplash.com/photo-1513635269975-59663e0ac1ad?auto=format&fit=crop&w=800&q=80'),
         'banner' => ge_image('assets/images/banners/study-uk-banner.webp', 'https://images.unsplash.com/photo-1526129318478-62ed807ebdf9?auto=format&fit=crop&w=1920&q=80'),
         'icon' => 'bi-bank',
@@ -445,16 +445,16 @@ $geData['study_abroad'] = [
         'faqs' => [
             ['q' => 'Can I study a 1-year Master’s in the UK?', 'a' => 'Yes, most taught postgraduate (Master’s) programs in the UK are 12 months full-time.']
         ],
-        'meta_title' => 'Study in UK | Global Era',
-        'meta_description' => 'Explore UK universities, CAS requirements, and UK Student Visa support with Global Era.',
-        'meta_keywords' => 'Study in UK, UK Student Visa, CAS, Graduate Route, Global Era'
+        'meta_title' => 'Study in UK | Job Recruiters Pvt. Ltd.',
+        'meta_description' => 'Explore UK universities, CAS requirements, and UK Student Visa support with Job Recruiters Pvt. Ltd..',
+        'meta_keywords' => 'Study in UK, UK Student Visa, CAS, Graduate Route, Job Recruiters Pvt. Ltd.'
     ],
     [
         'id' => 5,
         'slug' => 'study-in-germany',
         'title' => 'Study in Germany',
         'short_description' => 'Public universities with low/no tuition fees, English-taught STEM tracks, and strong industry links.',
-        'description' => 'Germany is a top European choice for engineering, computer science, business, and applied sciences, with many public universities charging zero or minimal semester fees. Global Era helps with Uni-Assist applications, APS certification where required, blocked account setup, and German student visa filing.',
+        'description' => 'Germany is a top European choice for engineering, computer science, business, and applied sciences, with many public universities charging zero or minimal semester fees. Job Recruiters Pvt. Ltd. helps with Uni-Assist applications, APS certification where required, blocked account setup, and German student visa filing.',
         'image' => ge_image('assets/images/study/study-germany.webp', 'https://images.unsplash.com/photo-1527866959252-deab85ef7d1b?auto=format&fit=crop&w=800&q=80'),
         'banner' => ge_image('assets/images/banners/germany-banner.webp', 'https://images.unsplash.com/photo-1599946347371-68eb71b16afc?auto=format&fit=crop&w=1920&q=80'),
         'icon' => 'bi-gear',
@@ -488,16 +488,16 @@ $geData['study_abroad'] = [
         'faqs' => [
             ['q' => 'Are all courses in Germany taught in German?', 'a' => 'No, hundreds of Master’s and several Bachelor’s programs—especially in STEM and Management—are taught entirely in English.']
         ],
-        'meta_title' => 'Study in Germany | Global Era',
-        'meta_description' => 'Guidance for German public universities, APS, blocked accounts, and student visas with Global Era.',
-        'meta_keywords' => 'Study in Germany, German Public Universities, Blocked Account, Global Era'
+        'meta_title' => 'Study in Germany | Job Recruiters Pvt. Ltd.',
+        'meta_description' => 'Guidance for German public universities, APS, blocked accounts, and student visas with Job Recruiters Pvt. Ltd..',
+        'meta_keywords' => 'Study in Germany, German Public Universities, Blocked Account, Job Recruiters Pvt. Ltd.'
     ],
     [
         'id' => 6,
         'slug' => 'study-in-new-zealand',
         'title' => 'Study in New Zealand',
         'short_description' => 'Innovative universities, safe communities, and post-study work visa pathways.',
-        'description' => 'New Zealand offers a practical, student-centered learning environment across all eight state-funded universities and accredited institutes of technology. Global Era assists with offer applications, Funds Transfer Scheme (FTS) guidance, and Fee Paying Student Visa filing.',
+        'description' => 'New Zealand offers a practical, student-centered learning environment across all eight state-funded universities and accredited institutes of technology. Job Recruiters Pvt. Ltd. assists with offer applications, Funds Transfer Scheme (FTS) guidance, and Fee Paying Student Visa filing.',
         'image' => ge_image('assets/images/study/study-nz.webp', 'https://images.unsplash.com/photo-1507699622108-4be3abd695ad?auto=format&fit=crop&w=800&q=80'),
         'banner' => ge_image('assets/images/banners/nz-banner.webp', 'https://images.unsplash.com/photo-1469521669194-babb45599def?auto=format&fit=crop&w=1920&q=80'),
         'icon' => 'bi-tree',
@@ -531,16 +531,16 @@ $geData['study_abroad'] = [
         'faqs' => [
             ['q' => 'What is Approval in Principle (AIP)?', 'a' => 'Immigration New Zealand often issues an AIP after assessing your visa application, instructing you to pay tuition fees before issuing the final e-visa.']
         ],
-        'meta_title' => 'Study in New Zealand | Global Era',
-        'meta_description' => 'Discover New Zealand universities and student visa guidance with Global Era.',
-        'meta_keywords' => 'Study in New Zealand, NZ Student Visa, Global Era'
+        'meta_title' => 'Study in New Zealand | Job Recruiters Pvt. Ltd.',
+        'meta_description' => 'Discover New Zealand universities and student visa guidance with Job Recruiters Pvt. Ltd..',
+        'meta_keywords' => 'Study in New Zealand, NZ Student Visa, Job Recruiters Pvt. Ltd.'
     ],
     [
         'id' => 7,
         'slug' => 'study-in-europe',
         'title' => 'Study in Europe',
         'short_description' => 'Diverse English-taught programs across France, Ireland, Netherlands, and Schengen destinations.',
-        'description' => 'Europe offers an extraordinary blend of affordable tuition, historic institutions, and dynamic international job hubs in France, Ireland, the Netherlands, and beyond. Global Era helps students compare countries, manage Campus France or national portals, and prepare compliant visa files.',
+        'description' => 'Europe offers an extraordinary blend of affordable tuition, historic institutions, and dynamic international job hubs in France, Ireland, the Netherlands, and beyond. Job Recruiters Pvt. Ltd. helps students compare countries, manage Campus France or national portals, and prepare compliant visa files.',
         'image' => ge_image('assets/images/study/study-europe.webp', 'https://images.unsplash.com/photo-1499856871958-5b9627545d1a?auto=format&fit=crop&w=800&q=80'),
         'banner' => ge_image('assets/images/banners/europe-banner.webp', 'https://images.unsplash.com/photo-1467269204594-9661b134dd2b?auto=format&fit=crop&w=1920&q=80'),
         'icon' => 'bi-globe-europe-africa',
@@ -574,9 +574,9 @@ $geData['study_abroad'] = [
         'faqs' => [
             ['q' => 'Which European countries offer strong English-taught IT & Business programs?', 'a' => 'Ireland, France, Germany, the Netherlands, and Sweden offer extensive English-taught portfolios at both Bachelor’s and Master’s levels.']
         ],
-        'meta_title' => 'Study in Europe | Global Era',
-        'meta_description' => 'Explore top European study destinations including France, Ireland, and Germany with Global Era.',
-        'meta_keywords' => 'Study in Europe, Study in France, Study in Ireland, Global Era'
+        'meta_title' => 'Study in Europe | Job Recruiters Pvt. Ltd.',
+        'meta_description' => 'Explore top European study destinations including France, Ireland, and Germany with Job Recruiters Pvt. Ltd..',
+        'meta_keywords' => 'Study in Europe, Study in France, Study in Ireland, Job Recruiters Pvt. Ltd.'
     ]
 ];
 
@@ -589,12 +589,12 @@ $geData['work_abroad'] = [
         'slug' => 'work-in-canada',
         'title' => 'Work in Canada',
         'short_description' => 'Guidance on LMIA-based work permits, International Mobility Program, and post-study work pathways.',
-        'description' => 'Canada’s labour market offers opportunities across technology, healthcare, engineering, hospitality, and skilled trades. Global Era explains legal work authorization pathways—including employer-specific LMIA permits and open work permits—helping candidates prepare compliant documentation.',
+        'description' => 'Canada’s labour market offers opportunities across technology, healthcare, engineering, hospitality, and skilled trades. Job Recruiters Pvt. Ltd. explains legal work authorization pathways—including employer-specific LMIA permits and open work permits—helping candidates prepare compliant documentation.',
         'image' => ge_image('assets/images/services/work-canada.webp', 'https://images.unsplash.com/photo-1521737711867-e3b97375f902?auto=format&fit=crop&w=800&q=80'),
         'banner' => ge_image('assets/images/banners/work-banner.webp', 'https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=1920&q=80'),
         'icon' => 'bi-briefcase',
         'official_source' => 'IRCC Work Permits — canada.ca',
-        'fees_processing' => 'Work permit and biometric fees are set by IRCC. Note: Global Era provides visa documentation guidance and does not sell job offers.',
+        'fees_processing' => 'Work permit and biometric fees are set by IRCC. Note: Job Recruiters Pvt. Ltd. provides visa documentation guidance and does not sell job offers.',
         'benefits' => [
             'Gain Canadian work experience eligible for CEC Permanent Residency',
             'Spousal open work permit eligibility in qualifying categories',
@@ -617,18 +617,18 @@ $geData['work_abroad'] = [
             'Biometrics and decision'
         ],
         'faqs' => [
-            ['q' => 'Does Global Era guarantee overseas job placement?', 'a' => 'No. We provide transparent documentation, credential readiness, and work-visa filing guidance for eligible candidates.']
+            ['q' => 'Does Job Recruiters Pvt. Ltd. guarantee overseas job placement?', 'a' => 'No. We provide transparent documentation, credential readiness, and work-visa filing guidance for eligible candidates.']
         ],
-        'meta_title' => 'Work in Canada | Global Era',
-        'meta_description' => 'Understand Canadian work permit categories, LMIA requirements, and visa documentation with Global Era.',
-        'meta_keywords' => 'Work in Canada, Canada Work Permit, LMIA, Global Era'
+        'meta_title' => 'Work in Canada | Job Recruiters Pvt. Ltd.',
+        'meta_description' => 'Understand Canadian work permit categories, LMIA requirements, and visa documentation with Job Recruiters Pvt. Ltd..',
+        'meta_keywords' => 'Work in Canada, Canada Work Permit, LMIA, Job Recruiters Pvt. Ltd.'
     ],
     [
         'id' => 2,
         'slug' => 'work-in-australia',
         'title' => 'Work in Australia',
         'short_description' => 'Information and documentation support for employer-sponsored and skilled temporary work visas.',
-        'description' => 'Australia’s employer-sponsored and skilled work visas enable qualified professionals to work with approved Australian sponsors. Global Era assists with skills verification, English readiness, and visa documentation compliance.',
+        'description' => 'Australia’s employer-sponsored and skilled work visas enable qualified professionals to work with approved Australian sponsors. Job Recruiters Pvt. Ltd. assists with skills verification, English readiness, and visa documentation compliance.',
         'image' => ge_image('assets/images/services/work-australia.webp', 'https://images.unsplash.com/photo-1552664730-d307ca884978?auto=format&fit=crop&w=800&q=80'),
         'banner' => ge_image('assets/images/banners/australia-banner.webp', 'https://images.unsplash.com/photo-1506973035872-a4ec16b8e8d9?auto=format&fit=crop&w=1920&q=80'),
         'icon' => 'bi-building',
@@ -658,16 +658,16 @@ $geData['work_abroad'] = [
         'faqs' => [
             ['q' => 'Can I bring my family on an Australian work visa?', 'a' => 'Many skilled work subclasses allow eligible spouses and dependent children to be included as secondary applicants.']
         ],
-        'meta_title' => 'Work in Australia | Global Era',
-        'meta_description' => 'Guidance on Australian work visa requirements and documentation with Global Era.',
-        'meta_keywords' => 'Work in Australia, Australian Work Visa, Global Era'
+        'meta_title' => 'Work in Australia | Job Recruiters Pvt. Ltd.',
+        'meta_description' => 'Guidance on Australian work visa requirements and documentation with Job Recruiters Pvt. Ltd..',
+        'meta_keywords' => 'Work in Australia, Australian Work Visa, Job Recruiters Pvt. Ltd.'
     ],
     [
         'id' => 3,
         'slug' => 'work-in-germany',
         'title' => 'Work in Germany',
         'short_description' => 'EU Blue Card, Skilled Worker Visa, and Opportunity Card documentation guidance.',
-        'description' => 'Germany actively welcomes international specialists in IT, engineering, healthcare, and skilled trades. Global Era guides professionals through degree recognition, Opportunity Card applications, and national work visa submissions.',
+        'description' => 'Germany actively welcomes international specialists in IT, engineering, healthcare, and skilled trades. Job Recruiters Pvt. Ltd. guides professionals through degree recognition, Opportunity Card applications, and national work visa submissions.',
         'image' => ge_image('assets/images/services/work-germany.webp', 'https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&w=800&q=80'),
         'banner' => ge_image('assets/images/banners/germany-banner.webp', 'https://images.unsplash.com/photo-1599946347371-68eb71b16afc?auto=format&fit=crop&w=1920&q=80'),
         'icon' => 'bi-cpu',
@@ -697,16 +697,16 @@ $geData['work_abroad'] = [
         'faqs' => [
             ['q' => 'What is the Opportunity Card (Chancenkarte)?', 'a' => 'A points-based residence permit allowing eligible non-EU skilled workers to enter Germany for up to one year to search for qualified employment.']
         ],
-        'meta_title' => 'Work in Germany | Global Era',
-        'meta_description' => 'Explore German work visas, EU Blue Card, and Opportunity Card with Global Era.',
-        'meta_keywords' => 'Work in Germany, EU Blue Card, Chancenkarte, Global Era'
+        'meta_title' => 'Work in Germany | Job Recruiters Pvt. Ltd.',
+        'meta_description' => 'Explore German work visas, EU Blue Card, and Opportunity Card with Job Recruiters Pvt. Ltd..',
+        'meta_keywords' => 'Work in Germany, EU Blue Card, Chancenkarte, Job Recruiters Pvt. Ltd.'
     ],
     [
         'id' => 4,
         'slug' => 'work-in-uk',
         'title' => 'Work in UK',
         'short_description' => 'Skilled Worker route and Certificate of Sponsorship (CoS) visa guidance.',
-        'description' => 'The UK Skilled Worker route enables eligible professionals with a job offer from a Home Office-licensed sponsor to work in the United Kingdom. Global Era assists applicants in verifying CoS details, English requirements, and UKVI visa submissions.',
+        'description' => 'The UK Skilled Worker route enables eligible professionals with a job offer from a Home Office-licensed sponsor to work in the United Kingdom. Job Recruiters Pvt. Ltd. assists applicants in verifying CoS details, English requirements, and UKVI visa submissions.',
         'image' => ge_image('assets/images/services/work-uk.webp', 'https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&w=800&q=80'),
         'banner' => ge_image('assets/images/banners/study-uk-banner.webp', 'https://images.unsplash.com/photo-1526129318478-62ed807ebdf9?auto=format&fit=crop&w=1920&q=80'),
         'icon' => 'bi-briefcase-fill',
@@ -736,16 +736,16 @@ $geData['work_abroad'] = [
         'faqs' => [
             ['q' => 'Can I switch employers on a UK Skilled Worker visa?', 'a' => 'Yes, you can apply to update your visa with a new Certificate of Sponsorship from another licensed sponsor before changing roles.']
         ],
-        'meta_title' => 'Work in UK | Global Era',
-        'meta_description' => 'Guidance for UK Skilled Worker visa applications and CoS documentation with Global Era.',
-        'meta_keywords' => 'Work in UK, UK Skilled Worker Visa, CoS, Global Era'
+        'meta_title' => 'Work in UK | Job Recruiters Pvt. Ltd.',
+        'meta_description' => 'Guidance for UK Skilled Worker visa applications and CoS documentation with Job Recruiters Pvt. Ltd..',
+        'meta_keywords' => 'Work in UK, UK Skilled Worker Visa, CoS, Job Recruiters Pvt. Ltd.'
     ],
     [
         'id' => 5,
         'slug' => 'work-in-europe',
         'title' => 'Work in Europe',
         'short_description' => 'Support for national work permits and EU Blue Card routes across key European economies.',
-        'description' => 'From Ireland’s Critical Skills Employment Permit to the Netherlands’ Highly Skilled Migrant scheme and France’s Talent Passport, Europe offers targeted pathways for international professionals. Global Era helps you understand national documentation standards.',
+        'description' => 'From Ireland’s Critical Skills Employment Permit to the Netherlands’ Highly Skilled Migrant scheme and France’s Talent Passport, Europe offers targeted pathways for international professionals. Job Recruiters Pvt. Ltd. helps you understand national documentation standards.',
         'image' => ge_image('assets/images/services/work-europe.webp', 'https://images.unsplash.com/photo-1519389950473-47ba0277781c?auto=format&fit=crop&w=800&q=80'),
         'banner' => ge_image('assets/images/banners/europe-banner.webp', 'https://images.unsplash.com/photo-1467269204594-9661b134dd2b?auto=format&fit=crop&w=1920&q=80'),
         'icon' => 'bi-globe2',
@@ -775,16 +775,16 @@ $geData['work_abroad'] = [
         'faqs' => [
             ['q' => 'Do documents need to be apostilled for Europe?', 'a' => 'Many European embassies require degree and birth/marriage certificates to be apostilled or legalized prior to visa filing.']
         ],
-        'meta_title' => 'Work in Europe | Global Era',
-        'meta_description' => 'Explore European work visa and permit documentation support with Global Era.',
-        'meta_keywords' => 'Work in Europe, EU Blue Card, European Work Permit, Global Era'
+        'meta_title' => 'Work in Europe | Job Recruiters Pvt. Ltd.',
+        'meta_description' => 'Explore European work visa and permit documentation support with Job Recruiters Pvt. Ltd..',
+        'meta_keywords' => 'Work in Europe, EU Blue Card, European Work Permit, Job Recruiters Pvt. Ltd.'
     ],
     [
         'id' => 6,
         'slug' => 'work-in-uae',
         'title' => 'Work in UAE',
         'short_description' => 'Guidance on UAE employment residence visas, Golden Visa categories, and document attestation.',
-        'description' => 'The United Arab Emirates is a global commercial hub offering residence visas for skilled professionals, investors, and specialists. Global Era assists with degree attestation workflows, Green/Golden Visa eligibility checks, and entry-permit documentation.',
+        'description' => 'The United Arab Emirates is a global commercial hub offering residence visas for skilled professionals, investors, and specialists. Job Recruiters Pvt. Ltd. assists with degree attestation workflows, Green/Golden Visa eligibility checks, and entry-permit documentation.',
         'image' => ge_image('assets/images/services/work-uae.webp', 'https://images.unsplash.com/photo-1512453979798-5ea266f8880c?auto=format&fit=crop&w=800&q=80'),
         'banner' => ge_image('assets/images/banners/uae-banner.webp', 'https://images.unsplash.com/photo-1518684079-3c830dcef090?auto=format&fit=crop&w=1920&q=80'),
         'icon' => 'bi-buildings',
@@ -814,9 +814,9 @@ $geData['work_abroad'] = [
         'faqs' => [
             ['q' => 'Why is degree attestation important for the UAE?', 'a' => 'UAE authorities require educational degrees to be attested by home-country ministries, the UAE Embassy, and MOFAIC for skilled-category residence visas.']
         ],
-        'meta_title' => 'Work in UAE | Global Era',
-        'meta_description' => 'UAE work visa, Golden Visa, and document attestation guidance with Global Era.',
-        'meta_keywords' => 'Work in UAE, UAE Golden Visa, Dubai Work Visa, Global Era'
+        'meta_title' => 'Work in UAE | Job Recruiters Pvt. Ltd.',
+        'meta_description' => 'UAE work visa, Golden Visa, and document attestation guidance with Job Recruiters Pvt. Ltd..',
+        'meta_keywords' => 'Work in UAE, UAE Golden Visa, Dubai Work Visa, Job Recruiters Pvt. Ltd.'
     ]
 ];
 
@@ -829,7 +829,7 @@ $geData['visa_services'] = [
         'slug' => 'student-visa',
         'title' => 'Student Visa',
         'short_description' => 'Complete university admission and student visa filing support for Canada, Australia, UK, USA, and Europe.',
-        'description' => 'Applying for a student visa requires more than an offer letter—it demands a coherent Statement of Purpose, transparent financial documentation, and strict compliance with country-specific rules. Global Era supports students from course selection through visa submission.',
+        'description' => 'Applying for a student visa requires more than an offer letter—it demands a coherent Statement of Purpose, transparent financial documentation, and strict compliance with country-specific rules. Job Recruiters Pvt. Ltd. supports students from course selection through visa submission.',
         'image' => ge_image('assets/images/services/student-visa.webp', 'https://images.unsplash.com/photo-1523240795612-9a054b0db644?auto=format&fit=crop&w=800&q=80'),
         'banner' => ge_image('assets/images/banners/student-visa-banner.webp', 'https://images.unsplash.com/photo-1541339907198-e08756dedf3f?auto=format&fit=crop&w=1920&q=80'),
         'icon' => 'bi-mortarboard-fill',
@@ -864,16 +864,16 @@ $geData['visa_services'] = [
         'faqs' => [
             ['q' => 'When should I start my student visa application?', 'a' => 'Ideally 6 to 9 months before your intended intake to allow time for admissions, financial preparation, and embassy processing.']
         ],
-        'meta_title' => 'Student Visa Services | Global Era',
-        'meta_description' => 'Expert student visa filing and overseas education counselling with Global Era.',
-        'meta_keywords' => 'Student Visa, Study Abroad Visa, F-1 Visa, Study Permit, Global Era'
+        'meta_title' => 'Student Visa Services | Job Recruiters Pvt. Ltd.',
+        'meta_description' => 'Expert student visa filing and overseas education counselling with Job Recruiters Pvt. Ltd..',
+        'meta_keywords' => 'Student Visa, Study Abroad Visa, F-1 Visa, Study Permit, Job Recruiters Pvt. Ltd.'
     ],
     [
         'id' => 2,
         'slug' => 'work-visa',
         'title' => 'Work Visa',
         'short_description' => 'Documentation and filing assistance for skilled worker, employer-sponsored, and job-seeker visas.',
-        'description' => 'Navigating international work visas requires careful alignment between your qualifications, employment offer or sponsorship, and national immigration rules. Global Era provides clear checklists and application preparation for major global work destinations.',
+        'description' => 'Navigating international work visas requires careful alignment between your qualifications, employment offer or sponsorship, and national immigration rules. Job Recruiters Pvt. Ltd. provides clear checklists and application preparation for major global work destinations.',
         'image' => ge_image('assets/images/services/work-visa.webp', 'https://images.unsplash.com/photo-1521737711867-e3b97375f902?auto=format&fit=crop&w=800&q=80'),
         'banner' => ge_image('assets/images/banners/work-banner.webp', 'https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=1920&q=80'),
         'icon' => 'bi-briefcase-fill',
@@ -903,9 +903,9 @@ $geData['visa_services'] = [
         'faqs' => [
             ['q' => 'Can I convert a work visa to permanent residency?', 'a' => 'Many countries offer PR pathways after completing qualifying skilled work experience, subject to meeting current eligibility rules.']
         ],
-        'meta_title' => 'Work Visa Services | Global Era',
-        'meta_description' => 'Structured work visa documentation and filing guidance with Global Era.',
-        'meta_keywords' => 'Work Visa, Skilled Worker Visa, Global Era'
+        'meta_title' => 'Work Visa Services | Job Recruiters Pvt. Ltd.',
+        'meta_description' => 'Structured work visa documentation and filing guidance with Job Recruiters Pvt. Ltd..',
+        'meta_keywords' => 'Work Visa, Skilled Worker Visa, Job Recruiters Pvt. Ltd.'
     ],
     [
         'id' => 3,
@@ -940,8 +940,8 @@ $geData['visa_services'] = [
         'faqs' => [
             ['q' => 'How long does PR processing take?', 'a' => 'Processing times vary by program and authority; check IRCC or Home Affairs processing-time tools for current estimates.']
         ],
-        'meta_title' => 'PR Visa Services | Global Era',
-        'meta_description' => 'Permanent Residency (PR) visa guidance for skilled professionals with Global Era.',
+        'meta_title' => 'PR Visa Services | Job Recruiters Pvt. Ltd.',
+        'meta_description' => 'Permanent Residency (PR) visa guidance for skilled professionals with Job Recruiters Pvt. Ltd..',
         'meta_keywords' => 'PR Visa, Permanent Residency, Canada PR, Australia PR'
     ],
     [
@@ -949,7 +949,7 @@ $geData['visa_services'] = [
         'slug' => 'visitor-visa',
         'title' => 'Visitor Visa',
         'short_description' => 'Tourist, family visit, and short-stay visa assistance with strong home-ties documentation.',
-        'description' => 'Whether you are travelling for tourism, visiting family abroad, or attending a graduation ceremony, a well-organized visitor visa application is essential. Global Era helps you present clear travel itineraries, financial proof, and home-country ties.',
+        'description' => 'Whether you are travelling for tourism, visiting family abroad, or attending a graduation ceremony, a well-organized visitor visa application is essential. Job Recruiters Pvt. Ltd. helps you present clear travel itineraries, financial proof, and home-country ties.',
         'image' => ge_image('assets/images/services/visitor-visa.webp', 'https://images.unsplash.com/photo-1501785888041-af3ef285b470?auto=format&fit=crop&w=800&q=80'),
         'banner' => ge_image('assets/images/banners/visitor-banner.webp', 'https://images.unsplash.com/photo-1476514525535-07fb3b4ae5f1?auto=format&fit=crop&w=1920&q=80'),
         'icon' => 'bi-airplane',
@@ -979,8 +979,8 @@ $geData['visa_services'] = [
         'faqs' => [
             ['q' => 'Can I work on a visitor visa?', 'a' => 'No. Visitor/tourist visas strictly prohibit employment in the destination country.']
         ],
-        'meta_title' => 'Visitor & Tourist Visa Services | Global Era',
-        'meta_description' => 'Apply for Canada, USA, UK, Australia, and Schengen visitor visas with Global Era.',
+        'meta_title' => 'Visitor & Tourist Visa Services | Job Recruiters Pvt. Ltd.',
+        'meta_description' => 'Apply for Canada, USA, UK, Australia, and Schengen visitor visas with Job Recruiters Pvt. Ltd..',
         'meta_keywords' => 'Visitor Visa, Tourist Visa, TRV, B2 Visa, Schengen Visa'
     ],
     [
@@ -988,7 +988,7 @@ $geData['visa_services'] = [
         'slug' => 'business-visa',
         'title' => 'Business Visa',
         'short_description' => 'Short-term business travel, conference, trade fair, and corporate meeting visa support.',
-        'description' => 'Global Era assists founders, executives, and corporate teams with short-stay business visa applications for international conferences, client meetings, and trade exhibitions.',
+        'description' => 'Job Recruiters Pvt. Ltd. assists founders, executives, and corporate teams with short-stay business visa applications for international conferences, client meetings, and trade exhibitions.',
         'image' => ge_image('assets/images/services/business-visa.webp', 'https://images.unsplash.com/photo-1556761175-5973dc0f32e7?auto=format&fit=crop&w=800&q=80'),
         'banner' => ge_image('assets/images/banners/business-banner.webp', 'https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=1920&q=80'),
         'icon' => 'bi-building-fill-check',
@@ -1018,16 +1018,16 @@ $geData['visa_services'] = [
         'faqs' => [
             ['q' => 'What activities are allowed on a business visitor visa?', 'a' => 'Typically meetings, conferences, contract negotiations, and site visits—not hands-on paid employment in the host country.']
         ],
-        'meta_title' => 'Business Visa Services | Global Era',
+        'meta_title' => 'Business Visa Services | Job Recruiters Pvt. Ltd.',
         'meta_description' => 'Professional business visa documentation for international conferences and corporate travel.',
-        'meta_keywords' => 'Business Visa, B1 Visa, Corporate Travel Visa, Global Era'
+        'meta_keywords' => 'Business Visa, B1 Visa, Corporate Travel Visa, Job Recruiters Pvt. Ltd.'
     ],
     [
         'id' => 6,
         'slug' => 'family-visa',
         'title' => 'Family Visa',
         'short_description' => 'Support for sponsoring parents, dependent children, and eligible family members abroad.',
-        'description' => 'Reuniting with loved ones requires careful verification of relationship proof, sponsor income thresholds, and immigration forms. Global Era provides empathetic, detail-oriented support for family sponsorship and dependent visas.',
+        'description' => 'Reuniting with loved ones requires careful verification of relationship proof, sponsor income thresholds, and immigration forms. Job Recruiters Pvt. Ltd. provides empathetic, detail-oriented support for family sponsorship and dependent visas.',
         'image' => ge_image('assets/images/services/family-visa.webp', 'https://images.unsplash.com/photo-1511895426328-dc8714191300?auto=format&fit=crop&w=800&q=80'),
         'banner' => ge_image('assets/images/banners/family-banner.webp', 'https://images.unsplash.com/photo-1529156069898-49953e39b3ac?auto=format&fit=crop&w=1920&q=80'),
         'icon' => 'bi-people-fill',
@@ -1057,16 +1057,16 @@ $geData['visa_services'] = [
         'faqs' => [
             ['q' => 'Who can be sponsored under family visas?', 'a' => 'Rules vary by country, generally covering spouses/partners, dependent children, and in specific programs, parents and grandparents.']
         ],
-        'meta_title' => 'Family Visa & Sponsorship | Global Era',
-        'meta_description' => 'Guidance for family sponsorship and dependent visas with Global Era.',
-        'meta_keywords' => 'Family Visa, Family Sponsorship, Dependent Visa, Global Era'
+        'meta_title' => 'Family Visa & Sponsorship | Job Recruiters Pvt. Ltd.',
+        'meta_description' => 'Guidance for family sponsorship and dependent visas with Job Recruiters Pvt. Ltd..',
+        'meta_keywords' => 'Family Visa, Family Sponsorship, Dependent Visa, Job Recruiters Pvt. Ltd.'
     ],
     [
         'id' => 7,
         'slug' => 'spouse-visa',
         'title' => 'Spouse Visa',
         'short_description' => 'Dedicated support for spousal open work permits, partner visas, and marriage-based sponsorship.',
-        'description' => 'Spouse and partner visa applications undergo thorough scrutiny regarding relationship genuineness and financial support. Global Era helps couples organize clear relationship timelines, joint documents, and complete sponsorship filings.',
+        'description' => 'Spouse and partner visa applications undergo thorough scrutiny regarding relationship genuineness and financial support. Job Recruiters Pvt. Ltd. helps couples organize clear relationship timelines, joint documents, and complete sponsorship filings.',
         'image' => ge_image('assets/images/services/spouse-visa.webp', 'https://images.unsplash.com/photo-1516589178581-6cd7833ae3b2?auto=format&fit=crop&w=800&q=80'),
         'banner' => ge_image('assets/images/banners/family-banner.webp', 'https://images.unsplash.com/photo-1529156069898-49953e39b3ac?auto=format&fit=crop&w=1920&q=80'),
         'icon' => 'bi-heart-fill',
@@ -1096,16 +1096,16 @@ $geData['visa_services'] = [
         'faqs' => [
             ['q' => 'What proves a genuine relationship?', 'a' => 'Authorities typically review marriage certificates, joint bank accounts or leases, shared travel history, photographs, and correspondence.']
         ],
-        'meta_title' => 'Spouse & Partner Visa Services | Global Era',
-        'meta_description' => 'Spouse visa, partner sponsorship, and spousal open work permit guidance with Global Era.',
-        'meta_keywords' => 'Spouse Visa, SOWP, Partner Visa, Global Era'
+        'meta_title' => 'Spouse & Partner Visa Services | Job Recruiters Pvt. Ltd.',
+        'meta_description' => 'Spouse visa, partner sponsorship, and spousal open work permit guidance with Job Recruiters Pvt. Ltd..',
+        'meta_keywords' => 'Spouse Visa, SOWP, Partner Visa, Job Recruiters Pvt. Ltd.'
     ],
     [
         'id' => 8,
         'slug' => 'super-visa',
         'title' => 'Super Visa',
         'short_description' => 'Multi-entry long-stay visa assistance for parents and grandparents of Canadian citizens and PRs.',
-        'description' => 'Canada’s Super Visa allows eligible parents and grandparents of Canadian citizens and permanent residents to visit their families for extended stays. Global Era assists with LICO income verification, qualifying medical insurance documentation, and TRV Super Visa filing.',
+        'description' => 'Canada’s Super Visa allows eligible parents and grandparents of Canadian citizens and permanent residents to visit their families for extended stays. Job Recruiters Pvt. Ltd. assists with LICO income verification, qualifying medical insurance documentation, and TRV Super Visa filing.',
         'image' => ge_image('assets/images/services/super-visa.webp', 'https://images.unsplash.com/photo-1581579438747-1dc8d17bbce4?auto=format&fit=crop&w=800&q=80'),
         'banner' => ge_image('assets/images/banners/family-banner.webp', 'https://images.unsplash.com/photo-1529156069898-49953e39b3ac?auto=format&fit=crop&w=1920&q=80'),
         'icon' => 'bi-house-heart-fill',
@@ -1136,9 +1136,9 @@ $geData['visa_services'] = [
         'faqs' => [
             ['q' => 'What is the difference between a Visitor Visa and a Super Visa?', 'a' => 'A standard visitor visa generally permits stays up to 6 months per visit, whereas a Super Visa allows parents and grandparents to stay up to 5 years at a time.']
         ],
-        'meta_title' => 'Canada Super Visa Services | Global Era',
-        'meta_description' => 'Guidance for Canada Parent and Grandparent Super Visa applications with Global Era.',
-        'meta_keywords' => 'Super Visa, Canada Super Visa, Parents Visa, Global Era'
+        'meta_title' => 'Canada Super Visa Services | Job Recruiters Pvt. Ltd.',
+        'meta_description' => 'Guidance for Canada Parent and Grandparent Super Visa applications with Job Recruiters Pvt. Ltd..',
+        'meta_keywords' => 'Super Visa, Canada Super Visa, Parents Visa, Job Recruiters Pvt. Ltd.'
     ]
 ];
 
@@ -1159,8 +1159,8 @@ $geData['countries'] = [
         'highlights' => ['Post-Graduation Work Permit (PGWP)', 'Express Entry & PNP Pathways', 'Multicultural Campuses', 'Co-op & Internship Programs'],
         'intakes' => 'September (Fall), January (Winter), May (Summer)',
         'popular_programs' => ['Computer Science & AI', 'Business & Supply Chain', 'Engineering', 'Healthcare & Nursing'],
-        'meta_title' => 'Study & Immigrate to Canada | Global Era',
-        'meta_description' => 'Explore study, work, and permanent residency opportunities in Canada with Global Era.'
+        'meta_title' => 'Study & Immigrate to Canada | Job Recruiters Pvt. Ltd.',
+        'meta_description' => 'Explore study, work, and permanent residency opportunities in Canada with Job Recruiters Pvt. Ltd..'
     ],
     [
         'id' => 2,
@@ -1175,8 +1175,8 @@ $geData['countries'] = [
         'highlights' => ['Group of Eight Universities', 'Subclass 485 Post-Study Work', 'Skilled Migration (189/190/491)', 'High Quality of Life'],
         'intakes' => 'February (Semester 1), July (Semester 2), November (Select)',
         'popular_programs' => ['Data Science & IT', 'Accounting & Finance', 'Civil & Mining Engineering', 'Public Health'],
-        'meta_title' => 'Study & Immigrate to Australia | Global Era',
-        'meta_description' => 'Explore Australian universities, student visas, and skilled migration with Global Era.'
+        'meta_title' => 'Study & Immigrate to Australia | Job Recruiters Pvt. Ltd.',
+        'meta_description' => 'Explore Australian universities, student visas, and skilled migration with Job Recruiters Pvt. Ltd..'
     ],
     [
         'id' => 3,
@@ -1191,8 +1191,8 @@ $geData['countries'] = [
         'highlights' => ['1-Year Master’s Programs', 'UK Graduate Route', 'Russell Group Excellence', 'Global Financial & Tech Hub'],
         'intakes' => 'September / October (Main), January / February',
         'popular_programs' => ['Finance & FinTech', 'Law & Policy', 'Artificial Intelligence', 'Architecture & Design'],
-        'meta_title' => 'Study & Work in the UK | Global Era',
-        'meta_description' => 'Discover UK university admissions, Student Route, and Skilled Worker guidance with Global Era.'
+        'meta_title' => 'Study & Work in the UK | Job Recruiters Pvt. Ltd.',
+        'meta_description' => 'Discover UK university admissions, Student Route, and Skilled Worker guidance with Job Recruiters Pvt. Ltd..'
     ],
     [
         'id' => 4,
@@ -1207,8 +1207,8 @@ $geData['countries'] = [
         'highlights' => ['STEM OPT Extension', 'Top Research Funding', 'Flexible Majors', 'Merit Scholarships & Assistantships'],
         'intakes' => 'August / September (Fall), January (Spring)',
         'popular_programs' => ['Computer Science', 'Biotechnology', 'MBA & Analytics', 'Electrical Engineering'],
-        'meta_title' => 'Study in the United States | Global Era',
-        'meta_description' => 'US university admissions and F-1 visa guidance with Global Era.'
+        'meta_title' => 'Study in the United States | Job Recruiters Pvt. Ltd.',
+        'meta_description' => 'US university admissions and F-1 visa guidance with Job Recruiters Pvt. Ltd..'
     ],
     [
         'id' => 5,
@@ -1223,8 +1223,8 @@ $geData['countries'] = [
         'highlights' => ['Public University Tuition Advantage', '18-Month Job-Seeker Permit', 'Opportunity Card', 'Engineering & Industry 4.0'],
         'intakes' => 'October (Winter), April (Summer)',
         'popular_programs' => ['Mechanical & Automotive Engineering', 'Data Analytics', 'Renewable Energy', 'Management'],
-        'meta_title' => 'Study & Work in Germany | Global Era',
-        'meta_description' => 'Explore German public universities, Opportunity Card, and EU Blue Card with Global Era.'
+        'meta_title' => 'Study & Work in Germany | Job Recruiters Pvt. Ltd.',
+        'meta_description' => 'Explore German public universities, Opportunity Card, and EU Blue Card with Job Recruiters Pvt. Ltd..'
     ],
     [
         'id' => 6,
@@ -1239,8 +1239,8 @@ $geData['countries'] = [
         'highlights' => ['8 State-Funded Universities', 'Post-Study Work Visa', 'Safe & Scenic Lifestyle', 'Applied Research Focus'],
         'intakes' => 'February (Semester 1), July (Semester 2)',
         'popular_programs' => ['Agri-Science & Sustainability', 'IT & Cybersecurity', 'Hospitality & Tourism', 'Construction Management'],
-        'meta_title' => 'Study in New Zealand | Global Era',
-        'meta_description' => 'Discover New Zealand study abroad and visa guidance with Global Era.'
+        'meta_title' => 'Study in New Zealand | Job Recruiters Pvt. Ltd.',
+        'meta_description' => 'Discover New Zealand study abroad and visa guidance with Job Recruiters Pvt. Ltd..'
     ],
     [
         'id' => 7,
@@ -1255,8 +1255,8 @@ $geData['countries'] = [
         'highlights' => ['Triple-Accredited Business Schools', 'Campus France Support', 'Schengen Mobility', 'Rich Cultural Heritage'],
         'intakes' => 'September (Main), January (Spring)',
         'popular_programs' => ['Luxury Brand Management', 'MBA & Finance', 'Aerospace Engineering', 'Culinary & Hospitality'],
-        'meta_title' => 'Study in France | Global Era',
-        'meta_description' => 'Explore French universities, Grandes Écoles, and Campus France visa support with Global Era.'
+        'meta_title' => 'Study in France | Job Recruiters Pvt. Ltd.',
+        'meta_description' => 'Explore French universities, Grandes Écoles, and Campus France visa support with Job Recruiters Pvt. Ltd..'
     ],
     [
         'id' => 8,
@@ -1271,8 +1271,8 @@ $geData['countries'] = [
         'highlights' => ['English-Speaking EU Country', '2-Year Master’s Stay-Back', 'Tech & Pharma Career Hub', '1-Year Master’s Degrees'],
         'intakes' => 'September (Main), January (Select)',
         'popular_programs' => ['Cloud Computing & AI', 'Pharmaceutical Sciences', 'Business Analytics', 'FinTech'],
-        'meta_title' => 'Study in Ireland | Global Era',
-        'meta_description' => 'Explore Irish universities and student visa guidance with Global Era.'
+        'meta_title' => 'Study in Ireland | Job Recruiters Pvt. Ltd.',
+        'meta_description' => 'Explore Irish universities and student visa guidance with Job Recruiters Pvt. Ltd..'
     ]
 ];
 
@@ -1300,8 +1300,8 @@ $geData['coaching_programs'] = [
         'documents' => ['Valid passport (required for official IELTS exam registration)'],
         'process' => ['Diagnostic level check', 'Module-wise strategy sessions', 'Timed mock tests & writing reviews', 'Exam readiness & booking guidance'],
         'faqs' => [['q' => 'Academic vs. General Training — which should I take?', 'a' => 'IELTS Academic is for university admissions, while IELTS General Training is typically required for skilled migration (such as Canada Express Entry).']],
-        'meta_title' => 'IELTS Coaching | Global Era',
-        'meta_description' => 'Structured IELTS Academic and General Training preparation at Global Era.'
+        'meta_title' => 'IELTS Coaching | Job Recruiters Pvt. Ltd.',
+        'meta_description' => 'Structured IELTS Academic and General Training preparation at Job Recruiters Pvt. Ltd..'
     ],
     [
         'id' => 2,
@@ -1322,8 +1322,8 @@ $geData['coaching_programs'] = [
         'documents' => ['Valid passport for official Pearson exam registration'],
         'process' => ['Baseline mock test', 'Task-specific templates & fluency drills', 'Full-length scored simulations', 'Exam day readiness'],
         'faqs' => [['q' => 'How quickly are PTE results available?', 'a' => 'Pearson typically delivers PTE Academic scores within 48 hours of taking the test.']],
-        'meta_title' => 'PTE Coaching | Global Era',
-        'meta_description' => 'Prepare for PTE Academic and PTE Core with Global Era coaching.'
+        'meta_title' => 'PTE Coaching | Job Recruiters Pvt. Ltd.',
+        'meta_description' => 'Prepare for PTE Academic and PTE Core with Job Recruiters Pvt. Ltd. coaching.'
     ],
     [
         'id' => 3,
@@ -1344,15 +1344,15 @@ $geData['coaching_programs'] = [
         'documents' => ['Valid passport for ETS registration'],
         'process' => ['Diagnostic assessment', 'Section-by-section skill building', 'Timed practice exams', 'Score review'],
         'faqs' => [['q' => 'Is TOEFL accepted in Canada and the UK as well as the US?', 'a' => 'Yes, TOEFL iBT is widely accepted by universities across the US, Canada, UK, Australia, and Europe.']],
-        'meta_title' => 'TOEFL iBT Coaching | Global Era',
-        'meta_description' => 'Master TOEFL iBT for international university admissions with Global Era.'
+        'meta_title' => 'TOEFL iBT Coaching | Job Recruiters Pvt. Ltd.',
+        'meta_description' => 'Master TOEFL iBT for international university admissions with Job Recruiters Pvt. Ltd..'
     ],
     [
         'id' => 4,
         'slug' => 'duolingo',
         'title' => 'Duolingo English Test',
         'short_description' => 'Adaptive, convenient online English proficiency preparation for participating universities.',
-        'description' => 'The Duolingo English Test (DET) is an accessible, computer-adaptive exam taken from home and accepted by thousands of universities worldwide. Global Era helps candidates master adaptive item types, photo descriptions, and interactive reading/listening.',
+        'description' => 'The Duolingo English Test (DET) is an accessible, computer-adaptive exam taken from home and accepted by thousands of universities worldwide. Job Recruiters Pvt. Ltd. helps candidates master adaptive item types, photo descriptions, and interactive reading/listening.',
         'image' => ge_image('assets/images/coaching/duolingo.webp', 'https://images.unsplash.com/photo-1501504905252-473c47e087f8?auto=format&fit=crop&w=800&q=80'),
         'banner' => ge_image('assets/images/banners/coaching-banner.webp', 'https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=1920&q=80'),
         'icon' => 'bi-headphones',
@@ -1366,68 +1366,12 @@ $geData['coaching_programs'] = [
         'documents' => ['Valid government ID/passport for test verification'],
         'process' => ['Practice test calibration', 'Vocabulary & adaptive drills', 'Speaking/writing sample coaching', 'Official test setup check'],
         'faqs' => [['q' => 'Can I use DET for visa applications everywhere?', 'a' => 'Check your target university and destination visa rules—some immigration authorities still specify IELTS, PTE, or TOEFL.']],
-        'meta_title' => 'Duolingo English Test (DET) Coaching | Global Era',
-        'meta_description' => 'Prepare for the Duolingo English Test with Global Era.'
+        'meta_title' => 'Duolingo English Test (DET) Coaching | Job Recruiters Pvt. Ltd.',
+        'meta_description' => 'Prepare for the Duolingo English Test with Job Recruiters Pvt. Ltd..'
     ]
 ];
 
-// -----------------------------------------------------------------------------
-// 7. BLOGS
-// -----------------------------------------------------------------------------
-$geData['blogs'] = [
-    [
-        'id' => 1,
-        'slug' => 'how-to-choose-the-right-country-for-higher-education',
-        'category' => 'Study Abroad',
-        'date' => 'December 12, 2026',
-        'author' => 'Global Era Editorial Team',
-        'title' => 'How to Choose the Right Country for Higher Education',
-        'excerpt' => 'Compare tuition structures, post-study work rights, language requirements, and career ecosystems before committing to a study destination.',
-        'image' => ge_image('assets/images/blogs/blog-1.webp', 'https://images.unsplash.com/photo-1523050854058-8df90110c9f1?auto=format&fit=crop&w=1200&q=80'),
-        'content' => '<p>Selecting the right study destination is one of the most consequential decisions in your academic journey. Rather than following generic trends, evaluate each country against four practical pillars: academic alignment, total cost of attendance, post-study work policies, and long-term career fit.</p><h4>1. Program & Curriculum Structure</h4><p>If you want a 1-year intensive Master’s degree, the UK and Ireland offer significant time savings. If you prefer co-op work terms or research assistantships, Canada and the United States provide strong options. For low-tuition public engineering and STEM tracks, Germany stands out.</p><h4>2. Financial Planning & Scholarships</h4><p>Look beyond tuition fees to living expenses, mandatory health insurance, and blocked-account or GIC requirements. Factor in merit scholarships and part-time work regulations published by official immigration portals.</p><h4>3. Post-Study Work Opportunities</h4><p>Review current post-study work permit durations—such as Canada’s PGWP, Australia’s Subclass 485, the UK Graduate Route, and US STEM OPT—to ensure your degree aligns with your career timeline.</p>',
-        'meta_title' => 'How to Choose the Right Country for Higher Education | Global Era',
-        'meta_description' => 'A practical framework to compare study abroad destinations by cost, curriculum, and post-study opportunities.'
-    ],
-    [
-        'id' => 2,
-        'slug' => 'understanding-the-student-visa-application-process',
-        'category' => 'Visa Guide',
-        'date' => 'December 05, 2026',
-        'author' => 'Global Era Editorial Team',
-        'title' => 'Understanding the Student Visa Application Process',
-        'excerpt' => 'From receiving your offer letter to biometrics and pre-departure checks, learn what immigration officers look for in a student visa file.',
-        'image' => ge_image('assets/images/blogs/blog-2.webp', 'https://images.unsplash.com/photo-1434030216411-0b793f4b4173?auto=format&fit=crop&w=1200&q=80'),
-        'content' => '<p>Once you receive an admission offer from an accredited university, the student visa stage begins. Every country has its own terminology—LOA and PAL in Canada, CoE and Genuine Student in Australia, I-20 in the USA, and CAS in the UK—but the core principles remain consistent.</p><h4>Clear Academic Progression</h4><p>Explain logically why you selected the program and how it builds on your prior education or work experience.</p><h4>Transparent Financial Documentation</h4><p>Ensure tuition deposits, bank statements, education loans, or blocked accounts meet the exact official threshold and holding-period rules.</p><h4>Timely Filing & Biometrics</h4><p>Submit complete, accurate forms well ahead of your intake date and attend biometrics or visa interviews promptly.</p>',
-        'meta_title' => 'Understanding the Student Visa Application Process | Global Era',
-        'meta_description' => 'Step-by-step overview of student visa requirements, financial proofs, and SOP best practices.'
-    ],
-    [
-        'id' => 3,
-        'slug' => 'essential-documents-for-studying-abroad',
-        'category' => 'Checklist',
-        'date' => 'November 24, 2026',
-        'author' => 'Global Era Editorial Team',
-        'title' => 'Essential Documents for Studying Abroad',
-        'excerpt' => 'Organize your academic transcripts, passport, language scorecards, SOP, LORs, and financial proofs without last-minute stress.',
-        'image' => ge_image('assets/images/blogs/blog-3.webp', 'https://images.unsplash.com/photo-1456513080510-7bf3a84b82f8?auto=format&fit=crop&w=1200&q=80'),
-        'content' => '<p>Missing or inconsistent documents are one of the most common reasons for admission and visa delays. Preparing a verified digital and physical dossier early saves weeks during peak intake cycles.</p><ul><li><strong>Identity:</strong> Valid passport with sufficient validity beyond your intended course end date.</li><li><strong>Academics:</strong> Mark sheets, degree/provisional certificates, and official transcripts.</li><li><strong>Tests:</strong> IELTS, PTE, TOEFL, DET, and GRE/GMAT/SAT scorecards where required.</li><li><strong>Application Essays:</strong> Tailored Statement of Purpose (SOP) and Letters of Recommendation (LORs).</li><li><strong>Financials:</strong> Liquid bank statements, education loan sanction letters, GIC, or sponsor affidavits.</li></ul>',
-        'meta_title' => 'Essential Documents for Studying Abroad | Global Era',
-        'meta_description' => 'Complete document checklist for international university admissions and student visas.'
-    ],
-    [
-        'id' => 4,
-        'slug' => 'preparing-for-ielts-and-pte',
-        'category' => 'Coaching',
-        'date' => 'November 15, 2026',
-        'author' => 'Global Era Editorial Team',
-        'title' => 'Preparing for IELTS and PTE: Choosing the Right Test',
-        'excerpt' => 'Understand the format differences between IELTS and PTE Academic so you can select the exam that best matches your strengths.',
-        'image' => ge_image('assets/images/blogs/blog-4.webp', 'https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=1200&q=80'),
-        'content' => '<p>Both IELTS and PTE Academic are globally respected English proficiency exams, yet their testing experiences differ significantly. IELTS offers an in-person or video-call Speaking interview with a certified examiner, while PTE is 100% computer-delivered with automated scoring.</p><p>Before booking your exam, confirm which test (and minimum band/score) is accepted by both your target university and the destination country’s immigration authority.</p>',
-        'meta_title' => 'Preparing for IELTS and PTE | Global Era',
-        'meta_description' => 'Compare IELTS and PTE formats and preparation strategies with Global Era.'
-    ]
-];
+
 
 // -----------------------------------------------------------------------------
 // 8. TESTIMONIALS (Clearly Identified Placeholder Content for Development)
@@ -1485,10 +1429,10 @@ $geData['universities'] = [
 $geData['faqs'] = [
     [
         'q' => 'How do I know which country or visa category is right for me?',
-        'a' => 'Book a free preliminary consultation with Global Era. Our counsellors review your academic background, work experience, language scores, and budget to outline realistic study, work, or immigration pathways.'
+        'a' => 'Book a free preliminary consultation with Job Recruiters Pvt. Ltd.. Our counsellors review your academic background, work experience, language scores, and budget to outline realistic study, work, or immigration pathways.'
     ],
     [
-        'q' => 'Does Global Era guarantee visa or admission approval?',
+        'q' => 'Does Job Recruiters Pvt. Ltd. guarantee visa or admission approval?',
         'a' => 'No. Admission decisions are made exclusively by universities, and visa decisions are made exclusively by government immigration authorities. We ensure your application is complete, accurate, and aligned with official guidelines.'
     ],
     [
@@ -1501,7 +1445,7 @@ $geData['faqs'] = [
     ],
     [
         'q' => 'Do you offer IELTS, PTE, and TOEFL coaching?',
-        'a' => 'Yes. Global Era offers structured preparation modules, mock tests, and speaking/writing feedback for IELTS, PTE, TOEFL, and Duolingo English Test.'
+        'a' => 'Yes. Job Recruiters Pvt. Ltd. offers structured preparation modules, mock tests, and speaking/writing feedback for IELTS, PTE, TOEFL, and Duolingo English Test.'
     ],
     [
         'q' => 'Is the online eligibility assessment a final visa decision?',
@@ -1533,38 +1477,4 @@ $geData['events'] = [
     ]
 ];
 
-// -----------------------------------------------------------------------------
-// 12. GALLERY
-// -----------------------------------------------------------------------------
-$geData['gallery'] = [
-    [
-        'title' => 'One-on-One Student Counselling',
-        'category' => 'Counselling',
-        'image' => ge_image('assets/images/gallery/gallery-1.webp', 'https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=900&q=80')
-    ],
-    [
-        'title' => 'International University Campus',
-        'category' => 'Campuses',
-        'image' => ge_image('assets/images/gallery/gallery-2.webp', 'https://images.unsplash.com/photo-1541339907198-e08756dedf3f?auto=format&fit=crop&w=900&q=80')
-    ],
-    [
-        'title' => 'Graduation Milestone',
-        'category' => 'Students',
-        'image' => ge_image('assets/images/gallery/gallery-3.webp', 'https://images.unsplash.com/photo-1523050854058-8df90110c9f1?auto=format&fit=crop&w=900&q=80')
-    ],
-    [
-        'title' => 'IELTS & PTE Preparation Session',
-        'category' => 'Coaching',
-        'image' => ge_image('assets/images/gallery/gallery-4.webp', 'https://images.unsplash.com/photo-1434030216411-0b793f4b4173?auto=format&fit=crop&w=900&q=80')
-    ],
-    [
-        'title' => 'Pre-Departure Travel Readiness',
-        'category' => 'Travel',
-        'image' => ge_image('assets/images/gallery/gallery-5.webp', 'https://images.unsplash.com/photo-1436491865332-7a61a109cc05?auto=format&fit=crop&w=900&q=80')
-    ],
-    [
-        'title' => 'Global Career Opportunities',
-        'category' => 'Professionals',
-        'image' => ge_image('assets/images/gallery/gallery-6.webp', 'https://images.unsplash.com/photo-1521737711867-e3b97375f902?auto=format&fit=crop&w=900&q=80')
-    ]
-];
+

@@ -10,9 +10,9 @@ if (!$blog) {
     ge_abort_404();
 }
 
-$pageTitle = $blog['meta_title'] ?: ($blog['title'] . ' | Global Era');
+$pageTitle = $blog['meta_title'] ?: ($blog['title'] . ' | Job Recruiters Pvt. Ltd.');
 $metaDescription = $blog['meta_description'] ?: $blog['excerpt'];
-$metaKeywords = $blog['category'] . ', ' . $blog['title'] . ', Global Era';
+$metaKeywords = $blog['category'] . ', ' . $blog['title'] . ', Job Recruiters Pvt. Ltd.';
 $activePage = 'blog-details';
 
 $breadcrumbTitle = $blog['title'];
@@ -57,7 +57,7 @@ require 'includes/breadcrumb.php';
                     </div>
                     <div class="ge-sidebar-card bg-light-blue-ge border-0">
                         <h3 class="h5 fw-bold mb-2">Have Questions?</h3>
-                        <p class="small text-muted mb-3">Book a free consultation with Global Era to discuss your study or visa plans.</p>
+                        <p class="small text-muted mb-3">Book a free consultation with Job Recruiters Pvt. Ltd. to discuss your study or visa plans.</p>
                         <button type="button" class="ge-btn-primary w-100 justify-content-center" data-bs-toggle="modal" data-bs-target="#globalEraEnquiryModal" data-service="General Consultation">
                             Free Consultation
                         </button>

@@ -8,7 +8,7 @@
  *   $breadcrumbBanner (string, optional image URL)
  *   $breadcrumbSubtitle (string, optional)
  */
-$bcTitle = $breadcrumbTitle ?? 'Global Era';
+$bcTitle = $breadcrumbTitle ?? 'Job Recruiters Pvt. Ltd.';
 $bcCurrent = $breadcrumbCurrent ?? $bcTitle;
 $bcBanner = $breadcrumbBanner ?? ge_image('assets/images/banners/default-banner.webp', 'https://images.unsplash.com/photo-1523050854058-8df90110c9f1?auto=format&fit=crop&w=1920&q=80');
 $bcSubtitle = $breadcrumbSubtitle ?? '';

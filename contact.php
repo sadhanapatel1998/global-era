@@ -3,9 +3,9 @@ require_once __DIR__ . '/includes/config.php';
 require_once __DIR__ . '/includes/functions.php';
 require_once __DIR__ . '/includes/data.php';
 
-$pageTitle = 'Contact Us | Global Era';
-$metaDescription = 'Contact Global Era for overseas education counselling, visa documentation assistance, and language test preparation.';
-$metaKeywords = 'Contact Global Era, Immigration Office, Study Abroad Counselling';
+$pageTitle = 'Contact Us | Job Recruiters Pvt. Ltd.';
+$metaDescription = 'Contact Job Recruiters Pvt. Ltd. for overseas education counselling, visa documentation assistance, and language test preparation.';
+$metaKeywords = 'Contact Job Recruiters Pvt. Ltd., Immigration Office, Study Abroad Counselling';
 $activePage = 'contact';
 
 $breadcrumbTitle = 'Contact Us';

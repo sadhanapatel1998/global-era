@@ -5,23 +5,16 @@
             <div class="row g-4 pb-5">
                 <!-- Brand & Description -->
                 <div class="col-lg-4 col-md-6">
-                    <a href="index.php" class="d-inline-block mb-3" aria-label="Global Era Home">
-                        <img src="<?= e(ge_logo_src('dark')); ?>"
-                             alt="Global Era – Immigration & Overseas Education"
+                    <a href="index.php" class="d-inline-block mb-3" aria-label="Job Recruiters Pvt. Ltd. Home">
+                        <img src="assets/images/jr-light-logo.png"
+                             alt="Job Recruiters Pvt. Ltd. – Immigration & Overseas Education"
                              class="ge-footer-logo"
                              width="190"
                              height="52"
-                             onerror="this.style.display='none';this.nextElementSibling.style.display='inline-flex';">
-                        <span class="ge-logo-fallback ge-logo-fallback-white" style="display:none;">
-                            <span class="ge-logo-mark">G</span>
-                            <span class="ge-logo-text-wrap">
-                                <span class="ge-logo-name text-white">GLOBAL <span>ERA</span></span>
-                                <span class="ge-logo-sub text-white-50">Immigration &amp; Overseas Education</span>
-                            </span>
-                        </span>
+                             >
                     </a>
                     <p class="ge-footer-desc mb-4">
-                        Global Era provides transparent, personalized counselling for overseas education, student visas, skilled work permits, and permanent residency pathways.
+                        Job Recruiters Pvt. Ltd. provides transparent, personalized counselling for overseas education, student visas, skilled work permits, and permanent residency pathways.
                     </p>
                     <div class="ge-footer-socials d-flex gap-2">
                         <a href="<?= e(GE_SOCIAL_FACEBOOK); ?>" target="_blank" rel="noopener noreferrer" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
@@ -37,10 +30,10 @@
                     <ul class="list-unstyled ge-footer-links">
                         <li><a href="index.php">Home</a></li>
                         <li><a href="about.php">About Us</a></li>
+                        <li><a href="study-abroad.php">Study Abroad</a></li>
+                        <li><a href="work-abroad.php">Work Abroad</a></li>
                         <li><a href="coaching.php">Language Coaching</a></li>
                         <li><a href="eligibility-assessment.php">Eligibility Check</a></li>
-                        <li><a href="blogs.php">Blogs &amp; Guides</a></li>
-                        <li><a href="faqs.php">FAQs</a></li>
                         <li><a href="contact.php">Contact Us</a></li>
                     </ul>
                 </div>
@@ -93,10 +86,10 @@
             <!-- Footer Bottom -->
             <div class="ge-footer-bottom py-3 border-top border-white border-opacity-10">
                 <div class="row align-items-center gy-2">
-                    <div class="col-md-6 text-center text-md-start small text-white-50">
-                        &copy; <?= date('Y'); ?> <?= e(GE_SITE_NAME); ?>. All Rights Reserved. | Developed by: <?= e(GE_DEVELOPER_NAME); ?>
+                    <div class="col-md-8 text-center text-md-start small text-white-50">
+                        &copy; <?= date('Y'); ?> <?= e(rtrim(GE_SITE_NAME, '.')); ?>. All Rights Reserved. 
                     </div>
-                    <div class="col-md-6 text-center text-md-end small">
+                    <div class="col-md-4 text-center text-md-end small">
                         <a href="privacy-policy.php" class="ge-footer-legal-link me-3">Privacy Policy</a>
                         <a href="terms-and-conditions.php" class="ge-footer-legal-link">Terms &amp; Conditions</a>
                     </div>
@@ -119,7 +112,7 @@
         </a>
         <a href="tel:<?= e(GE_PHONE_LINK); ?>"
            class="ge-float-btn ge-float-call"
-           aria-label="Call Global Era"
+           aria-label="Call Job Recruiters Pvt. Ltd."
            data-bs-toggle="tooltip"
            data-bs-placement="left"
            title="Call Us">

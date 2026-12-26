@@ -3,9 +3,9 @@ require_once __DIR__ . '/includes/config.php';
 require_once __DIR__ . '/includes/functions.php';
 require_once __DIR__ . '/includes/data.php';
 
-$pageTitle = 'Study Abroad Programs | Global Era';
-$metaDescription = 'Explore study abroad opportunities in Canada, Australia, USA, UK, Germany, New Zealand, and Europe with Global Era.';
-$metaKeywords = 'Study Abroad, Study in Canada, Study in Australia, Study in UK, Study in USA, Global Era';
+$pageTitle = 'Study Abroad Programs | Job Recruiters Pvt. Ltd.';
+$metaDescription = 'Explore study abroad opportunities in Canada, Australia, USA, UK, Germany, New Zealand, and Europe with Job Recruiters Pvt. Ltd..';
+$metaKeywords = 'Study Abroad, Study in Canada, Study in Australia, Study in UK, Study in USA, Job Recruiters Pvt. Ltd.';
 $activePage = 'study-abroad';
 
 $breadcrumbTitle = 'Study Abroad';

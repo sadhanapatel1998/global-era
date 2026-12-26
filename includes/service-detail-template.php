@@ -85,13 +85,13 @@ $csrfToken = ge_csrf_token();
                             <p class="small text-muted mb-2"><strong>Official Reference:</strong> <?= e($detailItem['official_source']); ?></p>
                         <?php endif; ?>
                         <p class="small text-muted mb-0">
-                            Global Era does not guarantee visa or admission approval; final decisions are made solely by the respective institutions or government authorities.
+                            Job Recruiters Pvt. Ltd. does not guarantee visa or admission approval; final decisions are made solely by the respective institutions or government authorities.
                         </p>
                     </div>
                 <?php endif; ?>
 
                 <div class="p-4 rounded-3 bg-light-ge mb-4">
-                    <h2 class="h5 fw-bold mb-2">How Global Era Can Help</h2>
+                    <h2 class="h5 fw-bold mb-2">How Job Recruiters Pvt. Ltd. Can Help</h2>
                     <p class="small mb-3">
                         Our counsellors help you review eligibility, organize compliant checklists, refine Statements of Purpose, and submit accurate applications within official timelines.
                     </p>

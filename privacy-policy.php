@@ -3,9 +3,9 @@ require_once __DIR__ . '/includes/config.php';
 require_once __DIR__ . '/includes/functions.php';
 require_once __DIR__ . '/includes/data.php';
 
-$pageTitle = 'Privacy Policy | Global Era';
-$metaDescription = 'Privacy Policy for Global Era – Immigration & Overseas Education.';
-$metaKeywords = 'Privacy Policy, Global Era';
+$pageTitle = 'Privacy Policy | Job Recruiters Pvt. Ltd.';
+$metaDescription = 'Privacy Policy for Job Recruiters Pvt. Ltd. – Immigration & Overseas Education.';
+$metaKeywords = 'Privacy Policy, Job Recruiters Pvt. Ltd.';
 $activePage = 'privacy';
 
 $breadcrumbTitle = 'Privacy Policy';
@@ -20,7 +20,7 @@ require 'includes/breadcrumb.php';
     <div class="container">
         <div class="col-lg-9 mx-auto">
             <h2 class="h4 fw-bold mb-3">1. Information We Collect</h2>
-            <p class="mb-4">When you submit an enquiry or eligibility assessment form on Global Era, we collect the contact details, educational background, and destination preferences you voluntarily provide so our team can respond to your request.</p>
+            <p class="mb-4">When you submit an enquiry or eligibility assessment form on Job Recruiters Pvt. Ltd., we collect the contact details, educational background, and destination preferences you voluntarily provide so our team can respond to your request.</p>
 
             <h2 class="h4 fw-bold mb-3">2. How We Use Information</h2>
             <p class="mb-4">Your information is used strictly to evaluate your preliminary enquiry, communicate consultation options, and share relevant documentation checklists. We do not sell personal data to third parties.</p>

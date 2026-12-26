@@ -10,7 +10,7 @@ if (!$detailItem) {
     ge_abort_404();
 }
 
-$pageTitle = $detailItem['meta_title'] ?: ($detailItem['title'] . ' | Global Era');
+$pageTitle = $detailItem['meta_title'] ?: ($detailItem['title'] . ' | Job Recruiters Pvt. Ltd.');
 $metaDescription = $detailItem['meta_description'] ?: $detailItem['short_description'];
 $metaKeywords = $detailItem['meta_keywords'] ?: $detailItem['title'];
 $activePage = 'study-details';

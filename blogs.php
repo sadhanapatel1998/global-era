@@ -3,9 +3,9 @@ require_once __DIR__ . '/includes/config.php';
 require_once __DIR__ . '/includes/functions.php';
 require_once __DIR__ . '/includes/data.php';
 
-$pageTitle = 'Blogs & Guides | Global Era';
+$pageTitle = 'Blogs & Guides | Job Recruiters Pvt. Ltd.';
 $metaDescription = 'Read practical guides on study abroad destinations, student visas, essential documents, and IELTS/PTE preparation.';
-$metaKeywords = 'Study Abroad Blog, Visa Guides, IELTS vs PTE, Global Era';
+$metaKeywords = 'Study Abroad Blog, Visa Guides, IELTS vs PTE, Job Recruiters Pvt. Ltd.';
 $activePage = 'blogs';
 
 $breadcrumbTitle = 'Blogs & Guides';

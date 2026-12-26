@@ -3,9 +3,9 @@ require_once __DIR__ . '/includes/config.php';
 require_once __DIR__ . '/includes/functions.php';
 require_once __DIR__ . '/includes/data.php';
 
-$pageTitle = 'Gallery | Global Era';
-$metaDescription = 'Explore Global Era counselling moments, international campuses, and student milestones.';
-$metaKeywords = 'Global Era Gallery, Student Counselling, International Campuses';
+$pageTitle = 'Gallery | Job Recruiters Pvt. Ltd.';
+$metaDescription = 'Explore Job Recruiters Pvt. Ltd. counselling moments, international campuses, and student milestones.';
+$metaKeywords = 'Job Recruiters Pvt. Ltd. Gallery, Student Counselling, International Campuses';
 $activePage = 'gallery';
 
 $breadcrumbTitle = 'Photo Gallery';

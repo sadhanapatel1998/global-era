@@ -4,9 +4,9 @@ require_once __DIR__ . '/includes/functions.php';
 require_once __DIR__ . '/includes/data.php';
 
 http_response_code(404);
-$pageTitle = 'Page Not Found (404) | Global Era';
-$metaDescription = 'The requested page could not be found on Global Era.';
-$metaKeywords = '404, Page Not Found, Global Era';
+$pageTitle = 'Page Not Found (404) | Job Recruiters Pvt. Ltd.';
+$metaDescription = 'The requested page could not be found on Job Recruiters Pvt. Ltd..';
+$metaKeywords = '404, Page Not Found, Job Recruiters Pvt. Ltd.';
 $activePage = '404';
 
 ob_start();

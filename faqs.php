@@ -3,9 +3,9 @@ require_once __DIR__ . '/includes/config.php';
 require_once __DIR__ . '/includes/functions.php';
 require_once __DIR__ . '/includes/data.php';
 
-$pageTitle = 'Frequently Asked Questions | Global Era';
-$metaDescription = 'Find answers to common questions about study abroad, visa applications, documentation, and language coaching at Global Era.';
-$metaKeywords = 'Global Era FAQs, Study Abroad Questions, Visa FAQs';
+$pageTitle = 'Frequently Asked Questions | Job Recruiters Pvt. Ltd.';
+$metaDescription = 'Find answers to common questions about study abroad, visa applications, documentation, and language coaching at Job Recruiters Pvt. Ltd..';
+$metaKeywords = 'Job Recruiters Pvt. Ltd. FAQs, Study Abroad Questions, Visa FAQs';
 $activePage = 'faqs';
 
 $breadcrumbTitle = 'Frequently Asked Questions';
@@ -25,11 +25,11 @@ require 'includes/breadcrumb.php';
                     <?php foreach ($geData['faqs'] as $idx => $faq): ?>
                         <div class="accordion-item">
                             <h2 class="accordion-header" id="pfaqH<?= $idx; ?>">
-                                <button class="accordion-button <?= $idx !== 0 ? 'collapsed' : ''; ?>" type="button" data-bs-toggle="collapse" data-bs-target="#pfaqC<?= $idx; ?>">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#pfaqC<?= $idx; ?>" aria-expanded="false" aria-controls="pfaqC<?= $idx; ?>">
                                     <?= e($faq['q']); ?>
                                 </button>
                             </h2>
-                            <div id="pfaqC<?= $idx; ?>" class="accordion-collapse collapse <?= $idx === 0 ? 'show' : ''; ?>" data-bs-parent="#gePageFaqAccordion">
+                            <div id="pfaqC<?= $idx; ?>" class="accordion-collapse collapse" data-bs-parent="#gePageFaqAccordion">
                                 <div class="accordion-body text-muted"><?= e($faq['a']); ?></div>
                             </div>
                         </div>

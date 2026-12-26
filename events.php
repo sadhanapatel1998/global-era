@@ -3,9 +3,9 @@ require_once __DIR__ . '/includes/config.php';
 require_once __DIR__ . '/includes/functions.php';
 require_once __DIR__ . '/includes/data.php';
 
-$pageTitle = 'Events & Webinars | Global Era';
-$metaDescription = 'Join Global Era info sessions and webinars on study abroad intakes, European education, and skilled migration.';
-$metaKeywords = 'Global Era Events, Study Abroad Webinars, Education Fairs';
+$pageTitle = 'Events & Webinars | Job Recruiters Pvt. Ltd.';
+$metaDescription = 'Join Job Recruiters Pvt. Ltd. info sessions and webinars on study abroad intakes, European education, and skilled migration.';
+$metaKeywords = 'Job Recruiters Pvt. Ltd. Events, Study Abroad Webinars, Education Fairs';
 $activePage = 'events';
 
 $breadcrumbTitle = 'Events & Webinars';

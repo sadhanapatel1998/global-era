@@ -3,4 +3,4 @@ Allow: /
 Disallow: /ajax/
 Disallow: /includes/
 
-Sitemap: sitemap.xml
+Sitemap: https://jobrecruiterspvtltd.com/sitemap.xml

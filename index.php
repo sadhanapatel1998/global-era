@@ -3,9 +3,9 @@ require_once __DIR__ . '/includes/config.php';
 require_once __DIR__ . '/includes/functions.php';
 require_once __DIR__ . '/includes/data.php';
 
-$pageTitle = 'Global Era | Immigration, Visa Consultancy & Overseas Education';
-$metaDescription = 'Explore global opportunities to study, work, and settle abroad with transparent, personalized guidance from Global Era.';
-$metaKeywords = 'Global Era, study abroad, immigration consultancy, student visa, work visa, permanent residency, IELTS coaching';
+$pageTitle = 'Job Recruiters Pvt. Ltd. | Immigration, Visa Consultancy & Overseas Education';
+$metaDescription = 'Explore global opportunities to study, work, and settle abroad with transparent, personalized guidance from Job Recruiters Pvt. Ltd..';
+$metaKeywords = 'Job Recruiters Pvt. Ltd., study abroad, immigration consultancy, student visa, work visa, permanent residency, IELTS coaching';
 $activePage = 'home';
 
 $csrfToken = ge_csrf_token();
@@ -66,7 +66,7 @@ $heroBgImage = ge_image(
                     </span>
                 </h1>
                 <p class="ge-hero-text">
-                    Explore global opportunities to study, work, and settle abroad with transparent, personalized guidance from Global Era.
+                    Explore global opportunities to study, work, and settle abroad with transparent, personalized guidance from Job Recruiters Pvt. Ltd..
                 </p>
 
                 <div class="d-flex flex-wrap gap-3 mb-4 pb-2">
@@ -273,7 +273,7 @@ $heroBgImage = ge_image(
                 <div class="ge-about-media">
                     <div class="ge-about-dot-shape"></div>
                     <img src="<?= e(ge_image('assets/images/about/about-consultant.webp', 'assets/images/about/about-main.jpg')); ?>"
-                         alt="Global Era education consultant guiding students"
+                         alt="Job Recruiters Pvt. Ltd. education consultant guiding students"
                          class="ge-about-main-img"
                          loading="lazy">
                     <img src="<?= e(ge_image('assets/images/about/about-students.webp', 'assets/images/about/about-small.jpg')); ?>"
@@ -283,10 +283,10 @@ $heroBgImage = ge_image(
                 </div>
             </div>
             <div class="col-lg-6" data-aos="fade-left">
-                <span class="ge-eyebrow">About Global Era</span>
+                <span class="ge-eyebrow">About Job Recruiters Pvt. Ltd.</span>
                 <h2 class="ge-section-title">Your Trusted Partner for Global Opportunities</h2>
                 <p class="mb-4">
-                    At Global Era, we believe international education and global mobility begin with honest advice, thorough preparation, and clear communication. We support students, professionals, and families at every stage—from choosing the right destination to organizing complete, compliant visa files.
+                    At Job Recruiters Pvt. Ltd., we believe international education and global mobility begin with honest advice, thorough preparation, and clear communication. We support students, professionals, and families at every stage—from choosing the right destination to organizing complete, compliant visa files.
                 </p>
                 <div class="row g-3 mb-4">
                     <div class="col-sm-6">
@@ -389,14 +389,17 @@ $heroBgImage = ge_image(
                 if ($index < 2):
             ?>
                 <div class="col-lg-6" data-aos="fade-up" data-aos-delay="<?= $index * 80; ?>">
-                    <article class="ge-service-card flex-md-row">
+                    <article class="ge-service-card ge-service-featured flex-md-row">
                         <div class="ge-service-img-wrap" style="min-width: 220px;">
                             <img src="<?= e($visa['image']); ?>" alt="<?= e($visa['title']); ?>" loading="lazy">
                         </div>
                         <div class="ge-service-body">
-                            <span class="small fw-bold text-secondary-ge text-uppercase mb-1">Featured Pathway</span>
+                            <div class="d-flex align-items-center justify-content-between mb-2">
+                                <span class="ge-visa-pill">Featured Pathway</span>
+                                <span class="ge-visa-svg-box ge-visa-svg-sm"><?= ge_visa_svg($visa['slug']); ?></span>
+                            </div>
                             <h3 class="h5 fw-bold mb-2"><?= e($visa['title']); ?></h3>
-                            <p class="small text-muted mb-3"><?= e($visa['short_description']); ?></p>
+                            <p class="small mb-3"><?= e($visa['short_description']); ?></p>
                             <a href="visa-details.php?slug=<?= e($visa['slug']); ?>" class="ge-read-more">
                                 Explore Details <i class="bi bi-arrow-right"></i>
                             </a>
@@ -407,11 +410,11 @@ $heroBgImage = ge_image(
                 <div class="col-lg-3 col-md-6" data-aos="fade-up" data-aos-delay="<?= ($index % 4) * 60; ?>">
                     <article class="ge-service-row-card">
                         <div class="d-flex align-items-center justify-content-between mb-3">
-                            <span class="text-primary-ge fs-4"><i class="bi <?= e($visa['icon']); ?>"></i></span>
-                            <span class="small text-muted fw-bold">0<?= $index + 1; ?></span>
+                            <span class="ge-visa-svg-box"><?= ge_visa_svg($visa['slug']); ?></span>
+                            <span class="ge-visa-num">0<?= $index + 1; ?></span>
                         </div>
                         <h3 class="h5 fw-bold mb-2"><?= e($visa['title']); ?></h3>
-                        <p class="small text-muted mb-3"><?= e($visa['short_description']); ?></p>
+                        <p class="small mb-3"><?= e($visa['short_description']); ?></p>
                         <a href="visa-details.php?slug=<?= e($visa['slug']); ?>" class="ge-read-more">
                             Read More <i class="bi bi-arrow-right"></i>
                         </a>
@@ -434,8 +437,8 @@ $heroBgImage = ge_image(
             <div class="col-lg-6" data-aos="fade-right">
                 <span class="ge-eyebrow">Overseas Education</span>
                 <h2 class="ge-section-title">Take the First Step Towards World-Class Education</h2>
-                <p class="mb-4">From selecting the right academic program to settling into your new campus, Global Era provides step-by-step guidance designed around your academic profile and career aspirations.</p>
-                <div class="row g-3 mb-4">
+                <p class="mb-4">From selecting the right academic program to settling into your new campus, Job Recruiters Pvt. Ltd. provides step-by-step guidance designed around your academic profile and career aspirations.</p>
+                <div class="row g-2 mb-4">
                     <?php
                     $studyFeatures = [
                         ['bi-building', 'University & Course Selection'],
@@ -448,9 +451,9 @@ $heroBgImage = ge_image(
                     foreach ($studyFeatures as $feat):
                     ?>
                         <div class="col-sm-6">
-                            <div class="d-flex align-items-center gap-3 bg-white p-3 rounded-3 border">
+                            <div class="d-flex align-items-center gap-2 bg-white px-3 py-2 rounded-3 border">
                                 <span class="text-secondary-ge fs-5"><i class="bi <?= e($feat[0]); ?>"></i></span>
-                                <span class="fw-semibold text-primary-ge small"><?= e($feat[1]); ?></span>
+                                <span class="h6 fw-normal mb-0"><?= e($feat[1]); ?></span>
                             </div>
                         </div>
                     <?php endforeach; ?>
@@ -463,8 +466,8 @@ $heroBgImage = ge_image(
                 </div>
             </div>
             <div class="col-lg-6" data-aos="fade-left">
-                <img src="<?= e(ge_image('assets/images/study/study-split.webp', 'https://images.unsplash.com/photo-1523050854058-8df90110c9f1?auto=format&fit=crop&w=900&q=80')); ?>"
-                     alt="International students graduating at university"
+                <img src="assets/images/about/study-split.jpg"
+                     alt="International university students studying together"
                      class="ge-study-split-img"
                      loading="lazy">
             </div>
@@ -475,7 +478,7 @@ $heroBgImage = ge_image(
 <!-- =======================================================================
      SECTION 07: WHY CHOOSE GLOBAL ERA (EDITORIAL SPLIT LEDGER)
 ======================================================================= -->
-<section class="ge-section">
+<section class="ge-section pb-0">
     <div class="container">
         <div class="row g-5 align-items-start">
             <div class="col-lg-4" data-aos="fade-right">
@@ -518,7 +521,7 @@ $heroBgImage = ge_image(
 <!-- =======================================================================
      SECTION 08: FREE ELIGIBILITY ASSESSMENT
 ======================================================================= -->
-<section class="ge-section bg-light-ge">
+<section class="ge-section">
     <div class="container">
         <div class="ge-eligibility-wrapper" data-aos="fade-up">
             <div class="row g-0">
@@ -529,7 +532,7 @@ $heroBgImage = ge_image(
                         <p class="text-white-50 mb-4">
                             Share your academic background and destination preferences to receive a structured preliminary review from our advisory team.
                         </p>
-                        <img src="<?= e(ge_image('assets/images/about/eligibility-student.webp', 'https://images.unsplash.com/photo-1517486808906-6ca8b3f04846?auto=format&fit=crop&w=700&q=80')); ?>"
+                        <img src="assets/images/about/form-img.jpg"
                              alt="Student planning international education"
                              class="rounded-3 mb-4 w-100"
                              style="max-height: 220px; object-fit: cover;"
@@ -613,7 +616,7 @@ $heroBgImage = ge_image(
                                 <div class="form-check">
                                     <input class="form-check-input" type="checkbox" id="elig_consent" name="consent" value="1" required>
                                     <label class="form-check-label small text-muted" for="elig_consent">
-                                        I understand this is a preliminary assessment and consent to Global Era contacting me.
+                                        I understand this is a preliminary assessment and consent to Job Recruiters Pvt. Ltd. contacting me.
                                     </label>
                                 </div>
                             </div>
@@ -634,7 +637,7 @@ $heroBgImage = ge_image(
 <!-- =======================================================================
      SECTION 09: OUR PROCESS (5 STEPS)
 ======================================================================= -->
-<section class="ge-section">
+<section class="ge-section bg-light-ge">
     <div class="container">
         <div class="text-center mx-auto mb-5" style="max-width: 680px;" data-aos="fade-up">
             <span class="ge-eyebrow">How We Work</span>
@@ -668,7 +671,7 @@ $heroBgImage = ge_image(
 <!-- =======================================================================
      SECTION 10: LANGUAGE COACHING
 ======================================================================= -->
-<section class="ge-section bg-light-ge">
+<section class="ge-section">
     <div class="container">
         <div class="row align-items-end mb-4 gy-3">
             <div class="col-lg-8" data-aos="fade-up">
@@ -685,9 +688,12 @@ $heroBgImage = ge_image(
             <?php foreach ($geData['coaching_programs'] as $i => $coach): ?>
                 <div class="col-lg-3 col-md-6" data-aos="fade-up" data-aos-delay="<?= $i * 70; ?>">
                     <div class="ge-coaching-card">
-                        <div class="ge-quick-icon"><i class="bi <?= e($coach['icon']); ?>"></i></div>
+                        <div class="d-flex align-items-center justify-content-between mb-3">
+                            <span class="ge-coach-icon-box"><i class="bi <?= e($coach['icon']); ?>"></i></span>
+                            <span class="ge-coach-tag"><?= e(strtoupper($coach['slug'])); ?></span>
+                        </div>
                         <h3 class="h5 fw-bold mb-2"><?= e($coach['title']); ?></h3>
-                        <p class="small text-muted mb-4"><?= e($coach['short_description']); ?></p>
+                        <p class="small mb-4"><?= e($coach['short_description']); ?></p>
                         <a href="coaching-details.php?slug=<?= e($coach['slug']); ?>" class="ge-read-more">
                             Explore Coaching <i class="bi bi-arrow-right"></i>
                         </a>
@@ -701,7 +707,7 @@ $heroBgImage = ge_image(
 <!-- =======================================================================
      SECTION 11: UNIVERSITIES & EDUCATION OPPORTUNITIES
 ======================================================================= -->
-<section class="ge-section">
+<section class="ge-section d-none">
     <div class="container">
         <div class="text-center mx-auto mb-5" style="max-width: 720px;" data-aos="fade-up">
             <span class="ge-eyebrow">Academic Pathways</span>
@@ -724,7 +730,7 @@ $heroBgImage = ge_image(
             </div>
         </div>
         <p class="text-center small text-muted mt-3 mb-0">
-            Note: Institutions listed above represent verified global academic destinations for which Global Era offers independent admissions guidance, without implying official institutional partnerships.
+            Note: Institutions listed above represent verified global academic destinations for which Job Recruiters Pvt. Ltd. offers independent admissions guidance, without implying official institutional partnerships.
         </p>
     </div>
 </section>
@@ -770,107 +776,69 @@ $heroBgImage = ge_image(
 </section>
 
 <!-- =======================================================================
-     SECTION 13: LATEST BLOGS
+     SECTION 14 & 15: UNIFIED FAQ & CTA SECTION
 ======================================================================= -->
 <section class="ge-section">
     <div class="container">
-        <div class="row align-items-end mb-4 gy-3">
-            <div class="col-lg-8" data-aos="fade-up">
-                <span class="ge-eyebrow">Knowledge Hub</span>
-                <h2 class="ge-section-title mb-2">Stay Updated with Global Opportunities</h2>
-                <p class="ge-section-subtitle mb-0">Practical guides on university admissions, student visas, documentation, and language test prep.</p>
-            </div>
-            <div class="col-lg-4 text-lg-end">
-                <a href="blogs.php" class="ge-btn-outline">Read All Articles <i class="bi bi-arrow-right ms-1"></i></a>
-            </div>
-        </div>
-
-        <div class="row g-4">
-            <?php foreach ($geData['blogs'] as $i => $blog): ?>
-                <div class="col-lg-3 col-md-6" data-aos="fade-up" data-aos-delay="<?= $i * 70; ?>">
-                    <article class="ge-blog-card">
-                        <img src="<?= e($blog['image']); ?>" alt="<?= e($blog['title']); ?>" class="ge-blog-img" loading="lazy">
-                        <div class="p-4 d-flex flex-column flex-grow-1">
-                            <div class="d-flex justify-content-between align-items-center small text-muted mb-2">
-                                <span class="badge bg-light text-secondary-ge border"><?= e($blog['category']); ?></span>
-                                <span><?= e($blog['date']); ?></span>
-                            </div>
-                            <h3 class="h6 fw-bold mb-2"><?= e($blog['title']); ?></h3>
-                            <p class="small text-muted mb-3"><?= e($blog['excerpt']); ?></p>
-                            <a href="blog-details.php?slug=<?= e($blog['slug']); ?>" class="ge-read-more">
-                                Read More <i class="bi bi-arrow-right"></i>
-                            </a>
-                        </div>
-                    </article>
+        <div class="row g-4 g-lg-5 align-items-start">
+            <!-- Left: Dark Navy CTA Card -->
+            <div class="col-lg-5" data-aos="fade-right">
+                <div class="ge-faq-cta-card">
+                    <span class="ge-badge-accent mb-3 d-inline-block">Common Questions &amp; Support</span>
+                    <h2 class="ge-section-title text-white mb-3">Ready to Begin Your Global Journey?</h2>
+                    <p class="mb-4" style="color: rgba(255, 255, 255, 0.85);">
+                        Take the next step towards your international education, career, or immigration goals with transparent guidance from Job Recruiters Pvt. Ltd..
+                    </p>
+                    <div class="d-flex flex-wrap gap-3 mb-4">
+                        <button type="button"
+                                class="ge-btn-primary"
+                                data-bs-toggle="modal"
+                                data-bs-target="#globalEraEnquiryModal"
+                                data-service="General Consultation">
+                            Book Free Consultation <i class="bi bi-arrow-right"></i>
+                        </button>
+                        <a href="contact.php" class="ge-btn-outline ge-btn-outline-white">
+                            Contact Us
+                        </a>
+                    </div>
+                    <div class="pt-3 border-top border-white border-opacity-15 small" style="color: rgba(255, 255, 255, 0.85);">
+                        <div class="mb-1"><i class="bi bi-telephone-fill text-warning me-2"></i><?= e(GE_PHONE_DISPLAY); ?></div>
+                        <div><i class="bi bi-envelope-fill text-warning me-2"></i><?= e(GE_EMAIL); ?></div>
+                    </div>
                 </div>
-            <?php endforeach; ?>
-        </div>
-    </div>
-</section>
+            </div>
 
-<!-- =======================================================================
-     SECTION 14: FREQUENTLY ASKED QUESTIONS
-======================================================================= -->
-<section class="ge-section bg-light-ge">
-    <div class="container">
-        <div class="row justify-content-center">
-            <div class="col-lg-9">
-                <div class="text-center mb-5" data-aos="fade-up">
-                    <span class="ge-eyebrow">Common Questions</span>
-                    <h2 class="ge-section-title">Everything You Need to Know</h2>
+            <!-- Right: FAQ Accordion -->
+            <div class="col-lg-7" data-aos="fade-left">
+                <div class="mb-4">
+                    <span class="ge-eyebrow">Frequently Asked Questions</span>
+                    <h2 class="h2 fw-bold mb-0">Everything You Need to Know</h2>
                 </div>
 
-                <div class="accordion ge-accordion" id="geHomeFaqAccordion" data-aos="fade-up">
+                <div class="accordion ge-accordion" id="geHomeFaqAccordion">
                     <?php foreach ($geData['faqs'] as $idx => $faq): ?>
                         <div class="accordion-item">
                             <h3 class="accordion-header" id="faqHead<?= $idx; ?>">
-                                <button class="accordion-button <?= $idx !== 0 ? 'collapsed' : ''; ?>"
+                                <button class="accordion-button collapsed"
                                         type="button"
                                         data-bs-toggle="collapse"
                                         data-bs-target="#faqCol<?= $idx; ?>"
-                                        aria-expanded="<?= $idx === 0 ? 'true' : 'false'; ?>"
+                                        aria-expanded="false"
                                         aria-controls="faqCol<?= $idx; ?>">
                                     <?= e($faq['q']); ?>
                                 </button>
                             </h3>
                             <div id="faqCol<?= $idx; ?>"
-                                 class="accordion-collapse collapse <?= $idx === 0 ? 'show' : ''; ?>"
+                                 class="accordion-collapse collapse"
                                  aria-labelledby="faqHead<?= $idx; ?>"
                                  data-bs-parent="#geHomeFaqAccordion">
-                                <div class="accordion-body text-muted">
+                                <div class="accordion-body">
                                     <?= e($faq['a']); ?>
                                 </div>
                             </div>
                         </div>
                     <?php endforeach; ?>
                 </div>
-            </div>
-        </div>
-    </div>
-</section>
-
-<!-- =======================================================================
-     SECTION 15: FINAL CTA
-======================================================================= -->
-<section class="ge-section ge-final-cta">
-    <div class="container position-relative z-2 text-center">
-        <div class="mx-auto" style="max-width: 720px;" data-aos="fade-up">
-            <span class="ge-badge-accent mb-3 d-inline-block">Start With Confidence</span>
-            <h2 class="ge-section-title text-white mb-3">Ready to Begin Your Global Journey?</h2>
-            <p class="text-white-50 mb-4 fs-5">
-                Take the next step towards your international education, career, or immigration goals with Global Era.
-            </p>
-            <div class="d-flex flex-wrap justify-content-center gap-3">
-                <button type="button"
-                        class="ge-btn-primary"
-                        data-bs-toggle="modal"
-                        data-bs-target="#globalEraEnquiryModal"
-                        data-service="General Consultation">
-                    Book Free Consultation <i class="bi bi-arrow-right ms-1"></i>
-                </button>
-                <a href="contact.php" class="ge-btn-outline ge-btn-outline-white">
-                    Contact Us
-                </a>
             </div>
         </div>
     </div>

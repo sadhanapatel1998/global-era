@@ -55,7 +55,7 @@ $canonicalUrl = ge_canonical_url();
         "@type": "Organization",
         "name": "<?= e(GE_SITE_NAME); ?>",
         "description": "<?= e(GE_TAGLINE); ?>",
-        "url": "<?= e(GE_BASE_URL); ?>",
+        "url": "<?= e(GE_PRODUCTION_URL); ?>/",
         "email": "<?= e(GE_EMAIL); ?>",
         "telephone": "<?= e(GE_PHONE_DISPLAY); ?>"
     }
@@ -100,20 +100,12 @@ $canonicalUrl = ge_canonical_url();
             <div class="container">
                 <div class="ge-nav-shell d-flex align-items-stretch justify-content-between w-100">
                     <!-- Brand Logo Cell -->
-                    <a class="navbar-brand ge-brand ge-brand-cell m-0" href="index.php" aria-label="Global Era Home">
-                        <img src="<?= e(ge_logo_src('light')); ?>"
-                             alt="Global Era – Immigration & Overseas Education"
+                    <a class="navbar-brand ge-brand ge-brand-cell m-0" href="index.php" aria-label="Job Recruiters Pvt. Ltd. Home">
+                        <img src="assets/images/jr-logo.png"
+                             alt="Job Recruiters Pvt. Ltd. – Immigration & Overseas Education"
                              class="ge-logo-img"
                              width="210"
-                             height="56"
-                             onerror="this.style.display='none';this.nextElementSibling.style.display='inline-flex';">
-                        <span class="ge-logo-fallback" style="display:none;">
-                            <span class="ge-logo-mark">G</span>
-                            <span class="ge-logo-text-wrap">
-                                <span class="ge-logo-name">GLOBAL <span>ERA</span></span>
-                                <span class="ge-logo-sub">Immigration &amp; Overseas Education</span>
-                            </span>
-                        </span>
+                             height="56">
                     </a>
 
                     <!-- Mobile Controls -->
@@ -242,19 +234,6 @@ $canonicalUrl = ge_canonical_url();
                                 </ul>
                             </li>
 
-                            <!-- Resources -->
-                            <li class="nav-item dropdown ge-dropdown ge-tab-item ge-tab-gold">
-                                <a class="nav-link ge-nav-link dropdown-toggle <?= ge_is_active($activePage, ['blogs', 'blog-details', 'events', 'gallery', 'faqs']); ?>" href="blogs.php" role="button" data-bs-toggle="dropdown" aria-expanded="false">
-                                    Resources
-                                </a>
-                                <ul class="dropdown-menu ge-dropdown-menu">
-                                    <li><a class="dropdown-item ge-dropdown-item" href="blogs.php">Blogs &amp; Guides</a></li>
-                                    <li><a class="dropdown-item ge-dropdown-item" href="events.php">Events &amp; Webinars</a></li>
-                                    <li><a class="dropdown-item ge-dropdown-item" href="gallery.php">Gallery</a></li>
-                                    <li><a class="dropdown-item ge-dropdown-item" href="faqs.php">FAQs</a></li>
-                                </ul>
-                            </li>
-
                             <!-- Contact Us Nav Link -->
                             <li class="nav-item ge-tab-item">
                                 <a class="nav-link ge-nav-link <?= ge_is_active($activePage, 'contact'); ?>" href="contact.php">Contact Us</a>
@@ -270,17 +249,10 @@ $canonicalUrl = ge_canonical_url();
     <div class="offcanvas offcanvas-end ge-offcanvas" tabindex="-1" id="geMobileMenu" aria-labelledby="geMobileMenuLabel">
         <div class="offcanvas-header border-bottom">
             <a class="navbar-brand ge-brand" href="index.php" id="geMobileMenuLabel">
-                <img src="<?= e(ge_logo_src('light')); ?>"
-                     alt="Global Era"
+                <img src="assets/images/jr-logo.png"
+                     alt="Job Recruiters Pvt. Ltd."
                      class="ge-logo-img"
-                     height="40"
-                     onerror="this.style.display='none';this.nextElementSibling.style.display='inline-flex';">
-                <span class="ge-logo-fallback" style="display:none;">
-                    <span class="ge-logo-mark">G</span>
-                    <span class="ge-logo-text-wrap">
-                        <span class="ge-logo-name">GLOBAL <span>ERA</span></span>
-                    </span>
-                </span>
+                     height="40">
             </a>
             <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close menu"></button>
         </div>
@@ -362,21 +334,6 @@ $canonicalUrl = ge_canonical_url();
                                 <li><a href="coaching-details.php?slug=<?= e($item['slug']); ?>"><?= e($item['title']); ?></a></li>
                             <?php endforeach; ?>
                             <li><a href="eligibility-assessment.php">Eligibility Assessment</a></li>
-                        </ul>
-                    </div>
-                </li>
-
-                <!-- Resources Mobile Submenu -->
-                <li>
-                    <button class="ge-mobile-collapse-btn" type="button" data-bs-toggle="collapse" data-bs-target="#mobResources" aria-expanded="false">
-                        <span>Resources</span><i class="bi bi-chevron-down"></i>
-                    </button>
-                    <div class="collapse" id="mobResources">
-                        <ul class="list-unstyled ge-mobile-sub">
-                            <li><a href="blogs.php">Blogs &amp; Guides</a></li>
-                            <li><a href="events.php">Events &amp; Webinars</a></li>
-                            <li><a href="gallery.php">Gallery</a></li>
-                            <li><a href="faqs.php">FAQs</a></li>
                         </ul>
                     </div>
                 </li>

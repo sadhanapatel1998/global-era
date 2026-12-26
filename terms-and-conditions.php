@@ -3,9 +3,9 @@ require_once __DIR__ . '/includes/config.php';
 require_once __DIR__ . '/includes/functions.php';
 require_once __DIR__ . '/includes/data.php';
 
-$pageTitle = 'Terms & Conditions | Global Era';
-$metaDescription = 'Terms and Conditions governing the use of the Global Era website and advisory services.';
-$metaKeywords = 'Terms and Conditions, Global Era';
+$pageTitle = 'Terms & Conditions | Job Recruiters Pvt. Ltd.';
+$metaDescription = 'Terms and Conditions governing the use of the Job Recruiters Pvt. Ltd. website and advisory services.';
+$metaKeywords = 'Terms and Conditions, Job Recruiters Pvt. Ltd.';
 $activePage = 'terms';
 
 $breadcrumbTitle = 'Terms & Conditions';
@@ -20,7 +20,7 @@ require 'includes/breadcrumb.php';
     <div class="container">
         <div class="col-lg-9 mx-auto">
             <h2 class="h4 fw-bold mb-3">1. Advisory Scope</h2>
-            <p class="mb-4">Global Era provides overseas education counselling, documentation review, and visa application guidance. Admission decisions rest solely with educational institutions, and visa decisions rest solely with government immigration authorities.</p>
+            <p class="mb-4">Job Recruiters Pvt. Ltd. provides overseas education counselling, documentation review, and visa application guidance. Admission decisions rest solely with educational institutions, and visa decisions rest solely with government immigration authorities.</p>
 
             <h2 class="h4 fw-bold mb-3">2. Preliminary Assessments</h2>
             <p class="mb-4">Online eligibility forms and consultations provide preliminary guidance based on the information you supply and do not guarantee visa approval or university admission.</p>

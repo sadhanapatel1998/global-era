@@ -3,8 +3,8 @@ require_once __DIR__ . '/includes/config.php';
 require_once __DIR__ . '/includes/functions.php';
 require_once __DIR__ . '/includes/data.php';
 
-$pageTitle = 'Immigration Pathways | Global Era';
-$metaDescription = 'Explore Canada, Australia, Germany immigration, Express Entry, PNP, and Permanent Residency pathways with Global Era.';
+$pageTitle = 'Immigration Pathways | Job Recruiters Pvt. Ltd.';
+$metaDescription = 'Explore Canada, Australia, Germany immigration, Express Entry, PNP, and Permanent Residency pathways with Job Recruiters Pvt. Ltd..';
 $metaKeywords = 'Immigration, Canada PR, Australia PR, Express Entry, PNP, Germany Opportunity Card';
 $activePage = 'immigration';
 

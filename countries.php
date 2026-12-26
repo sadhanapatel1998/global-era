@@ -3,7 +3,7 @@ require_once __DIR__ . '/includes/config.php';
 require_once __DIR__ . '/includes/functions.php';
 require_once __DIR__ . '/includes/data.php';
 
-$pageTitle = 'Popular Destinations | Global Era';
+$pageTitle = 'Popular Destinations | Job Recruiters Pvt. Ltd.';
 $metaDescription = 'Explore top global study and migration destinations including Canada, Australia, UK, USA, Germany, New Zealand, France, and Ireland.';
 $metaKeywords = 'Study Destinations, Canada, Australia, UK, USA, Germany, New Zealand, France, Ireland';
 $activePage = 'countries';
